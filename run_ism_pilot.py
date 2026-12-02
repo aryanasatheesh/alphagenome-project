@@ -401,7 +401,22 @@ def main():
         window_start = pos - center
         window_end = pos + center - 1
         print(f'  Fetching {SEQ_LEN:,} bp window (chr{chrom}:{window_start}-{window_end})...')
-        seq = fetch_hg38_sequence(chrom, window_start, window_end)
+        # A SNP within half a window of a chromosome end has no full 131,072 bp context.
+        # Skip it (and keep going) instead of stopping the whole run.
+        if window_start < 1:
+            note = (f'window would start before the chromosome (SNP at {pos:,} bp; '
+                    f'needs more than {center:,} bp on each side)')
+            print(f'  SKIPPED: {note}')
+            variant_rows.append({**vrow, 'status': 'skipped', 'note': note})
+            continue
+        try:
+            seq = fetch_hg38_sequence(chrom, window_start, window_end)
+        except Exception as e:
+            note = (f'sequence fetch failed ({e}); most often the window runs past the '
+                    f'chromosome end')
+            print(f'  SKIPPED: {note}')
+            variant_rows.append({**vrow, 'status': 'skipped', 'note': note})
+            continue
         if len(seq) != SEQ_LEN:
             note = f'expected {SEQ_LEN} bp from Ensembl, got {len(seq)}'
             print(f'  SKIPPED: {note}')

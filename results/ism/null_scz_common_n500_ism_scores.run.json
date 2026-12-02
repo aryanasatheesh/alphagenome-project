@@ -1,0 +1,24 @@
+{
+  "script": "run_ism_pilot.py",
+  "git_commit": "cd534c7 (run_ism_pilot.py modified)",
+  "weights_file": "/Users/aryana/alphagenome-weights/model_all_folds.safetensors",
+  "weights_name": "model_all_folds.safetensors",
+  "weights_md5": "f26622eb9042b251789b048119d6d4ab",
+  "weights_bytes": 920635044,
+  "alphagenome_pytorch": "0.3.1",
+  "torch": "2.13.0",
+  "numpy": "2.5.1",
+  "device": "mps",
+  "seq_len": 131072,
+  "mask_window": 501,
+  "pseudocount": 1,
+  "modalities": [
+    "atac",
+    "dnase"
+  ],
+  "input_file": "phase1/data/null_scz_common_n500.tsv",
+  "started": "2026-12-02T12:18:10",
+  "finished": "2026-12-02T14:53:32",
+  "n_input_snps": 500,
+  "n_scored": 498
+}

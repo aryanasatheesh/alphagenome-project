@@ -1,0 +1,9 @@
+draw_scoring_sample.py  2026-12-02T09:18:39
+Candidates: phase1/data/pool_candidates_scz_20k_hg38.features.tsv (19,982)
+  removed, no 1000G match: 65
+  removed, MAF below min: 4,521
+  removed, frequency disagrees: 3
+  removed, excluded: 20
+Eligible: 15,373
+Drawn 500 (seed 2026); skipped 190 within 1,000,000 bp of one already drawn
+Written: phase1/data/null_scz_common_n500.tsv
