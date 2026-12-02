@@ -105,6 +105,20 @@ distribution.
 The criterion was fixed before the analysis: a conclusion is robust if it holds for
 windows of 101–2001 bp, pseudocounts of 0.1–10 and sum-based aggregations. Recomputed
 default scores matched the pipeline and the previously saved scores to within 5 × 10⁻⁷.
+
+Scores were computed with the alphagenome-pytorch port (version 0.3.1) using the all-folds weights (`model_all_folds.safetensors`), the model trained on all data. Earlier pilot runs used the fold-0 cross-validation model.
+ 
+Before switching, the 40 variants scored so far were rescored with both weight sets and compared against a criterion fixed in advance:
+- median per-variant Spearman correlation across tracks ≥ 0.95
+- sign agreement ≥ 0.95
+- unchanged pilot conclusions
+The criterion was not met. Median correlations were 0.75–0.90, while the overall magnitude of scores was unchanged. All analyses were therefore repeated with the all-folds weights. Their methodological conclusions were unchanged, and variant-level results from fold 0 were not used further. The difference between two equally valid trained models was taken as a measure of model uncertainty in track-level predictions.
+ 
+For every variant and track, the summed reference and alternate signals in the scoring window were saved alongside the score. This distinguishes a fold change at an accessible element from one at a site with little baseline signal. Each run also recorded:
+- the weights file and its checksum
+- software versions and device
+- scoring parameters
+- the code commit
  
 ### 7. Output track annotation and padding
  
@@ -197,3 +211,68 @@ For a denominator to correct for track-specific scale, it should reflect a prope
 
  
 ---
+
+### 11. Matched non-associated variants as the normalisation reference
+ 
+#### 11.1 Rationale
+ 
+A per-track reference built from variants associated with another trait carries that trait's tissue biology and the larger effects typical of associated variants (Section 10; lab notebook Session 17). We therefore built the reference from variants with no association to the trait, matched to the lead variants on two properties that influence predicted regulatory effects:
+ 
+- **Distance to the nearest protein-coding gene.** Regulatory elements are concentrated in and near genes, and GWAS lead variants are enriched there.
+- **Allele frequency.** Purifying selection keeps large-effect regulatory variants rare, and GWAS power favours common variants.
+Without matching, differences between leads and reference variants would partly reflect genomic context and frequency rather than association.
+ 
+#### 11.2 Distance to genes
+ 
+**Source.** Distances were computed locally from the GENCODE release 50 comprehensive annotation (GRCh38, Ensembl 116; checksum verified against the release's published value). Genes of type protein_coding were used.
+ 
+**Excluded genes:**
+- **Readthrough genes:** gene tagged readthrough_gene, or all transcripts tagged readthrough_transcript. These span two neighbouring genes and would otherwise place intergenic variants inside a gene. GENCODE's own protein-coding gene count also excludes them; 19,442 genes remained, matching that count.
+- chrY copies of pseudoautosomal genes.
+**Two distances per variant:**
+- **Gene-body distance:** zero if the variant lies within any gene's span, otherwise the distance to the nearest gene boundary.
+- **TSS distance:** distance to the nearest gene-level transcription start site (gene start on the plus strand, end on the minus strand).
+Ties were resolved towards the gene on the left. The implementation used binary search over sorted gene coordinates. It was verified against a brute-force calculation on 20,800 random positions with no discrepancies.
+ 
+**Validation.** For the 173 schizophrenia leads, the nearest-TSS gene and distance were identical to an independent Ensembl REST annotation for 160 of 164 leads. Three of the four differences arose from the REST query's ±500 kb window, which misses genes lying wholly outside it; the fourth was attributed to a readthrough gene.
+ 
+#### 11.3 European allele frequency
+ 
+**Source.** Allele frequencies were taken from the 1000 Genomes Project high-coverage (30×) phased panel on GRCh38. We used the panel's European counts computed from the 2,504 unrelated samples (503 Europeans), which excludes trio children whose alleles duplicate their parents'. Using one reference panel for all traits places every trait's variants on the same frequency scale.
+ 
+**Matching.** A panel record was accepted only if its position and both alleles matched the variant, so insertions, deletions and other variants at the same position were never used. The frequency of the reported effect allele was computed from allele counts and folded to the minor allele frequency (MAF). Folding is independent of strand, so the MAF is correct for palindromic variants.
+ 
+**Validation:**
+- 172 of 173 schizophrenia leads and all 79 T1D leads were found in the panel.
+- Frequencies correlated with each study's own control or cohort frequencies at r = 0.997, and no variant differed by more than 0.06.
+- The unmatched schizophrenia lead lies in a tandem repeat in which the panel reports no variant at that position. Its frequency was taken from the GWAS controls and labelled.
+#### 11.4 Bins
+ 
+**Grid.** Variants were assigned to a grid of five MAF bins by five distance bins. Bin edges were stored and reused so that every trait and every reference variant is binned identically.
+ 
+**Distance definition.** Quantiles of gene-body distance could not be used: 66% of schizophrenia leads (63% of T1D leads) lie within a gene, giving a distance of exactly zero. We therefore compared two definitions:
+- TSS distance in quintiles
+- an "inside a gene" bin plus quantiles of the intergenic distances
+TSS distance spread the leads evenly across all 25 cells. The definition used for the final analysis is [to be decided; TSS distance proposed].
+ 
+**Edges.** Edges derived from the leads themselves were not transferable between traits, and left the rarest bin unbounded below. Edges derived from genome-wide common variants (Section 11.5) were therefore proposed. [Final choice to be recorded.]
+ 
+#### 11.5 Candidate reference variants
+ 
+**Rules.** Candidates were drawn from the PGC3 European summary statistics. Variants were eligible if they:
+- had p > 0.5
+- were single-nucleotide and autosomal
+- had MAF ≥ 0.01
+- had imputation INFO ≥ 0.9
+- lay outside the extended MHC
+- lay more than 1 Mb from every schizophrenia lead, so they are not in linkage disequilibrium with an association signal
+Of 7,659,767 variants, 2,273,875 were eligible.
+ 
+**Sampling.** A uniform random sample of 20,000 was drawn in a single pass by reservoir sampling (fixed seed). The sample was processed exactly as the leads: liftover to GRCh38, gene distances and European MAF. Variants that failed liftover (18) or lacked a panel match (65) were excluded from selection rather than imputed.
+ 
+#### 11.6 Bin pools and scoring
+ 
+For a bin, reference variants were drawn at random from the candidates in that bin (fixed seed). Any candidate within 1 Mb of one already drawn was skipped, so the pool variants are independent. Before scoring, the pool's MAF and distance distributions were compared with those of the bin's leads. Pool variants were scored with the same model, weights and code as the leads (Section 6).
+ 
+[Results and the final form of the per-track reference: to be written after the 500-variant analysis.]
+ 

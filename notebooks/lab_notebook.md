@@ -1598,3 +1598,346 @@ The `drop_low_denominator/` copies are the same figures without the 10 flagged t
 ⬜ Choo's decision on moving to matched controls now.
 ⬜ If yes: `phase1/select_matched_controls.py` → match-quality check → ISM on 50 matched SNPs → pooled + per-SNP ratio.
 ⬜ Fix the clipped slope-plot title.
+
+## Session 18 (F1) — November 18–23, 2026: matched-SNP design, saved baselines, weights decision
+
+**Goal:**
+- record Choo's matched-SNP design from the Nov 18 meeting
+- before more model runs, settle two scoring decisions from the review (`docs/scoring_interpretation_review.md`): (A) model weights and (C) saving the baseline signal
+
+### Nov 18 meeting with Choo: decisions
+- **Move from the control GWAS to matched SNPs.**
+  - Any single control trait brings its own tissue biology (Session 17: T1D's ruler is not neutral in immune tracks).
+  - Using several control traits would cost too much.
+- **Choo's design:**
+  1. Add two features to the SCZ lead table: **distance to the nearest protein-coding gene** (from a GENCODE GTF) and **European MAF** (1000 Genomes; Choo to send the Hoffman2 path).
+  2. **Bin** each feature into quantiles (4–5 each), giving up to 25 bins.
+  3. **Pool per bin:** 10–20 SNPs with no SCZ association (p > 0.5), built once and reused across GWAS inputs. At analysis time it is cross-referenced against each trait, so it may shrink (e.g. 20 → ~15).
+  4. **Normalisation:** each risk SNP is compared with the ISM output of its bin's pool.
+  5. **Build order:** set up one bin first, then automate.
+  - *Correction (Nov 23):* the pool is 10–20 SNPs per bin, not a single draw.
+- **Course logistics:** the 198A write-up is optional, and 198A will be graded incomplete regardless, so the priority is a start-to-finish pipeline. 198B poster vs video is still unclear.
+- Aryana agreed with all five scoring-review recommendations (A–E) on Nov 22.
+
+### Step 1: save the window sums, add a `--weights` option, record provenance (`ecd96da`)
+**Why save the sums:**
+- The score is log2((Σ ALT + 1)/(Σ REF + 1)) over the 501 bp window, and only the ratio was kept.
+- A large fold change at a closed site (tiny Σ REF) and at an open element are different biology, and the ratio alone can't tell them apart.
+- Saving Σ REF and Σ ALT costs nothing extra.
+
+**Changes to `run_ism_pilot.py`:**
+- New columns `ref_window_sum` and `alt_window_sum`, appended at the end. They are raw sums before the +1, formatted to 9 significant figures; at 7 figures they did not reproduce the score exactly. `compute_variant_effect` is untouched.
+- `--weights PATH` option. The default stayed fold 0 until Step 2. `ism_with_cache.py run` passes extra arguments through.
+- `<output>.run.json` records:
+  - weights file, md5 and bytes
+  - alphagenome-pytorch, torch and numpy versions; device
+  - sequence length, mask window, pseudocount, modalities
+  - input file
+  - git commit (flagged if the script was modified)
+  - start and finish times; SNPs in and scored
+- Slope-plot title in `tissue_profiles.py` split over two lines (it was clipped).
+
+**New script, `phase2/compare_score_runs.py`:**
+- compares two score files per SNP × modality, real tracks only
+- statistics: Spearman, Pearson, slope, sign agreement at |score| ≥ 0.05, top-20 overlap, median and maximum absolute difference
+- numpy only, because scipy is not installed on the Mac or Hoffman2. Its correlations matched scipy to 2.4 × 10⁻¹⁵ over 300 random tests with ties.
+
+**Check, 1 SNP with real model and fold 0:**
+- rs58120505 reproduced October exactly (ATAC track 0: 0.007844).
+- The sums reproduce the score: log2(14.7599869/14.6799507) = 0.007844.
+- Comparison: Spearman 1.0000, maximum difference 0.0000.
+
+### Step 2: fold 0 vs all-folds weights (`451a115`; default switched `90582c5`; full record in `docs/weights_decision.md`)
+**Why:**
+- Fold 0 is a cross-validation model trained with a quarter of the genome held out.
+- The PyTorch port recommends `model_all_folds.safetensors` (md5 `f26622eb9042b251789b048119d6d4ab`, 920,635,044 bytes). The repo has no distilled model.
+
+**Rule, fixed before looking:**
+- median Spearman ≥ 0.95, sign agreement ≥ 0.95, and pilot conclusions unchanged → switch, and fold-0 results stand (labelled)
+- otherwise → switch and redo the Session 17 analyses
+
+**Result:**
+- The 40 SNPs (10 pilot, 10 random control, 20 T1D) took about 13 s/SNP on the Mac (MPS).
+- **Median Spearman 0.75–0.90 in every set and modality → rule not met.**
+- Overall scale is unchanged (summed |score| ratio 0.98–1.01).
+- The disagreement is real, not just noise in near-zero tracks: on tracks with |score| ≥ 0.05, Spearman is still about 0.8.
+
+**Session 17 redone with all-folds:**
+- ruler split-half 0.34 → 0.51 (20 SNPs)
+- T1D vs random ruler −0.37
+- immune ruler 1.54× the median track
+- the threshold is still not discriminating
+- specificity ranking across the 20 SNPs: ρ = 0.96 between weight sets
+
+**SNP level:** rs1198588 lost its brain lean.
+- Specificity 2.97 → 0.42; raw CNS mean |score| 0.219 → 0.049, so the change is in the model output.
+- rs2238057 rose (0.48 → 1.29).
+
+**Decision:**
+- All-folds is the default (`run_ism_pilot.py` md5 `67fb0fa39a54060dc5e282d18677892f`).
+- Session 17's method conclusions stand. Fold-0 SNP-level results are superseded and stay labelled.
+
+**Implication:** two equally valid trained models disagree at the track level. The pipeline needs a model-robustness step (open question).
+
+**Runtime:** 13 s/SNP at 131 kb with cached sequences, so 173 leads take about 40 min. A GPU is needed only for the 1 Mb test.
+
+### Status
+✅ Window sums and provenance saved with every run
+✅ All-folds weights adopted; Session 17 conclusions replicated
+⬜ Model-robustness step (ensemble vs flagged-only), for Choo
+⬜ 1 Mb vs 131 kb test (needs a GPU)
+
+---
+
+## Session 19 (F2) — November 23–25, 2026: matching features, bins, candidate pool, first matched pool
+
+**Goal:** build Choo's matched-SNP design end to end for one bin:
+- features for the leads
+- bins
+- a reusable candidate pool
+- one bin's pool, drawn and scored
+
+### 1. Distance to the nearest protein-coding gene (`phase1/add_matching_features.py`, `7cb26ab`)
+**Biology:**
+- Regulatory DNA (promoters, enhancers, open chromatin) is concentrated in and near genes. A variant there is more likely to sit in an element and to have a larger predicted effect.
+- GWAS leads are enriched in genes. If a lead and a random variant differ in effect size, part of that difference would just reflect being near a gene, so distance must be matched.
+
+**Annotation:**
+- GENCODE release 50, comprehensive, reference chromosomes, GRCh38 (Ensembl 116)
+- `gencode.v50.annotation.gtf.gz`, 124,527,720 bytes, md5 `2d273848c6068682fabea72fae4896a9` (matches GENCODE's `MD5SUMS`)
+- Kept outside the repo, in `reference/` (ignored by `*.gz`).
+
+**How the code works:**
+- It reads only `gene` and `transcript` lines and keeps genes with gene_type `protein_coding`.
+- It drops:
+  - **readthrough genes:** gene tagged `readthrough_gene`, or every transcript tagged `readthrough_transcript`
+  - chrY PAR copies
+- Per chromosome, genes are held as sorted numpy arrays.
+- **Gene-body distance:**
+  - 0 if any gene contains the SNP. Found by looping over genes against sorted SNP positions, so each gene touches only its own SNPs.
+  - otherwise, the nearer of the largest gene end to the left and the smallest gene start to the right. Found by binary search, so millions of SNPs run in seconds.
+- **TSS distance:** gene-level TSS (start on +, end on −); nearest by binary search, signed SNP − TSS. This is the same definition and sign as `annotate_snps.py`.
+- **Ties go to the left gene.**
+- **Safety checks:**
+  - the GTF's `##description` must contain the expected build
+  - the input is read twice (positions, then streamed rows), so memory holds positions only
+  - the run stops if the input was already annotated
+- **Columns added:** `pc_body_dist_bp`, `nearest_pc_body_gene`, `n_pc_genes_overlapping`, `pc_tss_dist_bp`, `nearest_pc_tss_gene`.
+
+**Why readthrough genes are excluded:**
+- they span two neighbouring genes, so including them would put SNPs between those genes "inside a gene"
+- GENCODE's own protein-coding count excludes them
+- 20,107 protein-coding genes − 665 readthrough = **19,442 used**, exactly GENCODE 50's published count
+
+**Tests before real data:**
+- hand-built edge cases: boundaries, overlapping and nested genes, minus strand, readthrough by tag and by transcripts, ties, a chromosome with no genes
+- brute force on 20,800 random SNPs: 0 mismatches
+- 4 M SNPs in 17 s, 0.6 GB
+
+**Results:**
+
+| | Inside a gene | Gene-body distance, 75th pct | 90th pct | Median \|TSS\| |
+|---|---|---|---|---|
+| SCZ (173) | 65.9% | 24 kb | 285 kb | 64 kb |
+| T1D (79) | 63.3% | 9 kb | 41 kb | 24 kb |
+
+**Cross-check against `annotate_snps.py` (Ensembl REST, ±500 kb window):**
+- 160/164 leads: same nearest-TSS gene and the same signed distance to the base pair
+- 114/114: the containing gene appears in Ensembl's overlapping genes
+- 4 differences:
+  - **3 come from Ensembl's window** (rs3791710, rs9454727, rs6549963). A very large gene reaching into the window was picked, while the truly nearest TSS belongs to a gene lying wholly outside the window. The GTF answer is correct.
+  - **1, rs61937595 (Ensembl ENSG00000258830):** attributed to a readthrough gene. Not yet confirmed with `--keep-readthrough`.
+
+### 2. European MAF from 1000 Genomes (`phase1/add_eur_maf.py`, `f9ce573`; outputs `e72391f`)
+**Biology:**
+- Frequency is linked to effect size: purifying selection keeps large-effect regulatory variants rare.
+- GWAS power is highest for common variants, so leads skew common.
+- Matching MAF stops "lead vs pool" from becoming "common vs rare".
+- A shared reference panel, rather than each GWAS's own frequencies, puts every trait on one scale, so the pool is reusable.
+
+**Panel:**
+- `/u/project/cluo/chliu/Reference/BB1000Genomes`: 1000 Genomes high-coverage (30×) phased panel, 3,202 samples, GRCh38, one indexed VCF per chromosome
+- Its INFO already has European counts from the **2,504 unrelated** samples (`AF/AC/AN_EUR_unrel`; AN = 1006, i.e. 503 Europeans). No sample list is needed; the pedigree file has no population column anyway.
+- Unrelated samples only, so trio children don't double-count their parents' alleles.
+- **Checks:**
+  - contigs are named `chr12`
+  - rs2007044 is at chr12:2,235,794 (12:2235794:A:G, AF_EUR_unrel 0.366), with nothing at its hg19 position, so the panel is GRCh38
+- The PLINK copy (`BBPlink1000Genomes`, pgen) was not used: it needs plink2, which Hoffman2 lacks (only plink 1.9), and its pvar is 82 GB.
+
+**How the code works:**
+- Per chromosome, it writes the lead positions to a regions file and runs `bcftools query -R` (indexed lookups) for `AF/AC/AN_EUR_unrel`, `HWE_EUR`, `ExcHet_EUR`.
+- **A record matches only if the position is equal and {REF, ALT} = {a1, a2}.** Indels or SVs at or spanning the position never match. Duplicates returned by overlapping regions are removed.
+- f(a1) = AC/AN if a1 is ALT, else 1 − AC/AN; MAF = min(f, 1 − f).
+- MAF is strand-free, so palindromic SNPs (32 SCZ leads) are safe. For palindromic SNPs whose frequency fits the other strand better, only `eur_af_a1` would be affected, and those are flagged.
+- Each SNP gets a status: `matched`, `not_in_panel`, `allele_mismatch` or `multiple_matches`.
+- If the table has a GWAS frequency column, the log compares the two.
+- Tested against a mock indexed panel (built with pysam's bcftools) covering every status, a spanning deletion, low AN and a missing file.
+
+**Results:**
+
+| | Matched | r with GWAS frequency (a1) | Median \|diff\| | Max \|diff\| | MAF range |
+|---|---|---|---|---|---|
+| SCZ (173) | 172 (1 not in panel) | 0.9966 (PGC3 FCON) | 0.010 | 0.052 | 0.052–0.499 |
+| T1D (79) | 79 | 0.9969 | 0.013 | 0.048 | 0.004–0.477 |
+
+- No SNP differs from its GWAS frequency by more than 0.10, so no palindromic lead looks flipped.
+- Two T1D leads have 1000G EUR MAF < 0.01. They passed the 1% filter in the GWAS's own cohorts; 503 Europeans give a different estimate.
+
+**The missing SCZ lead, rs2600490 (chr8:1,074,114, DLGAP2 intron):**
+- the position is right: hg38 base C is one of its alleles, and Ensembl VEP recognises it there
+- the panel shows a ~60 bp tandem repeat there (many repeat-unit deletions, a `<DEL>`, rare SNVs at 1,074,109 / 117 / 138 / 158), but no record at 1,074,114
+- a common SNV (PGC3 frequency 0.82) is missing, which fits a site removed by the panel's QC in a repeat short reads can't map
+- MAF taken from PGC3 controls (0.177), labelled `gwas_fallback`
+- its signal may tag repeat variation
+
+### 3. Bins (`phase1/assign_bins.py`, `849df1f`)
+**Logic:**
+- MAF cut into `--n-maf` quantile bins; distance into `--n-dist`, with two definitions:
+  - `tss`: |pc_tss_dist_bp|, quintiles
+  - `body`: bin 1 = inside a gene; intergenic SNPs cut into 4 quantile bins
+- Edges are inner quantiles, written to JSON (`--save-edges`) and reapplied with `--edges`. A value equal to an edge goes to the upper bin.
+- Where `eur_maf` is blank, the GWAS frequency is used, labelled `gwas_fallback`.
+- The log prints the lead grid.
+
+**Why two distance definitions (flagged for Choo):**
+- 66% of SCZ leads have gene-body distance exactly 0, so all quintile edges would be 0 and the axis would collapse
+- TSS distance keeps the "near a gene" idea without the tie, and separates SNPs the gene-body distance lumps together: inside genes, the median |TSS| is 45 kb
+- the two distances are only loosely related (Spearman 0.41)
+
+**Results with provisional edges from the 173 SCZ leads:**
+- MAF edges 0.188 / 0.282 / 0.352 / 0.432
+- **TSS edges 11 / 40 / 110 / 349 kb:** 3–11 leads per cell, no empty cells
+- **Body edges (inside | 22 / 78 / 330 kb):** an inside row of 114 leads (19–26 per cell); intergenic rows 14–15 each, with 4 single-lead cells
+- **T1D through the SCZ TSS edges:** the farthest row holds 1 lead; 4 empty cells; 27 leads in the rarest column. T1D leads sit nearer genes and are rarer, so trait-specific edges don't transfer.
+
+### 4. Candidate pool: 20,000 random non-associated PGC3 variants (`phase1/sample_pool_candidates.py`, `7c9a392`; MAF `cf339d3`)
+**Rules, and why:**
+- **PGC3 p > 0.5:** not associated (Choo)
+- **SNV, autosomal**
+- **MAF ≥ 0.01** (FCON)
+- **IMPINFO ≥ 0.9:** well-imputed genotypes, so the variant is real and its frequency reliable
+- **outside the MHC** (hg19 chr6:25–34 Mb): extreme long-range LD and diversity
+- **more than 1 Mb from every SCZ lead** (lead hg19 positions): not in LD with a real association signal. LD in Europeans mostly decays within a few hundred kb, so 1 Mb is conservative.
+
+**How the code works:**
+- It streams the PGC3 file once (header after the `##` lines) and applies the rules in order, counting each removal.
+- Lead windows are checked by binary search over sorted lead positions.
+- **Reservoir sampling** keeps a uniform random 20,000 of the eligible variants in one pass (seed 2026).
+- Output is in the lead-table format, in hg19.
+
+**Why a sample and not all eligible variants:**
+- reference-panel MAF for about 2.3 M sites needs a long genome-wide extraction, while 20,000 give hundreds per bin
+- a random sample of common variants is also exactly what genome-wide bin edges need
+
+**Tests:**
+- stand-in file of 400,000 rows with every failure type: every output row passes every rule (checked by an independent re-implementation), and the eligible count matches exactly
+
+**Results:**
+- 7,659,767 rows; removed: p ≤ 0.5 4,555,457; INFO < 0.9 566,767; MHC 7,920; near a lead 255,748; SNV / autosome / MAF 0 each (PGC3 is pre-filtered)
+- **Eligible 2,273,875; sampled 20,000**
+- **Liftover:** 19,982 lifted; excluded 10 unmapped, 3 alt contig, 5 strand flip
+- **Gene distance:** 42.8% inside a gene (leads 66%); median |TSS| 97 kb (leads 64 kb). Leads are enriched in and near genes, which justifies matching on distance.
+- **MAF:** 19,917 matched (99.7%), 59 not in panel, 6 allele mismatch; r = 0.998 with FCON; 4 differ by > 0.10 (one 0.999 vs 0.489, probably a different variant)
+  - 293 have 1000G MAF < 0.01; MAF quantiles 0.043 / 0.105 / 0.150 / 0.204 / 0.337 (leads median about 0.32)
+  - random variants skew rare
+- **Per bin (lead edges):** every bin has ≥ 183 candidates with 1000G MAF. The rarest MAF column holds 57% of candidates.
+
+### 5. Bin edges: lead quantiles vs genome-wide (ad hoc analysis, Nov 25)
+Edges were computed from the candidates with 1000G MAF, and the leads were placed on them.
+
+| Edges from | MAF edges | TSS edges (kb) | SCZ empty cells (range per cell) | T1D empty | Within-cell match, SCZ (median / max \|ΔMAF\|; median \|log2 distance ratio\|) |
+|---|---|---|---|---|---|
+| SCZ leads | 0.188 / 0.282 / 0.352 / 0.432 | 11 / 40 / 110 / 349 | 0 (3–11) | 4 | 0.011 / 0.074; 0.26 |
+| Candidates, MAF ≥ 0.01 | 0.046 / 0.109 / 0.207 / 0.340 | 22 / 62 / 147 / 370 | 5 (0–22); no lead in the rarest column | 6 | — |
+| **Candidates, MAF ≥ 0.05** | **0.098 / 0.169 / 0.259 / 0.373** | **22 / 62 / 148 / 370** | **0 (1–18)** | 4 (6 T1D leads < 0.05) | **0.012 / 0.031; 0.15** |
+
+With lead edges, the within-cell mismatch is concentrated in the rarest column: candidates have median MAF 0.07 vs the leads' 0.11–0.14, because that bin has no lower bound.
+
+**Proposal:**
+- edges from genome-wide common variants (MAF ≥ 0.05)
+- pool candidates restricted to MAF ≥ 0.05
+- an extra 0.01–0.05 bin for traits with rarer leads
+
+These are reusable across traits and match well within cells. T1D's empty far-from-gene cells are biology, not a failure.
+
+### 6. One bin's pool (`phase1/select_bin_pool.py`, `0362eb6`) and its scores (`cd534c7`)
+**How the code works:**
+- It prints leads / candidates for every bin and picks the bin with the most leads (or `--bin`).
+- It keeps candidates with 1000G MAF only (as for the leads).
+- It shuffles them (seed 2026) and takes them in order, skipping any within 1 Mb of one already taken, so pool SNPs are independent and not in one LD block or element.
+- It compares the pool's MAF and distance with the bin's leads.
+
+**Result, D4_M4** (TSS 110–349 kb, MAF 0.352–0.432; 11 leads, including pilots rs58120505 and rs2238057):
+- 515 candidates; 20 drawn; none skipped
+- **Match:** MAF 0.374 [0.356–0.423] vs leads 0.399 [0.354–0.429]; TSS 151 [112–346] vs 182 [111–270] kb
+- ISM: all-folds weights (run.json md5 confirmed), commit `0362eb6`, MPS, 20/20 SNPs in 4.5 min
+
+### 7. What the first pool shows as a ruler (ad hoc analysis, DNase, 198 tracks, all-folds)
+**Typical effect size:**
+
+| Set | Mean \|score\| over all SNP × track | Per-SNP median |
+|---|---|---|
+| Pool (D4_M4) | 0.046 | 0.030 |
+| Random SCZ controls (p > 0.5) | 0.046 | 0.037 |
+| T1D leads | 0.072 | 0.048 |
+| SCZ pilots | 0.098 | 0.052 |
+
+Non-associated variants share a scale. Trait-associated variants (T1D, SCZ) are larger, as expected if they are enriched in functional elements.
+
+**Per-track pattern:**
+- split-half reliability of the pool ruler: 0.25 (10 vs 10), about 0.40 for 20 (Spearman–Brown). For the T1D ruler with this run's splits: 0.38 → 0.55.
+- ruler agreement across tracks (Spearman): pool vs random −0.23; pool vs T1D 0.10; random vs T1D −0.37
+- the largest pool SNP supplies a median 28% of each track's ruler; the loudest SNP is 8.4× the median
+- the pool's loudest category, anterior eye (2 tracks), is noise
+
+**Scale factor:** median over tracks of pool ruler / random ruler = 0.88.
+
+**Pilots in this bin**, each track |score| divided by each ruler, then averaged per category:
+
+| Pilot | Ruler | CNS | Body mean | CNS / body | Top body category |
+|---|---|---|---|---|---|
+| rs58120505 | pool | 1.41 | 0.52 | 2.74 | endocrine |
+| rs58120505 | random | 1.67 | 0.62 | 2.67 | CNS non-neural |
+| rs58120505 | T1D | 0.73 | 0.33 | 2.19 | skeletal muscle |
+| rs2238057 | pool | 3.82 | 1.15 | 3.32 | heart |
+| rs2238057 | random | 4.31 | 1.29 | 3.34 | skeletal muscle |
+| rs2238057 | T1D | 2.19 | 0.75 | 2.91 | heart |
+
+- The brain/body balance is stable across non-associated rulers.
+- The "top body tissue" changes with the ruler.
+- The T1D ruler roughly halves absolute sizes.
+
+**Conclusion:**
+1. **The matched pool gives the right scale** (that of ordinary variants), which the T1D ruler did not.
+2. **A 20-SNP pool cannot give a per-track pattern.** Effects are heavy-tailed, so a few SNPs dominate each track's mean.
+3. **Proposal: ruler(bin, track) = pattern(track) × factor(bin).**
+   - pattern from all non-associated SNPs together. At about 500 SNPs the expected reliability is about 0.94 by Spearman–Brown from 0.25 at 10, assuming bins share a pattern.
+   - factor per bin from its own pool, with a robust statistic, since per-SNP sizes are heavy-tailed
+4. **Valid only if there is no bin × track interaction.** That's what the next run tests.
+
+### 8. Started: 500 random common non-associated SNPs (`phase1/draw_scoring_sample.py`, md5 `926d3e60d5d380f485b067cdf2dde87e`)
+**Rules:** 1000G-matched, MAF ≥ 0.05, |1000G − FCON| ≤ 0.10, excluding the 20 already scored, ≥ 1 Mb apart, seed 2026.
+
+**Draw:**
+- removed: 65 without a 1000G match, 4,521 with MAF < 0.05, 3 whose frequencies disagree, 20 already scored
+- 15,373 eligible; 500 drawn; 190 skipped for spacing
+- per cell of the MAF ≥ 0.05 genome-wide grid: 12–27
+
+**Why:**
+- these scores serve every remaining design choice (distance definition, edges, ruler)
+- they allow estimating the track pattern and testing the bin × track interaction directly
+
+**ISM:** running on the Mac since Nov 25, about 2 h.
+
+### Status
+✅ Lead features (gene/TSS distance, EUR MAF) for SCZ and T1D
+✅ Bins, both distance versions; provisional lead edges
+✅ 20,000-variant candidate pool with features
+✅ One bin's pool drawn and scored
+✅ Scale vs pattern finding
+🔄 500-SNP null scoring (running)
+⬜ Choo: distance definition, bin edges, ruler design, model robustness, missing-from-panel leads
+⬜ Analysis script for the 500-SNP run (pattern estimate, bin × track interaction, factor per bin); replaces this session's ad hoc analyses
+⬜ Normalisation step in `tissue_profiles.py` (matched mode) → pilots end to end → 173 leads → T1D reuse check
+⬜ Confirm rs61937595 with `--keep-readthrough`
+⬜ Remove the unused `import os` in `add_eur_maf.py` (cosmetic)
