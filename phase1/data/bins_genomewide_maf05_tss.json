@@ -1,0 +1,20 @@
+{
+  "distance": "tss",
+  "maf_edges": [
+    0.09841,
+    0.168986,
+    0.259443,
+    0.372763
+  ],
+  "dist_edges_bp": [
+    22514.0,
+    62406.0,
+    147803.0,
+    369649.0
+  ],
+  "maf_floor": 0.05,
+  "source": "phase1/data/pool_candidates_scz_20k_hg38.features.tsv",
+  "n_snps": 15396,
+  "created": "2026-12-04T15:22:47",
+  "rule": "genome-wide: quantiles of 1000G-matched random non-associated variants with eur_maf >= maf_floor; inner edges; a value equal to an edge goes to the upper bin; bins numbered from 1"
+}

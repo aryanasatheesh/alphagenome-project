@@ -1,0 +1,30 @@
+plot_raw_scores.py  2026-12-04T15:22:48
+198 main-analysis DNASE tracks
+set                       SNPs   median     90th      max   (per-SNP mean |score|)
+Null (518)                 518   0.0291   0.0969   0.5667
+Random controls (10)        10   0.0366   0.0855   0.1215
+T1D leads (20)              20   0.0478   0.1474   0.2626
+SCZ pilots (10)             10   0.0519   0.1549   0.5393
+
+Track loudness for the null (Null (518)), relative to the median track (10% trimmed mean |score|): range 0.40 to 1.41 (3.5-fold)
+  endocrine                      2 tracks  median 1.25  range 1.21-1.29
+  embryonic_extraembryonic       9 tracks  median 1.19  range 0.54-1.35
+  reproductive_breast            7 tracks  median 1.18  range 0.72-1.29
+  PNS_neural_crest               3 tracks  median 1.16  range 1.00-1.18
+  CNS_non_neural                 1 tracks  median 1.14  range 1.14-1.14
+  digestive                     13 tracks  median 1.13  range 0.62-1.20
+  liver                          3 tracks  median 1.13  range 1.09-1.19
+  heart                         12 tracks  median 1.10  range 0.83-1.23
+  skin                           6 tracks  median 1.08  range 0.61-1.16
+  lung_airway                    8 tracks  median 1.04  range 0.81-1.25
+  skeletal_muscle               10 tracks  median 1.04  range 0.88-1.23
+  stem_cell_derived_other       14 tracks  median 1.02  range 0.54-1.41
+  neural_stem_cell_derived       4 tracks  median 0.99  range 0.66-1.23
+  immune_blood                  31 tracks  median 0.95  range 0.40-1.18
+  eye_anterior                   2 tracks  median 0.94  range 0.94-0.95
+  kidney_urinary                15 tracks  median 0.93  range 0.53-1.18
+  stromal_connective_adipose    24 tracks  median 0.92  range 0.58-1.33
+  eye_retina                     3 tracks  median 0.92  range 0.91-1.35
+  CNS                           16 tracks  median 0.85  range 0.44-1.18
+  vascular                      15 tracks  median 0.84  range 0.55-1.19
+Written: results/figures/raw_scores/fig3_raw_score_distributions.png

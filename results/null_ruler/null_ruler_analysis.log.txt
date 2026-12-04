@@ -1,0 +1,71 @@
+null_ruler_analysis.py  2026-12-04T15:22:49
+Edges: phase1/data/bins_genomewide_maf05_tss.json (MAF 0.098 / 0.169 / 0.259 / 0.373; |TSS| kb 22.5 / 62.4 / 147.8 / 369.6)
+Tracks: 198 main-analysis DNASE tracks in 20 categories; seed 2026; 200 splits/permutations per estimate
+
+== B. Null set ==
+  random500: 498 SNPs with scores, 500 with features -> 498 used
+  pool_D4M4: 20 SNPs with scores, 20 with features -> 20 used
+  Null SNPs used: 518. Per cell (rows D1 nearest..D5; columns M1 rarest..M5):
+      15   21   11   26   15   | D1 total 88
+      16   23   25   15   26   | D2 total 105
+      27   16   23   22   30   | D3 total 118
+      20   22   18   19   26   | D4 total 105
+      27   22   22   13   18   | D5 total 102
+     105  104   99   95  115   <- M totals
+  Per-SNP mean |score|: median 0.0291, 90th pct 0.0969, 99th 0.2865, max 0.5667 (19.5x the median)
+  Largest single SNP's share of a track's summed |score|: median over tracks 0.039 (with all 518 SNPs; it was 0.28 with the 20-SNP pool)
+
+== D1. Estimator for the track pattern (split-half reliability, halves of 259 SNPs, 200 splits) ==
+  trim10         r_half 0.882   -> all 518 SNPs (Spearman-Brown) 0.938
+  median         r_half 0.852   -> all 518 SNPs (Spearman-Brown) 0.920
+  scaled_median  r_half 0.826   -> all 518 SNPs (Spearman-Brown) 0.905
+  mean           r_half 0.789   -> all 518 SNPs (Spearman-Brown) 0.882
+  scaled_mean    r_half 0.746   -> all 518 SNPs (Spearman-Brown) 0.854
+  CHOSEN: trim10
+
+== D2. Reliability of the track pattern vs number of SNPs (trim10) ==
+  n =   10: r 0.241  (5-95%: -0.252 to 0.690)
+  n =   20: r 0.400  (5-95%: -0.020 to 0.740)
+  n =   30: r 0.521  (5-95%: 0.096 to 0.802)
+  n =   50: r 0.604  (5-95%: 0.227 to 0.853)
+  n =   75: r 0.700  (5-95%: 0.422 to 0.865)
+  n =  100: r 0.742  (5-95%: 0.512 to 0.898)
+  n =  150: r 0.809  (5-95%: 0.590 to 0.913)
+  n =  200: r 0.854  (5-95%: 0.741 to 0.936)
+  n =  250: r 0.886  (5-95%: 0.771 to 0.947)
+  n =  259: r 0.889  (5-95%: 0.802 to 0.948)
+  Pattern from all 518 SNPs: reliability 0.941
+  SNPs needed for reliability 0.8 (Spearman-Brown from n = 20): about 120
+  SNPs needed for reliability 0.9 (Spearman-Brown from n = 20): about 270
+
+== D3. Do MAF rows and distance columns share the track pattern? ==
+  M1  n 105: r 0.826 (random groups of this size: median 0.869, 5th pct 0.651; p 0.275); reliability group 0.701, rest 0.935; disattenuated 1.020
+  M2  n 104: r 0.902 (random groups of this size: median 0.866, 5th pct 0.650; p 0.795); reliability group 0.802, rest 0.914; disattenuated 1.054
+  M3  n  99: r 0.767 (random groups of this size: median 0.855, 5th pct 0.588; p 0.180); reliability group 0.723, rest 0.935; disattenuated 0.933
+  M4  n  95: r 0.905 (random groups of this size: median 0.850, 5th pct 0.607; p 0.850); reliability group 0.852, rest 0.913; disattenuated 1.026
+  M5  n 115: r 0.873 (random groups of this size: median 0.865, 5th pct 0.635; p 0.575); reliability group 0.684, rest 0.926; disattenuated 1.097
+  D1  n  88: r 0.744 (random groups of this size: median 0.847, 5th pct 0.563; p 0.205); reliability group 0.654, rest 0.933; disattenuated 0.953
+  D2  n 105: r 0.860 (random groups of this size: median 0.859, 5th pct 0.675; p 0.505); reliability group 0.780, rest 0.919; disattenuated 1.016
+  D3  n 118: r 0.726 (random groups of this size: median 0.869, 5th pct 0.652; p 0.115); reliability group 0.699, rest 0.936; disattenuated 0.898
+  D4  n 105: r 0.791 (random groups of this size: median 0.873, 5th pct 0.656; p 0.185); reliability group 0.758, rest 0.935; disattenuated 0.939
+  D5  n 102: r 0.771 (random groups of this size: median 0.859, 5th pct 0.603; p 0.195); reliability group 0.916, rest 0.903; disattenuated 0.848
+  D1 (nearest) vs D5 (farthest) directly: r 0.552 (random pairs of groups: median 0.783, 5th pct 0.541); disattenuated 0.723
+
+  Disattenuated r: median 0.984, minimum 0.848 (MAF rows 1.026 / min 0.933; distance columns 0.939 / min 0.848)
+  DECISION (rule fixed Dec 3): SHARED PATTERN: ruler R(bin, track) = P(track) x F(bin)
+
+== D5. Bin factors F(bin) (size of each null SNP relative to the shared pattern) ==
+  F per cell (median a_i; rows D1..D5, columns M1..M5):
+     0.0524  0.0201  0.0282  0.0380  0.0339
+     0.0401  0.0242  0.0367  0.0408  0.0266
+     0.0294  0.0270  0.0227  0.0304  0.0313
+     0.0319  0.0305  0.0191  0.0302  0.0276
+     0.0276  0.0320  0.0327  0.0210  0.0233
+  Spread of log F across cells: 0.0533; with bin labels shuffled: median 0.0520; p = 0.464 (do bins differ more than chance?)
+  By distance row (D1 nearest -> farthest): 0.0332 / 0.0358 / 0.0294 / 0.0271 / 0.0278
+  By MAF column (M1 rarest -> commonest): 0.0318 / 0.0303 / 0.0304 / 0.0347 / 0.0286
+  Trend (Spearman over SNPs): size vs |TSS| -0.065; size vs MAF -0.058
+
+  Check: first pool (20 SNPs) vs random SNPs in the same cells (77): median size 0.0303 vs 0.0301
+
+Written to results/null_ruler/: null_snps_binned.tsv, track_pattern.tsv, bin_factors.tsv, fig4_pattern_reliability.png, fig5_shared_pattern.png, fig6_bin_factors.png

@@ -1,0 +1,199 @@
+track_index	tissue_category	biosample_name	pattern_trim10	median_abs_score
+0	neural_stem_cell_derived	neuronal stem cell	0.660893	0.016095
+1	immune_blood	T-cell	1.010096	0.022116
+2	stem_cell_derived_other	endothelial cell	0.918705	0.024381
+3	CNS	astrocyte	0.925367	0.018403
+4	stem_cell_derived_other	mesenchymal stem cell	0.847161	0.018403
+5	stem_cell_derived_other	adipocyte	0.878637	0.017636
+6	stem_cell_derived_other	chondrocyte	1.029228	0.019499
+7	stem_cell_derived_other	hepatocyte	0.821474	0.019885
+8	stem_cell_derived_other	myocyte	1.029368	0.020986
+9	skeletal_muscle	skeletal muscle cell	1.139864	0.022780
+10	stem_cell_derived_other	endodermal cell	1.347179	0.030802
+11	immune_blood	B cell	0.525859	0.013383
+12	skin	keratinocyte	0.640571	0.014976
+13	embryonic_extraembryonic	trophoblast cell	0.967543	0.019501
+14	skeletal_muscle	skeletal muscle myoblast	1.080600	0.019432
+15	immune_blood	T-helper 1 cell	0.744711	0.019527
+16	immune_blood	T-helper 2 cell	0.860060	0.021152
+17	immune_blood	natural killer cell	1.013948	0.022854
+18	immune_blood	CD4-positive, alpha-beta T cell	0.839084	0.020161
+19	immune_blood	CD8-positive, alpha-beta T cell	0.945887	0.023002
+20	stromal_connective_adipose	hepatic stellate cell	0.584743	0.013810
+21	kidney_urinary	glomerular visceral epithelial cell	0.534501	0.013067
+22	neural_stem_cell_derived	glutamatergic neuron	1.106937	0.023069
+23	CNS_non_neural	choroid plexus epithelial cell	1.142524	0.024549
+24	heart	cardiac muscle cell	1.013177	0.019202
+25	immune_blood	memory B cell	0.704368	0.018799
+26	immune_blood	naive B cell	0.420456	0.010465
+27	immune_blood	CD4-positive, CD25-positive, alpha-beta regulatory T cell	0.609372	0.015525
+28	immune_blood	immature natural killer cell	0.399229	0.009943
+29	stem_cell_derived_other	hematopoietic multipotent progenitor cell	0.537292	0.011626
+30	immune_blood	suppressor macrophage	0.628537	0.013517
+31	immune_blood	inflammatory macrophage	0.625754	0.012456
+32	immune_blood	naive thymus-derived CD4-positive, alpha-beta T cell	1.015556	0.025187
+33	immune_blood	CD4-positive, alpha-beta memory T cell	1.063466	0.024820
+34	immune_blood	T-helper 17 cell	1.053250	0.022786
+35	immune_blood	naive thymus-derived CD8-positive, alpha-beta T cell	1.040660	0.024872
+36	immune_blood	central memory CD4-positive, alpha-beta T cell	0.401239	0.010777
+37	immune_blood	effector memory CD4-positive, alpha-beta T cell	1.001982	0.020430
+38	immune_blood	central memory CD8-positive, alpha-beta T cell	0.981753	0.023505
+39	immune_blood	CD8-positive, alpha-beta memory T cell	1.050535	0.022747
+40	immune_blood	effector memory CD8-positive, alpha-beta T cell	0.828305	0.019940
+41	immune_blood	T-helper 22 cell	1.056783	0.022166
+42	immune_blood	effector CD4-positive, alpha-beta T cell	1.014886	0.024206
+43	immune_blood	CD14-positive monocyte	0.582789	0.013897
+44	immune_blood	common myeloid progenitor, CD34-positive	0.838802	0.016766
+45	immune_blood	T follicular helper cell	1.029040	0.021150
+46	immune_blood	T-helper 9 cell	1.023379	0.021675
+47	reproductive_breast	epithelial cell of prostate	0.717099	0.016653
+48	digestive	epithelial cell of esophagus	0.858679	0.019206
+49	eye_anterior	non-pigmented ciliary epithelial cell	0.946174	0.019910
+50	kidney_urinary	epithelial cell of proximal tubule	0.814807	0.018939
+51	reproductive_breast	mammary epithelial cell	0.805263	0.017567
+52	lung_airway	bronchial epithelial cell	0.812557	0.017067
+53	stem_cell_derived_other	progenitor cell of endocrine pancreas	1.076427	0.025916
+54	stem_cell_derived_other	myotube	1.000826	0.021252
+55	kidney_urinary	kidney epithelial cell	0.822800	0.018975
+56	embryonic_extraembryonic	amniotic epithelial cell	1.210335	0.022219
+57	stromal_connective_adipose	fibroblast of the aortic adventitia	0.919421	0.018032
+58	stromal_connective_adipose	cardiac fibroblast	0.766104	0.015842
+59	stromal_connective_adipose	fibroblast of the conjunctiva	0.823937	0.019146
+60	stromal_connective_adipose	fibroblast of dermis	1.219856	0.025663
+61	stromal_connective_adipose	fibroblast of gingiva	0.823237	0.019718
+62	stromal_connective_adipose	fibroblast of lung	1.025552	0.019142
+63	stromal_connective_adipose	fibroblast of mammary gland	0.919201	0.019237
+64	stromal_connective_adipose	fibroblast of pulmonary artery	0.905429	0.018424
+65	stromal_connective_adipose	fibroblast of villous mesenchyme	0.975488	0.018211
+66	eye_anterior	iris pigment epithelial cell	0.935306	0.018744
+67	kidney_urinary	renal cortical epithelial cell	0.932340	0.020598
+68	eye_retina	retinal pigment epithelial cell	1.350436	0.028778
+69	vascular	smooth muscle cell of the brain vasculature	0.798935	0.017773
+70	CNS	astrocyte of the cerebellum	0.847498	0.019924
+71	CNS	astrocyte of the hippocampus	0.960752	0.021768
+72	CNS	astrocyte of the spinal cord	0.821051	0.018089
+73	vascular	endothelial cell of umbilical vein	0.618347	0.014184
+74	stromal_connective_adipose	stromal cell of bone marrow	1.010648	0.020463
+75	PNS_neural_crest	neural crest cell	0.999174	0.023589
+76	stem_cell_derived_other	mesothelial cell of epicardium	1.172810	0.025598
+77	neural_stem_cell_derived	neural progenitor cell	0.881663	0.020488
+78	stromal_connective_adipose	fibroblast of upper back skin	0.990408	0.017633
+79	stromal_connective_adipose	fibroblast of skin of back	0.919147	0.017446
+80	kidney_urinary	kidney tubule cell	0.815315	0.019123
+81	vascular	kidney capillary endothelial cell	0.548353	0.012566
+82	vascular	pulmonary artery endothelial cell	0.738365	0.018995
+83	skin	foreskin keratinocyte	1.047731	0.022781
+84	stromal_connective_adipose	foreskin fibroblast	0.958400	0.020466
+85	skin	epidermal melanocyte	0.606219	0.013793
+86	vascular	dermis blood vessel endothelial cell	0.648009	0.014613
+87	stromal_connective_adipose	fibroblast of skin of abdomen	0.865439	0.015795
+88	vascular	lung microvascular endothelial cell	0.735984	0.018356
+89	stromal_connective_adipose	fibroblast of peridontal ligament	0.945662	0.019869
+90	vascular	dermis microvascular lymphatic vessel endothelial cell	0.708339	0.016464
+91	vascular	brain pericyte	0.843113	0.019539
+92	vascular	brain microvascular endothelial cell	1.191537	0.026502
+93	skin	foreskin melanocyte	1.110181	0.025278
+201	neural_stem_cell_derived	ecto neural progenitor cell	1.232830	0.027922
+202	heart	Right ventricle myocardium inferior	1.106716	0.017641
+203	heart	Right ventricle myocardium superior	1.096415	0.015600
+204	heart	left ventricle myocardium inferior	1.074761	0.017814
+205	heart	left ventricle myocardium superior	1.049113	0.016535
+206	stem_cell_derived_other	nephron progenitor cell	1.226224	0.027516
+207	stromal_connective_adipose	fibroblast of skin of left biceps	0.872464	0.016833
+208	stromal_connective_adipose	fibroblast of skin of left quadriceps	0.903636	0.017039
+209	stromal_connective_adipose	fibroblast of skin of right quadriceps	0.774007	0.015137
+210	stromal_connective_adipose	fibroblast of skin of scalp	0.969209	0.017690
+211	stromal_connective_adipose	fibroblast of skin of right biceps	0.868783	0.015310
+212	stem_cell_derived_other	mesendoderm	0.944961	0.019218
+213	stem_cell_derived_other	islet precursor cell	1.414274	0.032636
+214	kidney_urinary	ureter	1.182054	0.025594
+215	digestive	large intestine	0.863798	0.019635
+216	digestive	colonic mucosa	1.121172	0.024257
+217	reproductive_breast	testis	1.289626	0.024881
+218	digestive	stomach	1.130916	0.019800
+219	vascular	aorta	1.100806	0.021132
+220	heart	heart	0.832564	0.016616
+221	CNS	brain	0.970646	0.019826
+222	eye_retina	retina	0.905488	0.023134
+223	eye_retina	eye	0.916320	0.018831
+224	stromal_connective_adipose	femur	1.332153	0.030101
+225	CNS	pons	0.602162	0.014441
+226	reproductive_breast	ovary	1.138602	0.026720
+227	reproductive_breast	uterus	1.212749	0.024429
+228	vascular	posterior vena cava	1.077646	0.020672
+229	liver	right lobe of liver	1.189131	0.025517
+230	liver	left lobe of liver	1.125152	0.024583
+231	digestive	body of pancreas	1.162487	0.023660
+232	digestive	transverse colon	1.128013	0.023203
+233	digestive	sigmoid colon	1.165477	0.023567
+234	immune_blood	Peyer\'s patch	1.175078	0.021866
+235	kidney_urinary	renal pelvis	1.006653	0.019490
+236	digestive	pancreas	1.136075	0.025443
+237	PNS_neural_crest	sciatic nerve	1.176402	0.023356
+238	PNS_neural_crest	tibial nerve	1.156274	0.024713
+239	skeletal_muscle	muscle of leg	1.074633	0.022694
+240	vascular	ascending aorta	1.154530	0.024244
+241	skeletal_muscle	muscle of arm	0.919029	0.019545
+242	vascular	thoracic aorta	1.180675	0.023267
+243	vascular	coronary artery	1.124340	0.024394
+244	digestive	tongue	0.893936	0.017914
+245	skeletal_muscle	muscle of trunk	0.884244	0.017382
+246	CNS	frontal cortex	0.523341	0.012169
+247	CNS	putamen	0.648398	0.015269
+248	CNS	globus pallidus	0.609694	0.013251
+249	CNS	Ammon\'s horn	0.967340	0.023862
+250	embryonic_extraembryonic	placenta	1.181219	0.026387
+251	CNS	cerebellum	0.435694	0.009237
+252	endocrine	thyroid gland	1.291331	0.026831
+253	lung_airway	lung	1.019991	0.021573
+254	heart	right cardiac atrium	1.142504	0.019012
+255	heart	left cardiac atrium	1.231462	0.024104
+256	heart	heart right ventricle	1.207195	0.028212
+257	heart	heart left ventricle	1.232534	0.028538
+258	heart	cardiac septum	1.084968	0.023519
+259	immune_blood	spleen	1.059991	0.018532
+260	liver	liver	1.093967	0.023249
+261	digestive	small intestine	0.619435	0.013810
+262	kidney_urinary	kidney	1.117757	0.019334
+263	CNS	cerebellar cortex	0.536016	0.012151
+264	lung_airway	right lung	0.998739	0.019393
+265	lung_airway	left lung	1.067464	0.017219
+266	lung_airway	upper lobe of right lung	1.088693	0.020486
+267	lung_airway	lower lobe of right lung	1.108259	0.017566
+268	CNS	spinal cord	0.861624	0.019137
+269	skeletal_muscle	muscle of back	0.953019	0.019842
+270	embryonic_extraembryonic	umbilical cord	1.039896	0.024077
+271	reproductive_breast	prostate gland	1.176919	0.027820
+272	endocrine	adrenal gland	1.208037	0.025870
+273	immune_blood	thymus	0.587490	0.014239
+274	CNS	head of caudate nucleus	1.182487	0.025360
+275	CNS	posterior cingulate gyrus	1.117480	0.022912
+276	embryonic_extraembryonic	chorion	0.535824	0.013031
+277	skeletal_muscle	forelimb muscle	0.959976	0.020265
+278	skeletal_muscle	hindlimb muscle	1.018520	0.022655
+279	skin	lower leg skin	1.163405	0.024090
+280	kidney_urinary	left kidney	0.985285	0.020350
+281	kidney_urinary	right kidney	0.928895	0.020914
+282	digestive	mucosa of descending colon	1.196525	0.025268
+283	digestive	mucosa of gallbladder	1.130712	0.023172
+284	kidney_urinary	renal cortex interstitium	0.994337	0.018444
+285	heart	right atrium auricular region	1.129639	0.022852
+286	vascular	tibial artery	1.162125	0.024272
+287	reproductive_breast	breast epithelium	1.196973	0.023774
+288	skeletal_muscle	psoas muscle	1.056906	0.019312
+289	lung_airway	upper lobe of left lung	1.246421	0.026941
+290	lung_airway	lower lobe of left lung	1.018321	0.019530
+291	digestive	left colon	1.188944	0.025183
+292	CNS	dorsolateral prefrontal cortex	1.138672	0.023637
+293	stromal_connective_adipose	omental fat pad	1.081803	0.018938
+294	skeletal_muscle	gastrocnemius medialis	1.225178	0.026613
+295	stromal_connective_adipose	mesenteric fat pad	0.998440	0.020408
+296	kidney_urinary	left renal pelvis	0.925459	0.017264
+297	kidney_urinary	right renal pelvis	0.896401	0.016348
+298	kidney_urinary	left renal cortex interstitium	0.974803	0.019506
+299	kidney_urinary	right renal cortex interstitium	0.926684	0.018508
+300	skin	suprapubic skin	1.140394	0.021601
+301	embryonic_extraembryonic	right forelimb	1.250073	0.026304
+302	embryonic_extraembryonic	left forelimb	1.194102	0.025955
+303	embryonic_extraembryonic	right hindlimb	1.345955	0.030378
+304	embryonic_extraembryonic	left hindlimb	1.325986	0.029152
