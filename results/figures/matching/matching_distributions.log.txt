@@ -1,0 +1,25 @@
+plot_matching_distributions.py  2026-12-03T12:11:59
+SCZ: phase1/data/scz_pgc3_lead_snps_hg38.features.tsv
+T1D: phase1/data/t1d_chiou2021_lead_snps_hg38.features.tsv
+Candidates (1000G-matched only): phase1/data/pool_candidates_scz_20k_hg38.features.tsv
+Eligible non-associated variants 2,273,875; sampled 20,000; each sampled variant stands for 113.7
+
+set                           n  inside gene  median |TSS| kb  |TSS|<100bp  median MAF  MAF<0.05
+SCZ leads                   173        65.9%             64.2            0       0.320         0
+T1D leads                    79        63.3%             24.2            1       0.274         6
+Random non-associated    19,917        42.8%             96.9           25       0.150      4521
+
+Genome-wide edges (quantiles of the 15,396 random variants with MAF >= 0.05):
+  MAF: 0.098 / 0.169 / 0.259 / 0.373
+  |TSS| (kb): 22.5 / 62.4 / 147.8 / 369.6
+
+Sampled candidates per cell (rows D1..D5 nearest -> farthest; columns M1..M5 rarest -> commonest):
+     562    637    593    652    635
+     592    640    632    605    610
+     631    566    606    642    634
+     651    621    610    585    612
+     632    625    625    586    612
+Estimated genome-wide per cell: 63,896 to 74,128 (sampling error about ±4% per cell, from the smallest cell's count)
+Estimated eligible variants with 1000G MAF below 0.05: 514,009
+Written: results/figures/matching/fig1_distance_distributions.png
+Written: results/figures/matching/fig2_maf_distributions.png
