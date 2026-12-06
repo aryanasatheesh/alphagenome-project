@@ -393,15 +393,18 @@ def plots(summ, prof_rows, dir_rows, categories, size, signed, use, track_cat, a
     label = lambda r: r["rsid"] + (f" {r['nearest_gene']}" if r["nearest_gene"] else "")
     if ratio:
         bk, bodyk, topk = "brain_size", "body_mean_size", "top_body_size"
-        unit = "size = mean |score| ÷ control mean |score| (1 = typical control lead)"
-        ref_note = (f"Each track's scores divided by the mean |score| of the reference set '{args.reference}' "
-                    f"in that track ({'low denominators dropped' if args.drop_low_denominator else 'all tracks kept'})")
+        unit = getattr(args, "unit_text", None) or \
+            "size = mean |score| ÷ control mean |score| (1 = typical control lead)"
+        ref_note = getattr(args, "ref_note_text", None) or (
+            f"Each track's scores divided by the mean |score| of the reference set '{args.reference}' "
+            f"in that track ({'low denominators dropped' if args.drop_low_denominator else 'all tracks kept'})")
     else:
         bk, bodyk, topk = "brain_q", "body_mean_q", "top_body_q"
-        unit = "mean within-track quantile"
+        unit = getattr(args, "unit_text", None) or "mean within-track quantile"
         interim = args.reference in args.sets
-        ref_note = (f"Quantiles within each track relative to the {args.reference} SNPs (interim: not yet a common-variant null)"
-                    if interim else f"Quantiles within each track relative to the '{args.reference}' SNPs")
+        ref_note = getattr(args, "ref_note_text", None) or (
+            f"Quantiles within each track relative to the {args.reference} SNPs (interim: not yet a common-variant null)"
+            if interim else f"Quantiles within each track relative to the '{args.reference}' SNPs")
     vmax_size = 1.0 if not ratio else max(high * 1.5, max(max(r[bk], r[topk]) for r in summ) * 1.08)
 
     # 1. heatmap
@@ -481,7 +484,12 @@ def plots(summ, prof_rows, dir_rows, categories, size, signed, use, track_cat, a
     if ratio:
         ax.set_yscale("log")
         ax.axhline(1.0, color=AXIS, linewidth=0.8, linestyle="--")
-        ax.text(-0.13, 1.0, "typical control lead", fontsize=6, color=INK2, va="bottom")
+        ref_y = getattr(args, "ref_line", None) or 1.0
+        if ref_y != 1.0:
+            ax.lines[-1].remove()
+            ax.axhline(ref_y, color=AXIS, linewidth=0.8, linestyle="--")
+        ax.text(-0.13, ref_y, getattr(args, "ref_line_text", None) or "typical control lead",
+                fontsize=6, color=INK2, va="bottom")
     ax.set_xticks([0, 1])
     ax.set_xticklabels(["non-neural body tissues\n(mean of categories)", "brain (CNS)"])
     ax.set_xlim(-0.15, 1.55)
@@ -500,8 +508,9 @@ def plots(summ, prof_rows, dir_rows, categories, size, signed, use, track_cat, a
 
     # 3. scatter: brain vs top body category
     fig, ax = plt.subplots(figsize=(6.2, 5.6))
-    ax.axhline(high, color=AXIS, linewidth=1)
-    ax.axvline(high, color=AXIS, linewidth=1)
+    hx, hy = getattr(args, "scatter_lines", None) or (high, high)   # x: top body, y: brain
+    ax.axhline(hy, color=AXIS, linewidth=1)
+    ax.axvline(hx, color=AXIS, linewidth=1)
     for cls, col in CLASS_COLOR.items():
         pts = [r for r in main_set if r["profile_class"] == cls]
         ax.scatter([r[topk] for r in pts], [r[bk] for r in pts], s=22, color=col,

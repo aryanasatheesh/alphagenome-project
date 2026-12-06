@@ -1,10 +1,10 @@
-plot_raw_scores.py  2026-12-04T15:22:48
+plot_raw_scores.py  2026-12-06T11:11:33
 198 main-analysis DNASE tracks
 set                       SNPs   median     90th      max   (per-SNP mean |score|)
 Null (518)                 518   0.0291   0.0969   0.5667
 Random controls (10)        10   0.0366   0.0855   0.1215
 T1D leads (20)              20   0.0478   0.1474   0.2626
-SCZ pilots (10)             10   0.0519   0.1549   0.5393
+SCZ leads (173)            173   0.0295   0.1035   0.5393
 
 Track loudness for the null (Null (518)), relative to the median track (10% trimmed mean |score|): range 0.40 to 1.41 (3.5-fold)
   endocrine                      2 tracks  median 1.25  range 1.21-1.29

@@ -1,0 +1,46 @@
+matched_profiles.py  2026-12-06T11:11:21  mode matched, transform ratio, pattern shared, factor global
+DNASE: 198 main tracks in 19 categories; leads 173 (lead); null 518 (null500, poolD4M4)
+Leads using the GWAS frequency for MAF: rs2600490
+Ruler: F global 0.0305; F by distance row D1 0.0332 / D2 0.0358 / D3 0.0294 / D4 0.0271 / D5 0.0278
+
+Null calibration: null category sizes, median by category (ratio):
+  stem_cell_derived_other 1.15, skin 1.13, CNS 1.11, immune_blood 1.10, vascular 1.09, embryonic_extraembryonic 1.04, neural_stem_cell_derived 1.03, digestive 1.02, reproductive_breast 1.01, skeletal_muscle 1.00, lung_airway 0.99, kidney_urinary 0.99, heart 0.93, eye_retina 0.93, PNS_neural_crest 0.88, stromal_connective_adipose 0.88, endocrine 0.88, liver 0.87, eye_anterior 0.79
+  (relative to the median category; max/min 1.46x)
+
+Set level: share of the 173 leads above the null's 95th percentile, per category (5% expected for ordinary variants; one-sided binomial p):
+  CNS                           11.6%   p 0.00045
+  eye_retina                     9.2%   p 0.014
+  neural_stem_cell_derived       7.5%   p 0.095
+  embryonic_extraembryonic       7.5%   p 0.095
+  vascular                       7.5%   p 0.095
+  eye_anterior                   6.9%   p 0.16
+  immune_blood                   6.9%   p 0.16
+  kidney_urinary                 6.9%   p 0.16
+  stem_cell_derived_other        6.9%   p 0.16
+  stromal_connective_adipose     6.9%   p 0.16
+  digestive                      4.6%   p 0.64
+  skeletal_muscle                4.6%   p 0.64
+  heart                          4.0%   p 0.77
+  liver                          4.0%   p 0.77
+  lung_airway                    4.0%   p 0.77
+  PNS_neural_crest               3.5%   p 0.87
+  endocrine                      3.5%   p 0.87
+  skin                           2.9%   p 0.94
+  reproductive_breast            2.3%   p 0.98
+  Brain specificity (brain - body mean) above the null's 95th pct: 19/173 (11.0%; p 0.0011)
+  ... below the null's 5th pct (body-leaning): 5/173 (2.9%)
+Lead classes (null 95th percentiles): brain_specific 13, shared 7, other_tissue 0, none 153
+
+Most brain-specific leads (specificity, its null percentile; brain size and null percentile):
+  rs11807834     GALNT2           spec +18.762 (pct 1.000)  brain 20.563 (pct 0.998)  top body skeletal_muscle [brain_specific]
+  rs1427633      SPOCK3           spec +7.010 (pct 0.998)  brain 15.284 (pct 0.996)  top body kidney_urinary [shared]
+  rs1384292      ERBB4            spec +5.548 (pct 0.996)  brain 13.010 (pct 0.994)  top body digestive [brain_specific]
+  rs3770754      QPCT             spec +4.562 (pct 0.996)  brain 10.635 (pct 0.990)  top body immune_blood [shared]
+  rs117799466    LPCAT4           spec +4.164 (pct 0.996)  brain 8.561 (pct 0.983)  top body stromal_connective_adipose [brain_specific]
+  rs2238057      CACNA1C          spec +3.589 (pct 0.992)  brain 5.284 (pct 0.963)  top body heart [brain_specific]
+  rs17016552     CTNNA2           spec +3.496 (pct 0.990)  brain 4.267 (pct 0.952)  top body embryonic_extraembryonic [brain_specific]
+  rs17194490     CNTN4            spec +2.557 (pct 0.985)  brain 4.273 (pct 0.952)  top body skeletal_muscle [brain_specific]
+  rs73292401     ARHGAP44         spec +2.523 (pct 0.985)  brain 7.438 (pct 0.983)  top body kidney_urinary [brain_specific]
+  rs73229090     GULOP            spec +2.485 (pct 0.985)  brain 4.910 (pct 0.963)  top body kidney_urinary [brain_specific]
+
+Written to results/profiles/matched_ratio_shared_global/

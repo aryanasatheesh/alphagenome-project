@@ -1,0 +1,16 @@
+compare_normalisations.py  2026-12-06T11:11:31
+run                    null spread (all)  (>=5 tracks)  CNS above p95        p
+Raw                                1.56x         1.36x          9.8%   0.0063
+                      Brain specificity (brain - body mean) above the null's 95th pct: 21/173 (12.1%; p 0.00017)
+Matched ratio                      1.46x         1.31x         11.6%  0.00045
+                      Brain specificity (brain - body mean) above the null's 95th pct: 19/173 (11.0%; p 0.0011)
+Matched quantile                   1.07x         1.06x         10.4%   0.0028
+                      Brain specificity (brain - body mean) above the null's 95th pct: 14/173 (8.1%; p 0.053)
+
+Agreement with 'Matched quantile' on lead specificity percentiles:
+  Raw                    Spearman 0.847; top-10 overlap 3/10
+  Matched ratio          Spearman 0.847; top-10 overlap 2/10
+  Matched quantile       Spearman 1.000; top-10 overlap 10/10
+
+Written: results/figures/normalisation/fig7_null_calibration_compare.png
+Written: results/figures/normalisation/fig8_enrichment_compare.png

@@ -1,0 +1,6 @@
+date    : 2026-12-06T11:11:16
+labels  : phase2/metadata/track_classes.tsv  md5 ba877d78525529328f0c4838f163e678
+scores  : lead       results/ism/scz_leads173_allfolds_ism_scores.tsv  md5 03ce18ccdf52858d7753336e68a08da8  rows 110720  padding dropped 29064  real kept 81656  SNPs 173
+scores  : null500    results/ism/null_scz_common_n500_ism_scores.tsv  md5 98eb752611dc53718b6da6eddab4986b  rows 318720  padding dropped 83664  real kept 235056  SNPs 498
+scores  : poolD4M4   results/ism/pool_scz_tss_D4_M4_n20_ism_scores.tsv  md5 29904ba263b8d6563def401beb0914b4  rows 12800  padding dropped 3360  real kept 9440  SNPs 20
+long table rows: 326152
