@@ -1,0 +1,12 @@
+plot_diagnostic_heatmaps.py  2026-12-06T13:49:17
+Normalised run: results/profiles/matched_ratio_shared_global
+Rows: 18 brain-leaning leads (specificity above the null's 95th pct), 155 other leads, 40 null SNPs (random sample, seed 2026)
+Columns: 198 tracks; 16 CNS, 155 body
+
+block                  raw |s| CNS raw |s| body  ratio  |z| CNS  |z| body  ratio
+Brain-leaning leads         0.1539       0.0954   1.61    6.849     3.447   1.99
+Other leads                 0.0324       0.0446   0.73    1.301     1.560   0.83
+Null SNPs (sample)          0.0406       0.0501   0.81    1.587     1.667   0.95
+(mean over the block's variants and tracks; ratio = CNS / body)
+
+Written: results/figures/diagnostics/diag1_heatmaps_raw_vs_z.png
