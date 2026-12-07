@@ -1,0 +1,47 @@
+plot_normalisation_changes.py  2026-12-06T19:38:39
+Run: results/profiles/matched_ratio_shared_global; leads 173, null 518; 16 CNS and 155 body tracks
+
+A. How much normalisation scales each tissue, relative to the median track (geometric mean over its tracks; >1 = scaled up):
+  CNS                           1.27   tracks 0.85-2.30  (n 16)
+  immune_blood                  1.24   tracks 0.85-2.50  (n 31)
+  vascular                      1.14   tracks 0.84-1.82  (n 15)
+  kidney_urinary                1.10   tracks 0.85-1.87  (n 15)
+  skin                          1.09   tracks 0.86-1.65  (n 6)
+  stromal_connective_adipose    1.08   tracks 0.75-1.71  (n 24)
+  eye_anterior                  1.06   tracks 1.06-1.07  (n 2)
+  neural_stem_cell_derived      1.06   tracks 0.81-1.51  (n 4)
+  stem_cell_derived_other       1.01   tracks 0.71-1.86  (n 14)
+  skeletal_muscle               0.97   tracks 0.82-1.13  (n 10)
+  digestive                     0.97   tracks 0.84-1.61  (n 13)
+  lung_airway                   0.96   tracks 0.80-1.23  (n 8)
+  eye_retina                    0.96   tracks 0.74-1.10  (n 3)
+  reproductive_breast           0.95   tracks 0.78-1.39  (n 7)
+  embryonic_extraembryonic      0.92   tracks 0.74-1.87  (n 9)
+  heart                         0.91   tracks 0.81-1.20  (n 12)
+  PNS_neural_crest              0.90   tracks 0.85-1.00  (n 3)
+  liver                         0.88   tracks 0.84-0.91  (n 3)
+  CNS_non_neural                0.88   tracks 0.88-0.88  (n 1)
+  endocrine                     0.80   tracks 0.77-0.83  (n 2)
+  -> CNS vs body: CNS scaled 1.20x relative to body on average
+
+B. Brain-vs-body balance, log2(CNS mean / body mean), before (raw |s|) and after (|z|):
+  null 95th percentile: before +0.75, after +1.03
+  shift from normalisation (after - before): null median +0.20 (middle 90% +0.04 to +0.41); leads median +0.20
+  leads by quadrant (judged against the null before and after): stays 12, normalised_away 2, grew 1, neither 158
+  movers are labelled among leads with overall mean |z| >= null median (1.00): 89 leads
+  largest increase (grew most):
+    rs11807834    GALNT2            before +2.68 -> after +3.41 (+0.73); stays; overall |z| 3.61; above null in 3/17 tissues
+    rs2238057     CACNA1C           before +1.08 -> after +1.73 (+0.65); stays; overall |z| 1.82; above null in 1/17 tissues
+    rs17194490    CNTN4             before +0.82 -> after +1.42 (+0.60); stays; overall |z| 1.86; above null in 1/17 tissues
+    rs11993663    MSRA              before -0.01 -> after +0.37 (+0.38); neither; overall |z| 1.06; above null in 0/17 tissues
+  smallest change (least affected):
+    rs4636654     LINC02758         before -1.20 -> after -1.20 (-0.00); neither; overall |z| 1.96; above null in 0/17 tissues
+    rs1427633     SPOCK3            before +0.48 -> after +0.48 (+0.00); neither; overall |z| 11.88; above null in 8/17 tissues
+    rs3016386     OPCML             before -1.24 -> after -1.22 (+0.02); neither; overall |z| 3.14; above null in 5/17 tissues
+    rs11638554    ZSCAN2            before -0.23 -> after -0.20 (+0.03); neither; overall |z| 5.92; above null in 9/17 tissues
+  quadrant changes (any size):
+    normalised_away rs2333321     GPM6A            +0.77 -> +0.88; overall |z| 0.95; above null in 0/17 tissues
+    normalised_away 8:4180090_T_A CSMD1            +0.77 -> +0.95; overall |z| 0.15; above null in 0/17 tissues
+    grew            rs1914399     CALN1            +0.73 -> +1.04; overall |z| 0.21; above null in 0/17 tissues
+
+Written to results/figures/diagnostics/: diag2a_tissue_multipliers.png, diag2b_balance_before_after.png, diag2c_mover_profiles.png, diag2_lead_changes.tsv
