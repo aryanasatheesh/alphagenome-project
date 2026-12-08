@@ -1,0 +1,40 @@
+plot_sanity_tracks.py  2026-12-08T14:31:40
+Run: results/profiles/matched_quantile_shared_global
+
+rs11807834 GALNT2 (lead): brain-specific before and after; brain size pct 97, tilt pct 99, above the null in 2/17 tissues
+   brain, largest effect  track 263 CNS                        cerebellar cortex                              s +2.2069  q 1.000
+   brain, median effect   track  70 CNS                        astrocyte of the cerebellum                    s +0.1486  q 0.950
+   body, largest effect   track  60 stromal_connective_adipose fibroblast of dermis                           s +0.2134  q 0.932
+   body, median effect    track 258 heart                      cardiac septum                                 s -0.0447  q 0.685
+rs56335113 ENSG0000030079 (lead): brain-specific only after; brain size pct 96, tilt pct 100, above the null in 1/17 tissues
+   brain, largest effect  track 268 CNS                        spinal cord                                    s -0.1802  q 0.992
+   brain, median effect   track 248 CNS                        globus pallidus                                s -0.0688  q 0.921
+   body, largest effect   track 235 kidney_urinary             renal pelvis                                   s -0.2281  q 0.961
+   body, median effect    track  40 immune_blood               effector memory CD8-positive, alpha-beta T ce  s -0.0172  q 0.434
+rs17016552 CTNNA2 (lead): brain-specific only before; brain size pct 91, tilt pct 99, above the null in 1/17 tissues
+   brain, largest effect  track 221 CNS                        brain                                          s -0.4789  q 0.998
+   brain, median effect   track 246 CNS                        frontal cortex                                 s -0.0658  q 0.942
+   body, largest effect   track 270 embryonic_extraembryonic   umbilical cord                                 s -0.0857  q 0.871
+   body, median effect    track 232 digestive                  transverse colon                               s -0.0210  q 0.473
+rs2238057 CACNA1C (lead): brain-leaning; biology candidate; brain size pct 92, tilt pct 97, above the null in 0/17 tissues
+   brain, largest effect  track 263 CNS                        cerebellar cortex                              s +0.3441  q 0.996
+   brain, median effect   track 275 CNS                        posterior cingulate gyrus                      s +0.0900  q 0.830
+   body, largest effect   track 294 skeletal_muscle            gastrocnemius medialis                         s +0.4060  q 0.998
+   body, median effect    track  88 vascular                   lung microvascular endothelial cell            s -0.0239  q 0.625
+rs2600490 DLGAP2 (lead): broadest lead (above the null in every tissue); brain size pct 100, tilt pct 58, above the null in 17/17 tissues
+   brain, largest effect  track 249 CNS                        Ammon\'s horn                                  s -0.1794  q 0.988
+   brain, median effect   track 268 CNS                        spinal cord                                    s -0.1488  q 0.971
+   body, largest effect   track 243 vascular                   coronary artery                                s -0.1994  q 0.967
+   body, median effect    track  41 immune_blood               T-helper 22 cell                               s -0.1450  q 0.950
+rs77373580  (null): typical null SNP; brain size pct 77, tilt pct 76, above the null in 0/17 tissues
+   brain, largest effect  track 292 CNS                        dorsolateral prefrontal cortex                 s -0.0614  q 0.760
+   brain, median effect   track  70 CNS                        astrocyte of the cerebellum                    s -0.0269  q 0.619
+   body, largest effect   track 265 lung_airway                left lung                                      s -0.1031  q 0.841
+   body, median effect    track  91 vascular                   brain pericyte                                 s -0.0240  q 0.580
+rs500000  (null): null SNP with the largest effect; brain size pct 100, tilt pct 58, above the null in 16/17 tissues
+   brain, largest effect  track 221 CNS                        brain                                          s +0.9912  q 1.000
+   brain, median effect   track 248 CNS                        globus pallidus                                s +0.4350  q 0.996
+   body, largest effect   track  24 heart                      cardiac muscle cell                            s +1.5933  q 1.000
+   body, median effect    track 215 digestive                  large intestine                                s +0.4310  q 0.994
+
+Written: results/figures/diagnostics/diag4a_tracks_per_variant.png

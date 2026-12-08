@@ -1,0 +1,33 @@
+plot_sanity_signal.py  2026-12-08T15:14:06
+Replotted from results/sanity/signal_cache.npz
+Tracks shown. s_check = s recomputed from the saved signal (should equal s); s_no_centre = the same score with the central 21 bp (variant +-10 bp) left out of the window,
+   i.e. how much of the score comes from the mutated base and its immediate neighbours:
+   rs11807834  brain, largest effect  track 263  cerebellar cortex                  s +2.2069  stored +2.2069  s_check +2.2069  s_no_centre +2.1877
+   rs11807834  brain, median effect   track  70  astrocyte of the cerebellum        s +0.1486  stored +0.1486  s_check +0.1486  s_no_centre +0.1439
+   rs11807834  body, largest effect   track  60  fibroblast of dermis               s +0.2134  stored +0.2134  s_check +0.2134  s_no_centre +0.2091
+   rs11807834  body, median effect    track 258  cardiac septum                     s -0.0447  stored -0.0447  s_check -0.0447  s_no_centre -0.0443
+   rs56335113  brain, largest effect  track 268  spinal cord                        s -0.1802  stored -0.1802  s_check -0.1802  s_no_centre -0.1724
+   rs56335113  brain, median effect   track 248  globus pallidus                    s -0.0688  stored -0.0688  s_check -0.0688  s_no_centre -0.0650
+   rs56335113  body, largest effect   track 235  renal pelvis                       s -0.2281  stored -0.2281  s_check -0.2281  s_no_centre -0.2195
+   rs56335113  body, median effect    track  40  effector memory CD8-positive, alph s -0.0172  stored -0.0172  s_check -0.0172  s_no_centre -0.0146
+   rs17016552  brain, largest effect  track 221  brain                              s -0.4789  stored -0.4789  s_check -0.4789  s_no_centre -0.4754
+   rs17016552  brain, median effect   track 246  frontal cortex                     s -0.0658  stored -0.0658  s_check -0.0658  s_no_centre -0.0683
+   rs17016552  body, largest effect   track 270  umbilical cord                     s -0.0857  stored -0.0857  s_check -0.0857  s_no_centre -0.0894
+   rs17016552  body, median effect    track 232  transverse colon                   s -0.0210  stored -0.0210  s_check -0.0210  s_no_centre -0.0211
+   rs2238057   brain, largest effect  track 263  cerebellar cortex                  s +0.3441  stored +0.3441  s_check +0.3441  s_no_centre +0.3497
+   rs2238057   brain, median effect   track 275  posterior cingulate gyrus          s +0.0900  stored +0.0900  s_check +0.0900  s_no_centre +0.0962
+   rs2238057   body, largest effect   track 294  gastrocnemius medialis             s +0.4060  stored +0.4060  s_check +0.4060  s_no_centre +0.4177
+   rs2238057   body, median effect    track  88  lung microvascular endothelial cel s -0.0239  stored -0.0239  s_check -0.0239  s_no_centre -0.0193
+   rs2600490   brain, largest effect  track 249  Ammon's horn                       s -0.1794  stored -0.1794  s_check -0.1794  s_no_centre -0.1723
+   rs2600490   brain, median effect   track 268  spinal cord                        s -0.1488  stored -0.1488  s_check -0.1488  s_no_centre -0.1434
+   rs2600490   body, largest effect   track 243  coronary artery                    s -0.1994  stored -0.1994  s_check -0.1994  s_no_centre -0.1928
+   rs2600490   body, median effect    track  41  T-helper 22 cell                   s -0.1450  stored -0.1450  s_check -0.1450  s_no_centre -0.1392
+   rs77373580  brain, largest effect  track 292  dorsolateral prefrontal cortex     s -0.0614  stored -0.0614  s_check -0.0614  s_no_centre -0.0613
+   rs77373580  brain, median effect   track  70  astrocyte of the cerebellum        s -0.0269  stored -0.0269  s_check -0.0269  s_no_centre -0.0211
+   rs77373580  body, largest effect   track 265  left lung                          s -0.1031  stored -0.1031  s_check -0.1031  s_no_centre -0.0961
+   rs77373580  body, median effect    track  91  brain pericyte                     s -0.0240  stored -0.0240  s_check -0.0240  s_no_centre -0.0178
+   rs500000    brain, largest effect  track 221  brain                              s +0.9912  stored +0.9912  s_check +0.9912  s_no_centre +0.9165
+   rs500000    brain, median effect   track 225  pons                               s +0.4357  stored +0.4357  s_check +0.4357  s_no_centre +0.3944
+   rs500000    body, largest effect   track  24  cardiac muscle cell                s +1.5933  stored +1.5933  s_check +1.5933  s_no_centre +1.4101
+   rs500000    body, median effect    track 215  large intestine                    s +0.4310  stored +0.4310  s_check +0.4310  s_no_centre +0.3915
+Written to results/figures/diagnostics/: diag4b_signal_rs11807834.png, diag4b_signal_rs56335113.png, diag4b_signal_rs17016552.png, diag4b_signal_rs2238057.png, diag4b_signal_rs2600490.png, diag4b_signal_rs77373580.png, diag4b_signal_rs500000.png, diag4b_signal_all.pdf

@@ -1,0 +1,41 @@
+plot_leads_vs_null.py  2026-12-08T13:48:00
+Run: results/profiles/matched_quantile_shared_global; leads 173, null 518; 10000 permutations per scheme (seed 2026)
+Tissues for 'overall' and per-tissue tests: 17 categories with >= 3 tracks; body contrast uses 12 of them
+
+A. Leads vs null, per measure. Centre = median difference (raw sizes: ratio of medians); tails: share of leads beyond the null's 95th (5th) percentile, 5% expected.
+scale    measure      centre  p plain   p bin   nullw   >p95  p plain   p bin    <p5  p plain   p bin
+raw      overall       x0.97   0.7415  0.7122   x0.99   4.6%   0.6445  0.6579   5.2%   0.5256  0.5516
+raw      brain         x1.07   0.4867  0.5054   x1.05   9.8%   0.0206  0.0228   5.8%   0.4080  0.4566
+raw      body          x0.97   0.7798  0.7659   x0.99   3.5%   0.8582  0.9124   5.2%   0.5244  0.4984
+raw      tilt         +0.130   0.1371  0.0910  +0.137   6.4%   0.3002  0.2348   6.9%   0.2142  0.2869
+quantile overall      +0.005   0.8458  0.8280  +0.009   7.5%   0.1523  0.1135   5.2%   0.5256  0.5516
+quantile brain        +0.017   0.5174  0.5691  +0.028  10.4%   0.0123  0.0095   5.2%   0.5278  0.4602
+quantile body         +0.010   0.5052  0.5019  +0.017   8.1%   0.1010  0.0501   5.2%   0.5219  0.4786
+quantile tilt         +0.024   0.0837  0.0591  +0.027   8.1%   0.0896  0.1326   4.6%   0.6388  0.6525
+(nullw = centre vs the null reweighted to the leads' bin mix; p bin = permutation within bins; '<p5' matters for tilt only: body-leaning)
+
+B. Per tissue (quantile): share of leads above the null's 95th percentile (5% expected; Bonferroni threshold for 17 tissues: p < 0.0029)
+   stem_cell_derived_other       19/173 = 11.0%  (95% CI  7.1-16.5)  p plain 0.0067  p bin 0.0040
+   CNS                           18/173 = 10.4%  (95% CI  6.7-15.8)  p plain 0.0123  p bin 0.0095
+   eye_retina                    18/173 = 10.4%  (95% CI  6.7-15.8)  p plain 0.0123  p bin 0.0090
+   immune_blood                  16/173 =  9.2%  (95% CI  5.8-14.5)  p plain 0.0397  p bin 0.0298
+   kidney_urinary                15/173 =  8.7%  (95% CI  5.3-13.8)  p plain 0.0503  p bin 0.0352
+   stromal_connective_adipose    14/173 =  8.1%  (95% CI  4.9-13.1)  p plain 0.0996  p bin 0.0572
+   reproductive_breast           14/173 =  8.1%  (95% CI  4.9-13.1)  p plain 0.0964  p bin 0.0642
+   neural_stem_cell_derived      14/173 =  8.1%  (95% CI  4.9-13.1)  p plain 0.1016  p bin 0.0421
+   skeletal_muscle               13/173 =  7.5%  (95% CI  4.4-12.4)  p plain 0.1417  p bin 0.0909
+   vascular                      13/173 =  7.5%  (95% CI  4.4-12.4)  p plain 0.1531  p bin 0.0859
+   embryonic_extraembryonic      11/173 =  6.4%  (95% CI  3.6-11.0)  p plain 0.3068  p bin 0.1875
+   skin                          11/173 =  6.4%  (95% CI  3.6-11.0)  p plain 0.2910  p bin 0.2279
+   digestive                     10/173 =  5.8%  (95% CI  3.2-10.3)  p plain 0.4157  p bin 0.1688
+   heart                          9/173 =  5.2%  (95% CI  2.8- 9.6)  p plain 0.5339  p bin 0.4611
+   PNS_neural_crest               9/173 =  5.2%  (95% CI  2.8- 9.6)  p plain 0.5318  p bin 0.3525
+   liver                          9/173 =  5.2%  (95% CI  2.8- 9.6)  p plain 0.5310  p bin 0.5734
+   lung_airway                    8/173 =  4.6%  (95% CI  2.4- 8.9)  p plain 0.6517  p bin 0.6237
+   brain minus average body tissue: +3.5 percentage points; p plain 0.0153, p within bin 0.0192
+
+C. Bin composition (share of leads / share of null):
+   D1 31/17, D2 18/20, D3 18/23, D4 14/20, D5 18/20
+   M1 6/20, M2 12/20, M3 16/19, M4 29/18, M5 36/22
+
+Written to results/figures/diagnostics/: diag3a_distributions.png, diag3b_tissue_enrichment.png, diag3c_bin_composition.png, diag3_tests.tsv, diag3_tissues.tsv

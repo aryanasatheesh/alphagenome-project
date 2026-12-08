@@ -1,0 +1,174 @@
+rsid	nearest_gene	brain_before_raw	brain_before_null_pct	brain_after_q	brain_after_null_pct	tilt_before_log2	tilt_before_null_pct	tilt_after_q	tilt_after_null_pct	tilt_pct_change	leaning_before	leaning_after	brain_big_before	brain_big_after	specific_before	specific_after	specific_status	overall_mean_q	tissues_above_null95	of_tissues	which_tissues
+rs4779050	AP3B2	0.1618	97.6834	0.8999	97.4903	-1.3076	3.4749	0.0549	67.1815	63.7066	False	False	True	True	False	False	neither	0.8570	11	17	CNS,neural_stem_cell_derived,eye_retina,PNS_neural_crest,embryonic_extraembryonic,heart,kidney_urinary,skeletal_muscle,stem_cell_derived_other,stromal_connective_adipose,vascular
+rs2053079	ZNF536	0.0404	74.5174	0.4776	48.6486	0.1565	72.3938	-0.0957	21.2355	-51.1583	False	False	False	False	False	False	neither	0.5402	0	17	
+rs7632834	TBC1D5	0.0497	80.3089	0.7107	85.1351	-0.8148	24.3243	0.0659	70.4633	46.1390	False	False	False	False	False	False	neither	0.6584	1	17	stromal_connective_adipose
+rs2710323	ITIH1	0.1949	98.2625	0.9421	98.8417	-1.2066	5.2124	-0.0181	44.2085	38.9961	False	False	True	True	False	False	neither	0.9470	16	17	CNS,eye_retina,PNS_neural_crest,digestive,embryonic_extraembryonic,heart,immune_blood,kidney_urinary,liver,lung_airway,reproductive_breast,skeletal_muscle,skin,stem_cell_derived_other,stromal_connective_adipose,vascular
+rs1881046	ENSG00000301846	0.0417	75.6757	0.6450	78.9575	-0.4258	43.8224	0.1032	80.8880	37.0656	False	False	False	False	False	False	neither	0.6187	0	17	
+rs72974238	CUL3	0.0395	73.9382	0.6579	79.9228	-0.9925	13.1274	0.0036	50.1931	37.0656	False	False	False	False	False	False	neither	0.6380	1	17	liver
+rs133047	MRTFA	0.0235	48.0695	0.5072	53.8610	-0.2324	53.6680	0.1444	89.1892	35.5212	False	False	False	False	False	False	neither	0.4229	0	17	
+rs308697	ENSG00000288087	0.0121	19.4981	0.3305	19.6911	-1.0911	8.6873	-0.0285	40.7336	32.0463	False	False	False	False	False	False	neither	0.3904	0	17	
+rs8055219	ENSG00000294970	0.0292	57.3359	0.4642	46.5251	0.5493	87.0656	0.0186	55.5985	-31.4672	False	False	False	False	False	False	neither	0.4466	0	17	
+rs9454727	ADGRB3	0.0208	42.8571	0.5040	52.7027	-0.9510	15.6371	-0.0253	42.0849	26.4479	False	False	False	False	False	False	neither	0.4921	1	17	lung_airway
+rs1892346	PDE4B	0.0034	0.0000	0.1121	0.0000	0.2826	77.6062	0.0078	52.1236	-25.4826	False	False	False	False	False	False	neither	0.1107	0	17	
+rs1451488	ENSG00000307577	0.0615	85.3282	0.6416	78.5714	-0.1894	55.4054	-0.0673	30.1158	-25.2896	False	False	False	False	False	False	neither	0.7152	0	17	
+rs4702	FURIN	0.0353	69.3050	0.6876	83.2046	0.0704	68.9189	0.1835	93.4363	24.5174	False	False	False	False	False	False	neither	0.5244	0	17	
+rs11587347	ENSG00000227854	0.0126	20.8494	0.3261	18.7259	-0.6623	31.6602	0.0200	55.7915	24.1313	False	False	False	False	False	False	neither	0.3141	0	17	
+rs35734242	PCGF3	0.0181	37.0656	0.4227	39.3822	-1.3560	3.0888	-0.0790	25.4826	22.3938	False	False	False	False	False	False	neither	0.5414	0	17	
+rs145071536	AKT3	0.0700	87.8378	0.7892	91.8919	-0.8937	19.3050	-0.0265	41.5058	22.2008	False	False	False	False	False	False	neither	0.8010	5	17	PNS_neural_crest,digestive,heart,immune_blood,reproductive_breast
+rs11740474	GALNT10	0.0008	0.0000	0.0266	0.0000	-2.0073	0.0000	-0.0942	21.6216	21.6216	False	False	False	False	False	False	neither	0.0960	0	17	
+rs61857878	ENSG00000273124	0.1095	95.5598	0.8209	94.4015	-0.3236	48.4556	-0.0724	28.5714	-19.8842	False	False	True	False	False	False	neither	0.8916	12	17	neural_stem_cell_derived,PNS_neural_crest,digestive,heart,immune_blood,kidney_urinary,liver,lung_airway,reproductive_breast,skeletal_muscle,stem_cell_derived_other,vascular
+rs1901512	SLCO6A1	0.0048	0.5792	0.1593	0.7722	0.2173	75.0965	0.0191	55.7915	-19.3050	False	False	False	False	False	False	neither	0.1492	0	17	
+8:4180090_T_A	CSMD1	0.0061	2.8958	0.2040	3.0888	0.6930	92.2780	0.0785	73.5521	-18.7259	False	False	False	False	False	False	neither	0.1268	0	17	
+rs13016542	ZEB2	0.0488	79.7297	0.7875	91.6988	0.1639	72.7799	0.1596	91.5058	18.7259	False	False	False	False	False	False	neither	0.6680	0	17	
+rs1384292	ERBB4	0.3048	99.2278	0.9856	99.6139	0.4435	83.3977	0.0480	65.0579	-18.3398	False	False	True	True	False	False	neither	0.9273	14	17	CNS,neural_stem_cell_derived,eye_retina,digestive,embryonic_extraembryonic,heart,kidney_urinary,lung_airway,reproductive_breast,skeletal_muscle,skin,stem_cell_derived_other,stromal_connective_adipose,vascular
+rs11687313	ENSG00000297701	0.0448	77.9923	0.6639	80.3089	-0.9422	15.8301	-0.0544	32.8185	16.9884	False	False	False	False	False	False	neither	0.7055	1	17	digestive
+rs12303743	TBC1D15	0.0323	64.2857	0.6844	82.8185	0.3113	77.9923	0.1937	94.7876	16.7954	False	False	False	False	False	False	neither	0.4902	0	17	
+rs926288	PTPRT	0.0189	38.8031	0.4394	42.2780	-0.9077	18.9189	-0.0458	35.1351	16.2162	False	False	False	False	False	False	neither	0.4975	0	17	
+rs3791710	ERBB4	0.0195	40.1544	0.4949	51.7375	0.2809	77.4131	0.1841	93.4363	16.0232	False	False	False	False	False	False	neither	0.3613	0	17	
+rs6673880	PLCH2	0.0417	75.6757	0.6804	82.4324	0.2474	76.0618	0.1664	91.6988	15.6371	False	False	False	False	False	False	neither	0.5240	0	17	
+rs5751191	SEPTIN3	0.0824	91.3127	0.8653	96.7181	-0.1813	55.9846	0.0706	71.2355	15.2510	False	False	False	True	False	False	neither	0.7706	4	17	CNS,kidney_urinary,reproductive_breast,skin
+rs1615350	MPHOSPH9	0.0282	55.7915	0.4917	50.9653	-0.2326	53.4749	-0.0355	38.4170	-15.0579	False	False	False	False	False	False	neither	0.5122	0	17	
+rs11263861	MAP7D1	0.1923	98.0695	0.9277	98.0695	-0.8331	23.1660	-0.0379	38.0309	14.8649	False	False	True	True	False	False	neither	0.9416	14	17	CNS,digestive,embryonic_extraembryonic,heart,immune_blood,kidney_urinary,liver,lung_airway,reproductive_breast,skeletal_muscle,skin,stem_cell_derived_other,stromal_connective_adipose,vascular
+rs12652777	SGCD	0.0156	30.6950	0.3398	22.2008	0.7742	93.4363	0.0939	78.5714	-14.8649	False	False	False	False	False	False	neither	0.2913	0	17	
+rs1914399	CALN1	0.0083	7.5290	0.2601	8.8803	0.8173	94.5946	0.0992	79.9228	-14.6718	False	False	False	False	False	False	neither	0.1734	0	17	
+rs12489270	PLCL2	0.0446	77.9923	0.7255	86.6795	-0.4497	42.4710	0.0247	56.9498	14.4788	False	False	False	False	False	False	neither	0.7021	0	17	
+rs10894308	ENSG00000301370	0.0080	6.7568	0.2420	6.9498	0.8683	95.7529	0.1068	81.2741	-14.4788	True	False	False	False	False	False	neither	0.1714	0	17	
+rs17194490	CNTN4	0.0860	91.6988	0.7681	89.5753	0.6543	91.3127	0.0903	77.0270	-14.2857	False	False	False	False	False	False	neither	0.6763	0	17	
+rs187557	EFNA5	0.0434	77.0270	0.7503	88.6100	-0.3330	47.8764	0.0372	61.7761	13.8996	False	False	False	False	False	False	neither	0.7139	0	17	
+rs13011472	ENSG00000285755	0.0090	9.2664	0.2705	10.0386	0.2201	75.4826	0.0366	61.7761	-13.7066	False	False	False	False	False	False	neither	0.2714	0	17	
+rs12285419	CREB3L1	0.0619	85.7143	0.8229	94.4015	-0.4349	43.6293	0.0252	57.1429	13.5135	False	False	False	False	False	False	neither	0.8082	3	17	immune_blood,lung_airway,stem_cell_derived_other
+rs2815731	ENSG00000295155	0.0144	27.0270	0.3804	31.0811	-0.6792	31.2741	-0.1068	18.7259	-12.5483	False	False	False	False	False	False	neither	0.4820	0	17	
+rs167924	BBX	0.0455	78.3784	0.6390	78.3784	-0.9273	16.7954	-0.0693	29.1506	12.3552	False	False	False	False	False	False	neither	0.6900	2	17	PNS_neural_crest,immune_blood
+rs11941714	LINC02497	0.0083	7.5290	0.2687	9.8456	0.8117	94.2085	0.1122	82.0463	-12.1622	False	False	False	False	False	False	neither	0.1799	0	17	
+rs9636107	TCF4	0.0875	92.2780	0.8749	96.9112	0.1472	72.0077	0.1180	84.1699	12.1622	False	False	False	True	False	False	neither	0.7839	5	17	CNS,neural_stem_cell_derived,eye_retina,embryonic_extraembryonic,stem_cell_derived_other
+rs113113059	CUL9	0.0109	14.4788	0.2994	13.7066	-1.3707	2.5097	-0.1289	14.4788	11.9691	False	False	False	False	False	False	neither	0.3646	0	17	
+rs16825349	ENSG00000286225	0.0622	85.7143	0.7690	89.7683	0.1328	71.4286	0.1155	83.3977	11.9691	False	False	False	False	False	False	neither	0.6902	0	17	
+rs6984242	ENSG00000253413	0.0265	53.8610	0.6039	71.4286	-0.0524	61.9691	0.0796	73.9382	11.9691	False	False	False	False	False	False	neither	0.5210	0	17	
+rs10117	HSPA9	0.0283	55.7915	0.4007	35.7143	-0.7591	27.4131	-0.1226	15.6371	-11.7761	False	False	False	False	False	False	neither	0.4627	0	17	
+rs2455415	LINC00571	0.0146	27.7992	0.3436	22.5869	-0.8442	22.5869	-0.1492	10.8108	-11.7761	False	False	False	False	False	False	neither	0.4918	0	17	
+rs61786047	GMEB1	0.0490	79.7297	0.6886	83.2046	0.3545	80.1158	0.1655	91.6988	11.5830	False	False	False	False	False	False	neither	0.5694	0	17	
+rs6546857	ALMS1	0.0066	3.6680	0.2020	2.8958	-0.3430	47.1042	-0.0441	35.5212	-11.5830	False	False	False	False	False	False	neither	0.2475	0	17	
+rs72802868	LINC01470	0.0260	53.2819	0.5519	62.3552	-0.2835	50.5792	0.0377	62.1622	11.5830	False	False	False	False	False	False	neither	0.5176	0	17	
+rs1000237	GATAD2A	0.0110	14.4788	0.2960	13.1274	-0.7203	29.7297	-0.1100	18.3398	-11.3900	False	False	False	False	False	False	neither	0.3909	0	17	
+rs117799466	LPCAT4	0.1950	98.2625	0.9686	99.6139	0.5701	88.0309	0.0889	76.8340	-11.1969	False	False	True	True	False	False	neither	0.9053	13	17	CNS,neural_stem_cell_derived,eye_retina,PNS_neural_crest,heart,immune_blood,kidney_urinary,lung_airway,reproductive_breast,skeletal_muscle,stem_cell_derived_other,stromal_connective_adipose,vascular
+rs1427633	SPOCK3	0.3769	99.8069	0.9467	99.0347	0.7331	92.4710	0.1074	81.2741	-11.1969	False	False	True	True	False	False	neither	0.8720	12	17	CNS,neural_stem_cell_derived,eye_retina,digestive,immune_blood,kidney_urinary,reproductive_breast,skeletal_muscle,skin,stem_cell_derived_other,stromal_connective_adipose,vascular
+rs9318627	RBM26	0.0237	48.4556	0.5758	65.6371	0.4261	82.2394	0.1835	93.4363	11.1969	False	False	False	False	False	False	neither	0.4257	0	17	
+rs246024	PCDHA3	0.0545	83.0116	0.5945	68.9189	-0.8157	24.3243	-0.1365	13.1274	-11.1969	False	False	False	False	False	False	neither	0.6843	1	17	liver
+rs741896	FHIT	0.0278	55.0193	0.5668	63.8996	-0.0374	63.1274	0.0797	74.1313	11.0039	False	False	False	False	False	False	neither	0.4899	0	17	
+rs7803571	IMMP2L	0.0153	30.1158	0.4376	42.0849	0.2806	77.4131	0.1387	88.4170	11.0039	False	False	False	False	False	False	neither	0.3092	0	17	
+rs699318	SF3B1	0.0122	19.8842	0.3590	27.0270	-0.5705	36.4865	-0.0794	25.4826	-11.0039	False	False	False	False	False	False	neither	0.4366	0	17	
+rs11210892	PTPRF	0.0207	42.8571	0.4622	46.3320	-0.0294	63.1274	0.0795	73.9382	10.8108	False	False	False	False	False	False	neither	0.3953	0	17	
+rs7647398	SOX2-OT	0.0217	44.5946	0.4786	48.6486	-0.8186	24.1313	-0.1353	13.3205	-10.8108	False	False	False	False	False	False	neither	0.6048	0	17	
+rs11993663	MSRA	0.0282	55.7915	0.6175	74.3243	-0.0166	63.5135	0.0803	74.1313	10.6178	False	False	False	False	False	False	neither	0.5659	0	17	
+rs12771371	PRKG1-AS1	0.0288	56.1776	0.4480	43.0502	-0.9451	15.6371	-0.1948	5.0193	-10.6178	False	False	False	False	False	False	neither	0.6181	0	17	
+rs5995756	CACNA1I	0.0336	65.4440	0.6348	77.7992	0.3176	77.9923	0.1381	88.4170	10.4247	False	False	False	False	False	False	neither	0.5365	0	17	
+rs4766428	ATP2A2	0.0245	50.7722	0.4735	47.8764	-1.0977	8.3012	-0.1076	18.5328	10.2317	False	False	False	False	False	False	neither	0.5474	0	17	
+rs62183855	ENSG00000288958	0.0074	4.8263	0.2359	6.1776	0.0237	65.4440	0.0158	55.4054	-10.0386	False	False	False	False	False	False	neither	0.2449	0	17	
+rs4129585	TSNARE1	0.0570	84.3629	0.5697	64.4788	-0.7093	30.1158	-0.0994	20.0772	-10.0386	False	False	False	False	False	False	neither	0.7194	4	17	neural_stem_cell_derived,eye_retina,kidney_urinary,stem_cell_derived_other
+rs10035564	HCN1	0.0343	66.9884	0.6613	80.3089	0.0010	64.4788	0.0831	74.5174	10.0386	False	False	False	False	False	False	neither	0.6123	0	17	
+rs498591	ENSG00000309593	0.0229	47.4903	0.5474	60.2317	0.2017	75.0965	0.1217	84.9421	9.8456	False	False	False	False	False	False	neither	0.4757	0	17	
+rs73292401	ARHGAP44	0.1757	97.6834	0.9476	99.0347	0.2914	77.6062	0.0586	67.9537	-9.6525	False	False	True	True	False	False	neither	0.8988	13	17	CNS,neural_stem_cell_derived,eye_retina,digestive,embryonic_extraembryonic,immune_blood,kidney_urinary,reproductive_breast,skeletal_muscle,skin,stem_cell_derived_other,stromal_connective_adipose,vascular
+rs35531336	EXOC4	0.0237	48.4556	0.5594	63.1274	-0.8419	22.5869	-0.0591	32.2394	9.6525	False	False	False	False	False	False	neither	0.5907	0	17	
+rs9687282	ENSG00000249526	0.0316	63.1274	0.6216	75.2896	0.4607	84.1699	0.1869	93.6293	9.4595	False	False	False	False	False	False	neither	0.4937	0	17	
+rs11638554	ZSCAN2	0.1355	96.9112	0.7910	92.2780	-0.0250	63.1274	0.0129	53.6680	-9.4595	False	False	True	False	False	False	neither	0.8090	9	17	neural_stem_cell_derived,eye_retina,embryonic_extraembryonic,kidney_urinary,skeletal_muscle,skin,stem_cell_derived_other,stromal_connective_adipose,vascular
+rs60135207	ENSG00000285708	0.0157	31.2741	0.3040	14.0927	-1.0343	11.5830	-0.2317	2.5097	-9.0734	False	False	False	False	False	False	neither	0.4886	0	17	
+rs11136325	IQANK1	0.0214	44.2085	0.4970	52.1236	-0.4566	41.6988	0.0050	50.7722	9.0734	False	False	False	False	False	False	neither	0.4944	0	17	
+rs215412	ENSG00000298732	0.0228	47.4903	0.5217	55.9846	0.3336	79.1506	0.1334	88.0309	8.8803	False	False	False	False	False	False	neither	0.4271	0	17	
+rs17571951	PRKD1	0.0086	8.4942	0.2586	8.6873	0.1225	71.2355	0.0391	62.3552	-8.8803	False	False	False	False	False	False	neither	0.2193	0	17	
+rs39967	ENSG00000308954	0.0078	6.1776	0.2272	5.2124	-0.6916	30.6950	-0.0928	21.8147	-8.8803	False	False	False	False	False	False	neither	0.3007	0	17	
+rs11664298	KCNG2	0.0449	77.9923	0.7705	89.9614	0.6328	90.5405	0.2698	99.2278	8.6873	False	True	False	False	False	False	neither	0.5086	0	17	
+rs331395	ENSG00000286121	0.0123	20.2703	0.3724	29.3436	-0.2214	53.8610	0.0399	62.5483	8.6873	False	False	False	False	False	False	neither	0.3409	0	17	
+rs11191580	NT5C2	0.0623	85.7143	0.8510	96.1390	0.1998	74.9035	0.1151	83.3977	8.4942	False	False	False	True	False	False	neither	0.7474	1	17	CNS
+rs2532240	KANSL1	0.0241	49.6139	0.5221	55.9846	0.0336	66.6023	0.0850	75.0965	8.4942	False	False	False	False	False	False	neither	0.4612	0	17	
+rs6538539	ENSG00000303924	0.0185	38.0309	0.3863	31.8533	-1.0966	8.4942	-0.1154	16.9884	8.4942	False	False	False	False	False	False	neither	0.4672	0	17	
+rs1540840	BCL11B	0.0100	12.3552	0.3047	14.0927	0.1634	72.7799	0.0471	64.6718	-8.1081	False	False	False	False	False	False	neither	0.2612	0	17	
+rs713692	ENSG00000301328	0.0164	33.2046	0.4488	43.0502	-0.1764	55.9846	-0.0071	47.8764	-8.1081	False	False	False	False	False	False	neither	0.4764	0	17	
+rs3814883	TAOK2	0.0130	22.0077	0.3542	25.6757	-1.2709	3.6680	-0.1455	11.3900	7.7220	False	False	False	False	False	False	neither	0.4928	0	17	
+rs6798742	ATXN7	0.0226	47.1042	0.5180	55.4054	-1.0824	9.4595	-0.1139	17.1815	7.7220	False	False	False	False	False	False	neither	0.6152	0	17	
+rs1915019	MMP16	0.0535	82.8185	0.7496	88.6100	0.2941	77.6062	0.1245	85.3282	7.7220	False	False	False	False	False	False	neither	0.6560	0	17	
+rs6925964	FUT9	0.0068	3.8610	0.2052	3.4749	-0.3436	47.1042	-0.0301	39.5753	-7.5290	False	False	False	False	False	False	neither	0.2338	0	17	
+rs6549963	RBMS3	0.0140	24.5174	0.3965	33.9768	-1.0029	12.9344	-0.0971	20.4633	7.5290	False	False	False	False	False	False	neither	0.5163	0	17	
+rs72943392	ENSG00000287912	0.0116	16.0232	0.3166	17.1815	0.3043	77.9923	0.0662	70.4633	-7.5290	False	False	False	False	False	False	neither	0.2845	0	17	
+rs7001340	FGFR1	0.0141	25.4826	0.4153	38.0309	-0.0281	63.1274	0.0659	70.4633	7.3359	False	False	False	False	False	False	neither	0.3670	0	17	
+rs6125656	KCNB1	0.0187	38.6100	0.3871	32.2394	-0.8192	24.1313	-0.1140	17.1815	-6.9498	False	False	False	False	False	False	neither	0.4513	0	17	
+rs2078266	PPP1R26	0.0107	14.2857	0.3224	18.1467	-0.9547	15.2510	-0.0909	22.0077	6.7568	False	False	False	False	False	False	neither	0.3590	0	17	
+rs7830315	CYP7B1	0.1131	95.5598	0.9327	98.2625	0.0973	70.0772	0.0883	76.8340	6.7568	False	False	True	True	False	False	neither	0.8618	9	17	CNS,neural_stem_cell_derived,eye_retina,digestive,embryonic_extraembryonic,immune_blood,reproductive_breast,skin,stem_cell_derived_other
+rs2600490	DLGAP2	0.1493	97.1042	0.9577	99.6139	-0.0034	64.0927	0.0260	57.5290	-6.5637	False	False	True	True	False	False	neither	0.9373	17	17	CNS,neural_stem_cell_derived,eye_retina,PNS_neural_crest,digestive,embryonic_extraembryonic,heart,immune_blood,kidney_urinary,liver,lung_airway,reproductive_breast,skeletal_muscle,skin,stem_cell_derived_other,stromal_connective_adipose,vascular
+rs778371	SNORC	0.0096	11.0039	0.2909	12.3552	-0.7474	28.1853	-0.0494	34.7490	6.5637	False	False	False	False	False	False	neither	0.3707	0	17	
+rs728055	DGKI	0.0038	0.1931	0.1313	0.1931	-0.2463	52.3166	-0.0124	45.7529	-6.5637	False	False	False	False	False	False	neither	0.1420	0	17	
+rs7900775	SORCS3	0.0232	47.8764	0.5322	57.7220	-0.5954	35.1351	-0.0708	28.7645	-6.3707	False	False	False	False	False	False	neither	0.6003	0	17	
+rs2332700	RGS6	0.0378	72.9730	0.6632	80.3089	0.5943	89.1892	0.2010	95.5598	6.3707	False	True	False	False	False	False	neither	0.5016	0	17	
+rs9304548	ENSG00000304402	0.0126	20.8494	0.3479	23.5521	0.7479	92.6641	0.1270	86.2934	-6.3707	False	False	False	False	False	False	neither	0.2732	0	17	
+rs61937595	ENSG00000258830	0.0443	77.6062	0.5270	57.5290	-1.0958	8.4942	-0.1292	14.4788	5.9846	False	False	False	False	False	False	neither	0.6167	0	17	
+rs61405217	NEK1	0.0183	37.4517	0.4884	50.3861	0.4463	83.3977	0.1443	89.1892	5.7915	False	False	False	False	False	False	neither	0.3996	0	17	
+rs7191183	GRIN2A	0.0121	18.9189	0.3441	22.5869	-0.2248	53.8610	-0.0071	48.0695	-5.7915	False	False	False	False	False	False	neither	0.3654	0	17	
+rs113264400	ENSG00000230226	0.0085	8.1081	0.2752	10.6178	-0.3717	46.5251	-0.0287	40.7336	-5.7915	False	False	False	False	False	False	neither	0.3305	0	17	
+rs2255663	PPIP5K1	0.0267	54.0541	0.4352	41.5058	-0.9412	15.8301	-0.1527	10.0386	-5.7915	False	False	False	False	False	False	neither	0.5542	0	17	
+rs7251	IRF3	0.0043	0.3861	0.1555	0.7722	-0.8290	23.3591	-0.0697	29.1506	5.7915	False	False	False	False	False	False	neither	0.2107	0	17	
+rs7801375	ENSG00000297917	0.0271	54.2471	0.5533	62.7413	0.2250	75.4826	0.1070	81.2741	5.7915	False	False	False	False	False	False	neither	0.4513	0	17	
+rs10876446	ENSG00000303057	0.1575	97.4903	0.9400	98.8417	0.1734	73.1660	0.0952	78.7645	5.5985	False	False	True	True	False	False	neither	0.8325	11	17	CNS,neural_stem_cell_derived,eye_retina,embryonic_extraembryonic,kidney_urinary,reproductive_breast,skeletal_muscle,skin,stem_cell_derived_other,stromal_connective_adipose,vascular
+rs35351411	ENSG00000259675	0.0118	17.5676	0.3584	26.6409	0.6417	90.9266	0.1233	85.3282	-5.5985	False	False	False	False	False	False	neither	0.2596	0	17	
+rs3795310	RERE	0.0616	85.3282	0.7951	92.2780	0.5304	86.2934	0.1710	91.8919	5.5985	False	False	False	False	False	False	neither	0.6219	0	17	
+rs6482437	CACNB2	0.0368	72.0077	0.6968	83.7838	0.7022	92.2780	0.2322	97.8764	5.5985	False	True	False	False	False	False	neither	0.5031	0	17	
+rs12129573	ENSG00000295376	0.0342	66.4093	0.4342	41.5058	-0.9182	17.7606	-0.1403	12.1622	-5.5985	False	False	False	False	False	False	neither	0.4989	0	17	
+rs4812325	PPP1R16B	0.0198	40.9266	0.3278	19.1120	-0.9924	13.1274	-0.1777	7.5290	-5.5985	False	False	False	False	False	False	neither	0.4361	0	17	
+rs12877581	KLF12	0.0190	39.3822	0.4148	38.0309	0.5323	86.2934	0.1041	80.8880	-5.4054	False	False	False	False	False	False	neither	0.3222	0	17	
+rs3824451	GABBR2	0.0595	84.9421	0.7331	87.2587	0.5095	85.9073	0.1564	91.3127	5.4054	False	False	False	False	False	False	neither	0.5988	0	17	
+rs56335113	ENSG00000300797	0.0736	89.5753	0.8526	96.1390	0.8154	94.4015	0.3405	99.8069	5.4054	False	True	False	True	False	True	grew	0.5417	1	17	CNS
+rs4575535	SPG7	0.1338	96.9112	0.8137	94.4015	0.0769	69.3050	0.0826	74.5174	5.2124	False	False	True	False	False	False	neither	0.7656	2	17	stem_cell_derived_other,stromal_connective_adipose
+rs2456020	CHRNA5	0.0227	47.4903	0.5136	55.0193	0.5321	86.2934	0.1540	90.9266	4.6332	False	False	False	False	False	False	neither	0.4338	0	17	
+rs56205728	PAK6	0.0170	34.9421	0.4439	42.8571	-0.3277	48.0695	0.0095	52.7027	4.6332	False	False	False	False	False	False	neither	0.4056	0	17	
+rs3770754	QPCT	0.2603	99.0347	0.9795	99.6139	0.5574	87.2587	0.1639	91.6988	4.4402	False	False	True	True	False	False	neither	0.8609	7	17	CNS,eye_retina,embryonic_extraembryonic,immune_blood,kidney_urinary,skeletal_muscle,stromal_connective_adipose
+rs3729986	MYBPC3	0.0115	15.6371	0.3451	22.9730	-0.1578	56.7568	0.0085	52.5097	-4.2471	False	False	False	False	False	False	neither	0.3676	0	17	
+rs12138231	VPS45	0.0266	54.0541	0.5373	58.4942	0.0484	67.3745	0.0731	71.4286	4.0541	False	False	False	False	False	False	neither	0.5177	0	17	
+rs634940	ENSG00000302238	0.0116	16.4093	0.2980	13.5135	-1.1242	7.5290	-0.1426	11.3900	3.8610	False	False	False	False	False	False	neither	0.4574	0	17	
+rs10086619	ENSG00000253107	0.0138	23.7452	0.4082	37.0656	-0.5110	38.8031	-0.0461	35.1351	-3.6680	False	False	False	False	False	False	neither	0.4539	0	17	
+rs79210963	PALS2	0.0428	76.4479	0.6591	80.1158	0.5647	87.8378	0.1609	91.5058	3.6680	False	False	False	False	False	False	neither	0.5653	1	17	eye_retina
+rs57433322	EPN2	0.0202	41.6988	0.4684	47.2973	0.5227	86.1004	0.1467	89.5753	3.4749	False	False	False	False	False	False	neither	0.3676	0	17	
+rs79445414	ENSG00000253642	0.0491	79.7297	0.7027	84.1699	-0.6682	31.6602	-0.0735	28.1853	-3.4749	False	False	False	False	False	False	neither	0.7688	2	17	immune_blood,reproductive_breast
+rs4700418	ENSG00000288936	0.0475	79.1506	0.6105	73.1660	-0.8075	24.7104	-0.0940	21.6216	-3.0888	False	False	False	False	False	False	neither	0.6801	2	17	PNS_neural_crest,liver
+rs7575796	FAHD2B	0.0125	20.8494	0.3686	28.9575	0.0712	68.9189	0.0507	65.8301	-3.0888	False	False	False	False	False	False	neither	0.3327	0	17	
+rs10873538	PPP1R13B	0.0057	2.1236	0.1904	1.7375	-1.6520	0.7722	-0.2080	3.8610	3.0888	False	False	False	False	False	False	neither	0.3525	0	17	
+rs58120505	ENSG00000286192	0.0437	77.0270	0.7430	88.4170	0.9457	96.5251	0.2899	99.2278	2.7027	True	True	False	False	False	False	neither	0.4482	0	17	
+rs708228	ENSG00000288534	0.0131	22.2008	0.3375	21.4286	-0.8071	24.7104	-0.0903	22.0077	-2.7027	False	False	False	False	False	False	neither	0.3867	0	17	
+rs10861176	TXNRD1	0.0470	78.7645	0.7441	88.4170	0.1339	71.6216	0.0818	74.3243	2.7027	False	False	False	False	False	False	neither	0.6901	0	17	
+rs12712510	LINC01830	0.0130	21.6216	0.3807	31.0811	0.5105	85.9073	0.1148	83.3977	-2.5097	False	False	False	False	False	False	neither	0.3074	0	17	
+rs12883788	AKAP6	0.0147	28.1853	0.3763	29.9228	-0.6974	30.5019	-0.0744	27.9923	-2.5097	False	False	False	False	False	False	neither	0.4111	0	17	
+rs2381411	HMGB3P24	0.0482	79.7297	0.5440	59.2664	-1.1398	7.1429	-0.1601	9.6525	2.5097	False	False	False	False	False	False	neither	0.6713	2	17	liver,stem_cell_derived_other
+rs217336	SNAP91	0.0144	27.0270	0.4069	36.4865	-0.1244	58.3012	0.0197	55.7915	-2.5097	False	False	False	False	False	False	neither	0.4069	0	17	
+rs4936215	ENSG00000302493	0.0708	88.2239	0.7548	88.8031	0.6930	92.2780	0.1945	94.7876	2.5097	False	False	False	False	False	False	neither	0.5417	0	17	
+rs13107325	SLC39A8	0.0286	56.1776	0.3563	26.0618	-1.2991	3.4749	-0.2621	1.1583	-2.3166	False	False	False	False	False	False	neither	0.5594	0	17	
+rs4636654	LINC02758	0.0281	55.4054	0.4205	38.9961	-1.3419	3.0888	-0.2726	0.7722	-2.3166	False	False	False	False	False	False	neither	0.6452	0	17	
+rs9876421	ENSG00000292977	0.0318	63.3205	0.4339	41.5058	-1.0957	8.4942	-0.1840	6.1776	-2.3166	False	False	False	False	False	False	neither	0.5511	0	17	
+rs2333321	GPM6A	0.0392	73.9382	0.6869	83.2046	0.8944	96.3320	0.2521	98.4556	2.1236	True	True	False	False	False	False	neither	0.5085	0	17	
+rs11027839	Y_RNA	0.0083	7.5290	0.2477	7.7220	-1.3386	3.0888	-0.1906	5.2124	2.1236	False	False	False	False	False	False	neither	0.4262	0	17	
+rs12293670	NRGN	0.0098	11.5830	0.3021	13.8996	-0.7223	29.7297	-0.0608	31.8533	2.1236	False	False	False	False	False	False	neither	0.3507	0	17	
+rs2252074	KMT2E	0.0905	92.6641	0.7223	86.2934	0.7547	92.6641	0.1530	90.7336	-1.9305	False	False	False	False	False	False	neither	0.5941	0	17	
+rs2909457	DPP4	0.0154	30.3089	0.3695	28.9575	-0.7740	26.8340	-0.0804	24.9035	-1.9305	False	False	False	False	False	False	neither	0.3892	0	17	
+rs11693094	ZNF804A	0.0114	15.2510	0.3579	26.4479	0.3354	79.1506	0.1030	80.8880	1.7375	False	False	False	False	False	False	neither	0.2582	0	17	
+rs10777956	ANKS1B	0.0378	72.9730	0.6053	72.0077	-0.6861	31.0811	-0.0540	32.8185	1.7375	False	False	False	False	False	False	neither	0.6452	0	17	
+rs72986630	ZNF823	0.1038	94.4015	0.9229	98.0695	0.0829	69.4981	0.0713	71.2355	1.7375	False	False	False	True	False	False	neither	0.8551	7	17	CNS,immune_blood,reproductive_breast,skeletal_muscle,skin,stromal_connective_adipose,vascular
+rs1604060	ENSG00000243276	0.0142	25.8687	0.4067	36.4865	0.6115	89.9614	0.1622	91.5058	1.5444	False	False	False	False	False	False	neither	0.2902	0	17	
+rs7515363	ENSG00000230623	0.0431	76.8340	0.7283	86.8726	-0.5485	37.2587	-0.0343	38.8031	1.5444	False	False	False	False	False	False	neither	0.7730	1	17	immune_blood
+rs16851048	ENSG00000305548	0.0082	7.5290	0.2570	8.6873	-0.4283	43.6293	-0.0136	45.1737	1.5444	False	False	False	False	False	False	neither	0.2785	0	17	
+rs4921741	ZDHHC2	0.0541	83.0116	0.8113	93.8224	-0.2220	53.8610	0.0171	55.4054	1.5444	False	False	False	False	False	False	neither	0.8068	3	17	immune_blood,stem_cell_derived_other,vascular
+rs2999392	ENSG00000304191	0.0108	14.4788	0.3279	19.1120	-0.7159	29.9228	-0.0717	28.5714	-1.3514	False	False	False	False	False	False	neither	0.3867	0	17	
+rs4672366	ENSG00000301686	0.0286	56.1776	0.5512	61.5830	0.8328	94.9807	0.2123	96.3320	1.3514	True	True	False	False	False	False	neither	0.3854	0	17	
+rs3016386	OPCML	0.0473	78.9575	0.3565	26.2548	-1.5234	1.5444	-0.3276	0.3861	-1.1583	False	False	False	False	False	False	neither	0.6145	2	17	PNS_neural_crest,liver
+rs73229090	GULOP	0.1156	95.7529	0.8446	95.9459	0.6167	90.3475	0.1566	91.5058	1.1583	False	False	True	True	False	False	neither	0.6894	5	17	CNS,neural_stem_cell_derived,eye_retina,kidney_urinary,stem_cell_derived_other
+rs7634476	STAG1	0.0179	37.0656	0.4587	45.1737	0.3165	77.9923	0.0964	78.9575	0.9653	False	False	False	False	False	False	neither	0.3974	0	17	
+rs77502336	GRAMD1B	0.0397	74.1313	0.6322	77.2201	1.2073	99.2278	0.2497	98.2625	-0.9653	True	True	False	False	False	False	neither	0.3923	0	17	
+rs11807834	GALNT2	0.3660	99.6139	0.8966	97.4903	2.7331	100.0000	0.2739	99.2278	-0.7722	True	True	True	True	True	True	stays	0.6824	2	17	CNS,eye_retina
+rs17016552	CTNNA2	0.1090	95.5598	0.7782	90.7336	2.1585	100.0000	0.2871	99.2278	-0.7722	True	True	True	False	True	False	normalised_away	0.5177	1	17	eye_retina
+rs2514218	ENSG00000300648	0.0141	25.8687	0.4113	37.6448	0.6725	92.2780	0.1609	91.5058	-0.7722	False	False	False	False	False	False	neither	0.2781	0	17	
+rs16867571	MEF2C-AS1	0.0455	78.3784	0.7690	89.7683	1.1485	99.0347	0.3394	99.8069	0.7722	True	True	False	False	False	False	neither	0.4811	0	17	
+rs17731	KLF6	0.0237	48.4556	0.4854	49.6139	-0.2056	54.8263	0.0141	54.2471	-0.5792	False	False	False	False	False	False	neither	0.4711	0	17	
+rs2238057	CACNA1C	0.1049	94.4015	0.7856	91.6988	0.9273	96.5251	0.2202	96.9112	0.3861	True	True	False	False	False	False	neither	0.5601	0	17	
+rs149165	CNOT1	0.0509	80.8880	0.7489	88.4170	-0.1152	59.0734	0.0310	58.6873	-0.3861	False	False	False	False	False	False	neither	0.7397	0	17	
+rs10860960	C12orf42-AS1	0.0181	37.0656	0.3086	16.2162	-1.2867	3.6680	-0.2159	3.2819	-0.3861	False	False	False	False	False	False	neither	0.4938	0	17	
+rs505061	LINC03142	0.0225	46.7181	0.5046	52.8958	-0.4359	43.4363	-0.0212	43.8224	0.3861	False	False	False	False	False	False	neither	0.4914	0	17	
+rs500102	TRPM6	0.0175	35.9073	0.4189	38.8031	-1.3072	3.4749	-0.2105	3.6680	0.1931	False	False	False	False	False	False	neither	0.5974	0	17	
+rs6943762	GRM3	0.0541	83.0116	0.5398	58.4942	-1.1436	7.1429	-0.1798	6.9498	-0.1931	False	False	False	False	False	False	neither	0.6688	2	17	neural_stem_cell_derived,heart
+rs1198588	ENSG00000297419	0.0492	79.9228	0.7167	86.1004	1.3633	99.6139	0.3257	99.8069	0.1931	True	True	False	False	False	False	neither	0.4724	1	17	eye_retina
+rs4632195	DCC	0.0191	39.7683	0.3756	29.9228	-1.0833	9.4595	-0.1664	9.4595	0.0000	False	False	False	False	False	False	neither	0.5227	0	17	
+rs6715366	MYT1L	0.0182	37.2587	0.4703	47.4903	2.3046	100.0000	0.3561	100.0000	0.0000	True	True	False	False	False	False	neither	0.1547	0	17	

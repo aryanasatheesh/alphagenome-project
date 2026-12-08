@@ -1,0 +1,14 @@
+plot_diagnostic_heatmaps_quantile.py  2026-12-07T14:43:07
+Run: results/profiles/matched_quantile_shared_global
+Rows: Brain-specific leads 2, Brain-leaning leads (tilt only) 12, Other leads 159, Null SNPs (sample) 40 (null sample: seed 2026)
+Columns: 198 tracks; 16 brain (CNS)
+
+Block averages (body = the 13 body categories, each counted once):
+block                              raw |s| brain raw |s| body  ratio  quantile brain  quantile body   diff
+Brain-specific leads                      0.2198       0.0484   4.54           0.875          0.567 +0.307
+Brain-leaning leads (tilt only)           0.0498       0.0230   2.16           0.689          0.419 +0.270
+Other leads                               0.0425       0.0514   0.83           0.518          0.513 +0.005
+Null SNPs (sample)                        0.0297       0.0450   0.66           0.496          0.490 +0.006
+(raw: mean |s|; quantile: mean q, 0.5 = typical ordinary variant)
+
+Written: results/figures/diagnostics/diag1q_heatmaps_raw_vs_quantile.png

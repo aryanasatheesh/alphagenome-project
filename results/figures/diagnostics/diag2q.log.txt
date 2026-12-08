@@ -1,0 +1,75 @@
+plot_normalisation_changes_quantile.py  2026-12-07T14:43:09
+Run: results/profiles/matched_quantile_shared_global; leads 173, null 518; 198 tracks; brain = CNS (16 tracks); body = 13 categories, each counted once
+
+A. How much each tissue is scaled, relative to the median track (geometric mean over its tracks; >1 = quiet, so effects grow).
+   middle = from the null median; tail = from the null 95th percentile (what decides 'unusual')
+   agreement between middle and tail across tracks: r = 0.51 (log scale); tail/middle of the null per track ranges 3.3-15.3x
+   immune_blood                 middle  1.08   tail  1.52   (n 31)
+   CNS                          middle  1.14   tail  1.41   (n 16)
+   neural_stem_cell_derived     middle  0.93   tail  1.17   (n 4)
+   vascular                     middle  1.03   tail  1.14   (n 15)
+   kidney_urinary               middle  1.05   tail  1.10   (n 15)
+   stem_cell_derived_other      middle  0.91   tail  1.10   (n 14)
+   PNS_neural_crest             middle  0.83   tail  1.08   (n 3)
+   skin                         middle  1.00   tail  1.08   (n 6)
+   eye_retina                   middle  0.86   tail  1.02   (n 3)
+   liver                        middle  0.82   tail  1.01   (n 3)
+   embryonic_extraembryonic     middle  0.85   tail  0.98   (n 9)
+   digestive                    middle  0.92   tail  0.95   (n 13)
+   reproductive_breast          middle  0.88   tail  0.94   (n 7)
+   stromal_connective_adipose   middle  1.08   tail  0.87   (n 24)
+   lung_airway                  middle  1.01   tail  0.86   (n 8)
+   heart                        middle  0.98   tail  0.85   (n 12)
+   eye_anterior                 middle  1.03   tail  0.84   (n 2)
+   endocrine                    middle  0.76   tail  0.80   (n 2)
+   skeletal_muscle              middle  0.95   tail  0.77   (n 10)
+   CNS_non_neural               middle  0.81   tail  0.70   (n 1)
+   -> brain vs body: middle 1.21x, tail 1.44x
+
+B. Brain size, tilt and calls (thresholds = the null's 95th percentile of the same measure):
+   before (raw |s|): brain size > 0.1063; tilt log2(brain/body) > +0.83
+   after (quantile): brain size > 0.826; tilt brain - body > +0.196
+   before  leads: unusually large in brain 17, brain-leaning 11, brain-specific (both) 2  |  null rate: 5.2%, 5.0%, 0.6%
+   after   leads: unusually large in brain 18, brain-leaning 14, brain-specific (both) 2  |  null rate: 5.2%, 5.2%, 0.4%
+   crossings before -> after (stays / lost / gained), leads vs null SNPs (re-measuring noise):
+     brain size      leads 13/4/5 of 173   null 16/11/11 of 518
+     tilt            leads 10/1/4 of 173   null 14/12/13 of 518
+     brain-specific  leads 1/1/1 of 173   null 2/1/0 of 518
+   change in tilt (percentile among null SNPs, after - before): null median -1.8, middle 90% -19.0 to +24.9
+   breadth (tissues above the null's 95th, of 17): null SNPs with >=1: 20%, >=3: 11%
+   movers: among leads with overall mean quantile >= the null median (0.50): 86 leads
+   tilt rose most:
+     rs4779050     AP3B2           tilt pct   3 ->  67; brain pct  98 ->  97; overall q 0.86; above null in 11/17 tissues
+     rs7632834     TBC1D5          tilt pct  24 ->  70; brain pct  80 ->  85; overall q 0.66; above null in 1/17 tissues
+     rs2710323     ITIH1           tilt pct   5 ->  44; brain pct  98 ->  99; overall q 0.95; above null in 16/17 tissues
+   tilt fell most:
+     rs2053079     ZNF536          tilt pct  72 ->  21; brain pct  75 ->  49; overall q 0.54; above null in 0/17 tissues
+     rs1451488     ENSG0000030757  tilt pct  55 ->  30; brain pct  85 ->  79; overall q 0.72; above null in 0/17 tissues
+     rs61857878    ENSG0000027312  tilt pct  48 ->  29; brain pct  96 ->  94; overall q 0.89; above null in 12/17 tissues
+   brain-specific before or after:
+     stays           rs11807834    GALNT2          tilt pct 100 ->  99; brain pct 100 ->  97; overall q 0.68; above null in 2/17 tissues
+     normalised_away rs17016552    CTNNA2          tilt pct 100 ->  99; brain pct  96 ->  91; overall q 0.52; above null in 1/17 tissues
+     grew            rs56335113    ENSG0000030079  tilt pct  94 -> 100; brain pct  90 ->  96; overall q 0.54; above null in 1/17 tissues
+   brain-leaning (tilt) after, with brain size percentile after:
+     rs6715366     MYT1L           brain pct  47; tilt pct 100
+     rs56335113    ENSG0000030079  brain pct  96; tilt pct 100
+     rs16867571    MEF2C-AS1       brain pct  90; tilt pct 100
+     rs1198588     ENSG0000029741  brain pct  86; tilt pct 100
+     rs58120505    ENSG0000028619  brain pct  88; tilt pct  99
+     rs17016552    CTNNA2          brain pct  91; tilt pct  99
+     rs11807834    GALNT2          brain pct  97; tilt pct  99
+     rs11664298    KCNG2           brain pct  90; tilt pct  99
+     rs2333321     GPM6A           brain pct  83; tilt pct  98
+     rs77502336    GRAMD1B         brain pct  77; tilt pct  98
+     rs6482437     CACNB2          brain pct  84; tilt pct  98
+     rs2238057     CACNA1C         brain pct  92; tilt pct  97
+     rs4672366     ENSG0000030168  brain pct  62; tilt pct  96
+     rs2332700     RGS6            brain pct  80; tilt pct  96
+   tilt crossers (leads):
+     lost    rs10894308    ENSG0000030137  tilt pct  96 ->  81; brain pct   7 ->   7; overall q 0.17; above null in 0/17 tissues
+     gained  rs11664298    KCNG2           tilt pct  91 ->  99; brain pct  78 ->  90; overall q 0.51; above null in 0/17 tissues
+     gained  rs2332700     RGS6            tilt pct  89 ->  96; brain pct  73 ->  80; overall q 0.50; above null in 0/17 tissues
+     gained  rs56335113    ENSG0000030079  tilt pct  94 -> 100; brain pct  90 ->  96; overall q 0.54; above null in 1/17 tissues
+     gained  rs6482437     CACNB2          tilt pct  92 ->  98; brain pct  72 ->  84; overall q 0.50; above null in 0/17 tissues
+
+Written to results/figures/diagnostics/: diag2qa_track_loudness.png, diag2qb_before_after.png, diag2qc_mover_profiles.png, diag2q_lead_changes.tsv
