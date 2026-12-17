@@ -14,6 +14,10 @@ add_eur_maf.py output) and must:
   - have a 1000 Genomes EUR match (eur_maf_status == matched)
   - have eur_maf >= --min-maf (default 0.05: the range where GWAS leads live;
     no SCZ lead is below 0.052)
+  - have eur_maf < --max-maf, if given (default: no upper limit). Use it to draw
+    a set confined to one frequency range, e.g. --min-maf 0.01 --max-maf 0.05
+    for the rare band the MAF >= 0.05 null set does not cover. Such a set is a
+    targeted fill, NOT a random sample of the candidates; label it accordingly.
   - agree with the GWAS control frequency within --max-freq-diff (default 0.10;
     larger gaps suggest a different variant at the same position)
   - not be in --exclude files (e.g. a pool already scored)
@@ -43,6 +47,8 @@ def main():
     ap.add_argument("--n", type=int, default=500)
     ap.add_argument("--seed", type=int, default=2026)
     ap.add_argument("--min-maf", type=float, default=0.05)
+    ap.add_argument("--max-maf", type=float, default=None,
+                    help="upper bound on eur_maf, exclusive (default: none)")
     ap.add_argument("--max-freq-diff", type=float, default=0.10)
     ap.add_argument("--freq-col", default="a1_freq_controls")
     ap.add_argument("--min-spacing", type=int, default=1_000_000)
@@ -71,7 +77,10 @@ def main():
 
     log(f"draw_scoring_sample.py  {datetime.now().isoformat(timespec='seconds')}")
     log(f"Candidates: {args.features} ({len(rows):,})")
-    cnt = {"no 1000G match": 0, "MAF below min": 0, "frequency disagrees": 0, "excluded": 0}
+    hi = "none" if args.max_maf is None else f"{args.max_maf:g}"
+    log(f"MAF window: >= {args.min_maf:g}, < {hi}")
+    cnt = {"no 1000G match": 0, "MAF below min": 0, "MAF at or above max": 0,
+           "frequency disagrees": 0, "excluded": 0}
     elig = []
     for r in rows:
         if r[H["eur_maf_status"]] != "matched":
@@ -79,6 +88,9 @@ def main():
             continue
         if float(r[H["eur_maf"]]) < args.min_maf:
             cnt["MAF below min"] += 1
+            continue
+        if args.max_maf is not None and float(r[H["eur_maf"]]) >= args.max_maf:
+            cnt["MAF at or above max"] += 1
             continue
         if abs(float(r[H["eur_af_a1"]]) - float(r[H[args.freq_col]])) > args.max_freq_diff:
             cnt["frequency disagrees"] += 1
