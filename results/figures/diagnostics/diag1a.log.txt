@@ -1,0 +1,81 @@
+Step 1a: what drives the raw score?
+Input: results/profiles/matched_quantile_shared_global
+518 null SNPs, 173 SCZ leads; 198 DNase tracks, 16 of them CNS
+Single track shown: index 263 (cerebellar cortex)
+
+minor allele frequency: null 0.0507-0.498 (median 0.2177) | leads 0.0517-0.499 (median 0.3191)
+distance to nearest TSS (kb): null 80-2.414e+06 (median 1.027e+05) | leads 106-1.266e+06 (median 6.423e+04)
+Spearman(MAF, |TSS|) within the null: -0.052 -> the two features are close to independent here, so the plain
+correlations below are not standing in for one another.
+
+CAVEAT: both sets are MAF >= 0.05. Nothing below speaks to rarer variants.
+
+Spearman of score against each feature (p from the asymptotic test)
+measure             view      feature   set         rho          p  partial
+overall             before    MAF       null     -0.058       0.19   -0.061
+overall             before    MAF       leads    +0.064       0.41   +0.073
+overall             before    TSS       null     -0.061       0.17   -0.064
+overall             before    TSS       leads    -0.127      0.095   -0.128
+overall             after     MAF       null     -0.054       0.22   -0.058
+overall             after     MAF       leads    +0.031       0.68   +0.046
+overall             after     TSS       null     -0.078      0.074   -0.082
+overall             after     TSS       leads    -0.129      0.092   -0.128
+brain               before    MAF       null     -0.037       0.39   -0.040
+brain               before    MAF       leads    -0.011       0.89   -0.003
+brain               before    TSS       null     -0.062       0.16   -0.065
+brain               before    TSS       leads    -0.094       0.22   -0.092
+brain               after     MAF       null     -0.037        0.4   -0.041
+brain               after     MAF       leads    -0.065       0.39   -0.060
+brain               after     TSS       null     -0.104      0.018   -0.107
+brain               after     TSS       leads    -0.116       0.13   -0.109
+cerebellar cortex   before    MAF       null     -0.018       0.69   -0.026
+cerebellar cortex   before    MAF       leads    -0.126      0.098   -0.124
+cerebellar cortex   before    TSS       null     -0.127     0.0038   -0.129
+cerebellar cortex   before    TSS       leads    -0.154      0.043   -0.148
+cerebellar cortex   after     MAF       null     -0.018       0.69   -0.026
+cerebellar cortex   after     MAF       leads    -0.126      0.098   -0.123
+cerebellar cortex   after     TSS       null     -0.127     0.0038   -0.129
+cerebellar cortex   after     TSS       leads    -0.155      0.042   -0.148
+
+12 correlations per set; Bonferroni threshold p < 0.0042.
+Null SNPs passing it: cerebellar cortex/before/TSS (rho -0.127), cerebellar cortex/after/TSS (rho -0.127)
+
+Tail test: top 10% by raw |s| vs the rest, null SNPs only.
+Does the large-score tail sit at different allele frequency or TSS distance?
+measure             feature     top median  rest median          p
+overall             MAF             0.2043       0.2187       0.15
+overall             TSS           114.4 kb     102.1 kb       0.42
+brain               MAF             0.2157       0.2177       0.16
+brain               TSS            85.9 kb     105.1 kb       0.58
+cerebellar cortex   MAF             0.2256       0.2167       0.66
+cerebellar cortex   TSS            57.2 kb     106.6 kb      0.077
+
+Per tissue category, null SNPs: is the feature effect the same everywhere?
+category                     tracks  rho MAF  rho TSS  near/far
+CNS_non_neural                    1   -0.044   -0.106      1.44
+endocrine                         2   -0.046   -0.089      2.43
+lung_airway                       8   -0.042   -0.086      1.60
+heart                            12   -0.053   -0.083      2.10
+stromal_connective_adipose       24   -0.066   -0.076      0.99
+eye_anterior                      2   -0.057   -0.065      1.01
+CNS                              16   -0.037   -0.062      1.42  <-- brain
+immune_blood                     31   -0.054   -0.057      1.58
+vascular                         15   -0.066   -0.055      1.33
+embryonic_extraembryonic          9   -0.048   -0.055      1.31
+kidney_urinary                   15   -0.054   -0.055      1.20
+stem_cell_derived_other          14   -0.058   -0.051      1.23
+digestive                        13   -0.040   -0.051      1.80
+eye_retina                        3   -0.091   -0.042      1.41
+reproductive_breast               7   -0.055   -0.032      1.38
+liver                             3   -0.047   -0.029      1.37
+skin                              6   -0.067   -0.026      1.22
+skeletal_muscle                  10   -0.055   -0.006      1.10
+neural_stem_cell_derived          4   -0.053   -0.006      0.87
+PNS_neural_crest                  3   -0.065   +0.039      0.72
+
+Brain (CNS) rho for TSS distance is -0.062; across all 20 categories the median is -0.055 (range -0.106 to +0.039).
+Brain ranks 7 of 20 from the most negative, i.e. mid-pack: gene proximity lifts brain about as much as
+it lifts everything else, so it cannot by itself produce brain specificity.
+
+Figures: results/figures/diagnostics/diag1a_drivers.png, results/figures/diagnostics/diag1a_tail.png, results/figures/diagnostics/diag1a_by_tissue.png
+Tables:  results/figures/diagnostics/diag1a_correlations.tsv, results/figures/diagnostics/diag1a_tail.tsv, results/figures/diagnostics/diag1a_by_tissue.tsv

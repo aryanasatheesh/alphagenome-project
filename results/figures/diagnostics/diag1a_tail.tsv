@@ -1,0 +1,7 @@
+measure	feature	n_top	top_median	rest_median	p
+overall	MAF	52	0.2043	0.2187	0.152
+overall	TSS	52	114370	102108	0.417
+brain	MAF	52	0.21575	0.2177	0.16
+brain	TSS	52	85915	105064	0.581
+cerebellar cortex	MAF	52	0.2256	0.2167	0.662
+cerebellar cortex	TSS	52	57158	106560	0.0768

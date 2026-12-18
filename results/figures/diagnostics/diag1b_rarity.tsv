@@ -1,0 +1,4 @@
+measure	rho	p	rare_median	common_median	rare_vs_common_p
+overall	0.0048	0.887	0.0267997	0.0280746	0.577
+brain track	0.0044	0.897	0.012485	0.012243	0.99
+body track	0.0066	0.845	0.019456	0.019881	0.879

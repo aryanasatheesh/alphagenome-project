@@ -1,0 +1,9 @@
+scale	measure	centre	centre_vs_bin_reweighted_null	p_centre_plain	p_centre_within_bin	share_above_null95	p_above_plain	p_above_within_bin	share_below_null5	p_below_plain	p_below_within_bin
+raw	overall	x1.12	x1.09	0.3852	0.4012	0.0380	0.7653	0.7624	0.0253	0.8999	0.7665
+raw	brain	x0.96	x0.93	0.6917	0.6735	0.1266	0.0132	0.0695	0.0506	0.5778	0.2889
+raw	body	x1.14	x1.12	0.2516	0.2651	0.0253	0.9034	0.9214	0.0380	0.7571	0.6047
+raw	tilt	+0.079	+0.075	0.4713	0.3458	0.0506	0.5846	0.5328	0.1139	0.0306	0.0276
+quantile	overall	+0.022	+0.013	0.4363	0.3924	0.0759	0.2390	0.2932	0.0253	0.8999	0.7665
+quantile	brain	-0.024	-0.029	0.5526	0.5737	0.1139	0.0321	0.1182	0.0633	0.3913	0.1444
+quantile	body	+0.049	+0.034	0.1306	0.1958	0.0759	0.2405	0.2488	0.0253	0.9016	0.6585
+quantile	tilt	+0.003	+0.009	0.8966	0.8843	0.0380	0.7566	0.8369	0.0759	0.2355	0.1891

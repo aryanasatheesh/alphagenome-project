@@ -1,0 +1,89 @@
+Step 1b: group distributions and the rarity question
+Reference null and SCZ leads: results/profiles/matched_quantile_shared_global
+198 main DNase tracks, 16 of them CNS
+  matched null (MAF>=5%)      518
+  SCZ leads                   173
+  truly random (MAF>=1%)      200
+  rare 1-5%                   150
+  T1D leads                    79
+
+Brain track: 263 (cerebellar cortex), null median |s| 0.0122
+Body track by rule: 7 (hepatocyte), null median |s| 0.0199; median over 171 non-neural tracks 0.0199
+
+Median by group
+group                         n  overall |s|  brain |s|  body |s|  brain q  body q
+matched null (MAF>=5%)      518       0.0291     0.0122    0.0199    0.500   0.500
+SCZ leads                   173       0.0295     0.0143    0.0193    0.554   0.494
+truly random (MAF>=1%)      200       0.0234     0.0130    0.0186    0.521   0.475
+rare 1-5%                   150       0.0297     0.0124    0.0200    0.508   0.503
+T1D leads                    79       0.0337     0.0149    0.0198    0.570   0.498
+
+Against the matched null (Mann-Whitney, two-sided, raw |s|)
+group                        overall p    brain p    body p
+SCZ leads                        0.726     0.0412      0.53
+truly random (MAF>=1%)          0.0102      0.996     0.518
+rare 1-5%                        0.752      0.876      0.91
+T1D leads                        0.249     0.0521     0.639
+
+Brain excess by group, using the category-level measures of step 3
+Null 95th percentile: brain size 0.826, tilt 0.183
+group                         n  brain med  % over 95th   binom p  % tilt over
+matched null (MAF>=5%)      518      0.487        5.0%      0.52        5.0%
+SCZ leads                   173      0.504       10.4%   0.00276        8.1%
+truly random (MAF>=1%)      200      0.437        5.0%     0.545        4.5%
+rare 1-5%                   150      0.462        4.7%     0.627        5.3%
+T1D leads                    79      0.462       11.4%    0.0171        5.1%
+
+Share of each group above the null's 95th percentile, per tissue (expected 5%; 17 categories with >= 3 tracks)
+category                     tracks       SCZ leads       T1D leads    matched null
+immune_blood                     31           9.2%           17.7%            5.0% 
+kidney_urinary                   15           8.7%           12.7%            5.0% 
+stem_cell_derived_other          14          11.0%           12.7%            5.0% 
+CNS                              16          10.4%           11.4%            5.0% 
+eye_retina                        3          10.4%            7.6%            5.0% 
+stromal_connective_adipose       24           8.1%            7.6%            5.0% 
+neural_stem_cell_derived          4           8.1%            6.3%            5.0% 
+vascular                         15           7.5%            6.3%            5.0% 
+skin                              6           6.4%            5.1%            5.0% 
+lung_airway                       8           4.6%            3.8%            5.0% 
+digestive                        13           5.8%            2.5%            5.0% 
+embryonic_extraembryonic          9           6.4%            2.5%            5.0% 
+heart                            12           5.2%            2.5%            5.0% 
+reproductive_breast               7           8.1%            2.5%            5.0% 
+skeletal_muscle                  10           7.5%            1.3%            5.0% 
+PNS_neural_crest                  3           5.2%            0.0%            5.0% 
+liver                             3           5.2%            0.0%            5.0% 
+
+Bonferroni threshold over 17 categories: p < 0.0029
+These are binomial tests against a fixed 5%, which is not the same test as
+step 3's within-bin permutation: it ignores the null's own sampling
+variability and the correlation between tracks, so it is optimistic.
+Treat it as a ranking of tissues, not as a replacement for step 3's p-values.
+  SCZ leads: CNS, eye_retina, stem_cell_derived_other
+  T1D leads: immune_blood
+
+Rarity: 868 non-associated variants pooled from matched null (MAF>=5%), truly random (MAF>=1%), rare 1-5%
+MAF range 0.011-0.498
+Rare (MAF<5%) n=187, common n=681
+
+overall: Spearman(MAF, |s|) rho +0.005, p 0.89
+  rare median 0.0268 vs common 0.0281 (0.95x), p 0.577
+  median |s| by frequency band: 0.01-0.02:0.0260(n=57)  0.02-0.03:0.0309(n=61)  0.03-0.05:0.0257(n=69)  0.05-0.10:0.0288(n=147)  0.10-0.20:0.0238(n=172)  0.20-0.50:0.0297(n=362)
+brain track: Spearman(MAF, |s|) rho +0.004, p 0.9
+  rare median 0.0125 vs common 0.0122 (1.02x), p 0.99
+  median |s| by frequency band: 0.01-0.02:0.0114(n=57)  0.02-0.03:0.0166(n=61)  0.03-0.05:0.0124(n=69)  0.05-0.10:0.0131(n=147)  0.10-0.20:0.0121(n=172)  0.20-0.50:0.0117(n=362)
+body track: Spearman(MAF, |s|) rho +0.007, p 0.85
+  rare median 0.0195 vs common 0.0199 (0.98x), p 0.879
+  median |s| by frequency band: 0.01-0.02:0.0191(n=57)  0.02-0.03:0.0207(n=61)  0.03-0.05:0.0186(n=69)  0.05-0.10:0.0179(n=147)  0.10-0.20:0.0201(n=172)  0.20-0.50:0.0202(n=362)
+
+Control: truly random restricted to MAF >= 5% (n=163) vs the matched null (n=518).
+Both are random common non-associated variants, so they should agree;
+a difference would mean the bin spreading itself changes the distribution.
+Each p is calibrated by splitting the null itself into two groups of the
+same sizes, which says how often chance alone reaches that p.
+  overall       median 0.0253 vs 0.0291   p 0.0399   chance rate 3.8%
+  brain track   median 0.0128 vs 0.0122   p 0.91   chance rate 90.1%
+  body track    median 0.0194 vs 0.0199   p 0.544   chance rate 52.6%
+
+Figures: results/figures/diagnostics/diag1b_distributions.png, results/figures/diagnostics/diag1b_rarity.png
+Tables:  results/figures/diagnostics/diag1b_groups.tsv, results/figures/diagnostics/diag1b_rarity.tsv

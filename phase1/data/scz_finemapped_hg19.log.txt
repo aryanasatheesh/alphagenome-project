@@ -1,0 +1,20 @@
+select_finemapped.py  2026-12-18T00:48:47
+Table: phase1/data/NIHMS1824605-supplement-Table_S11.xlsx [ST11d 95% Credible Sets PIP]
+  20,766 variants in 255 regions
+  top-PIP variant per region: 255
+  PIP >= 0.1: 580
+  selected (union): 639 variants in 255 regions
+
+Summary statistics: phase1/data/PGC3_SCZ_european.vcf.tsv.gz
+  matched 632 of 639 selected variants by rsid
+  WARNING: 7 not found and therefore dropped: rs11539157, rs12008603, rs1378559, rs2361468, rs5943629, rs5943630, rs7055771
+  effect-allele disagreements with the supplement: 0
+  position disagreements: 0
+
+Already scored in phase1/data/scz_pgc3_lead_snps.tsv: 100
+  They are kept, so this set stands on its own and the repeated scores
+  double as a reproducibility check against the earlier run.
+
+Written: phase1/data/scz_finemapped_hg19.tsv  (632 variants, hg19)
+Estimated scoring time at 13 s each: 2.3 h
+Next: phase1/liftover_to_hg38.py, then features, bins and ISM.

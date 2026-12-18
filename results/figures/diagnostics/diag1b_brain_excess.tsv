@@ -1,0 +1,6 @@
+group	n	brain_median	frac_over_95	binom_p	frac_tilt_over_95
+matched null (MAF>=5%)	518	0.4868	0.0502	0.52	0.0502
+SCZ leads	173	0.5040	0.1040	0.00276	0.0809
+truly random (MAF>=1%)	200	0.4369	0.0500	0.545	0.0450
+rare 1-5%	150	0.4623	0.0467	0.627	0.0533
+T1D leads	79	0.4624	0.1139	0.0171	0.0506

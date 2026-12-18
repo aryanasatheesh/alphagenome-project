@@ -1,0 +1,12 @@
+draw_scoring_sample.py  2026-12-18T00:24:52
+Candidates: phase1/data/pool_candidates_scz_20k_hg38.features.tsv (19,982)
+MAF window: >= 0.05, < none
+  removed, no 1000G match: 65
+  removed, MAF below min: 4,521
+  removed, MAF at or above max: 0
+  removed, frequency disagrees: 3
+  removed, excluded: 683
+Eligible: 14,710
+Spacing also against 870 already-scored variants from 4 file(s)
+Drawn 1500 (seed 4001); skipped 3635 within 500,000 bp of one already drawn
+Written: phase1/data/null_scz_common_n1500.tsv

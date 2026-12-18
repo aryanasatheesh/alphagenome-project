@@ -96,6 +96,8 @@ def main():
     ap.add_argument("--seed", type=int, default=2026)
     ap.add_argument("--edges", default="phase1/data/bins_genomewide_maf05_tss.json")
     ap.add_argument("--outdir", default="results/figures/diagnostics")
+    ap.add_argument("--label", default="SCZ leads",
+                    help="name of the non-null set, used in figure titles. Set it when\nrunning this on another trait, or the figures say SCZ while showing something else.")
     args = ap.parse_args()
     out = Path(args.outdir)
     out.mkdir(parents=True, exist_ok=True)
@@ -269,7 +271,7 @@ def main():
                                Line2D([], [], color=NULLC, lw=1.1, ls="--", label="null reweighted to leads' bin mix"),
                                Line2D([], [], color=INK, lw=0.8, ls=":", label="null's 95th percentile")],
                       frameon=False, fontsize=7.5, loc="lower right")
-    fig.suptitle("Do SCZ leads look different from ordinary variants? Cumulative distributions, before and after "
+    fig.suptitle(f"Do {args.label} look different from ordinary variants? Cumulative distributions, before and after "
                  "normalisation\n(curve to the right = larger; p-values from permutation within frequency x "
                  "gene-distance bins)", x=0.01, ha="left", fontsize=10.5)
     fig.tight_layout(rect=(0, 0, 1, 0.955))
@@ -289,7 +291,7 @@ def main():
     ax.set_yticks(yy, [f"{r['tissue'].replace('_', ' ')} ({r['n_tracks']})" for r in trows], fontsize=8)
     ax.grid(axis="y", visible=False)
     ax.set_xlabel("% of leads above the null's 95th percentile in that tissue (5% expected; bars = 95% interval)")
-    ax.set_title(f"Where are SCZ leads unusually large? (quantile; filled = p < {0.05 / len(pc):.4f}, "
+    ax.set_title(f"Where are {args.label} unusually large? (quantile; filled = p < {0.05 / len(pc):.4f}, "
                  f"Bonferroni for {len(pc)} tissues)\nbrain minus average body tissue: {100 * obs_contrast:+.1f} "
                  f"points (p {res['within_bin']['contrast']:.3f}); p-values: permutation within bins",
                  loc="left", fontsize=9.5)

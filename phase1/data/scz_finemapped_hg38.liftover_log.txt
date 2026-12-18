@@ -1,0 +1,10 @@
+date              : 2026-12-18T00:55:24
+command           : phase1/liftover_to_hg38.py --input phase1/data/scz_finemapped_hg19.tsv --output phase1/data/scz_finemapped_hg38.tsv --report phase1/data/scz_finemapped_hg38.liftover_report.tsv
+input             : phase1/data/scz_finemapped_hg19.tsv
+output            : phase1/data/scz_finemapped_hg38.tsv
+chain file        : hg19ToHg38.over.chain.gz
+chain md5         : 35887f73fe5e2231656504d1f6430900
+pyliftover version: 0.4.1
+python version    : 3.12.13
+snps in           : 632
+  lifted          : 632

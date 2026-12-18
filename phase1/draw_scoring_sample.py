@@ -21,7 +21,11 @@ add_eur_maf.py output) and must:
   - agree with the GWAS control frequency within --max-freq-diff (default 0.10;
     larger gaps suggest a different variant at the same position)
   - not be in --exclude files (e.g. a pool already scored)
-  - be at least --min-spacing bp (default 1 Mb) from every other drawn SNP
+  - be at least --min-spacing bp (default 1 Mb) from every other drawn SNP,
+    and from every variant in --space-against. --exclude drops variants by
+    rsid only, so without --space-against a new draw lands within 1 Mb of an
+    already-scored variant about 40% of the time, and the pooled set is then
+    not spaced even though each draw is.
 Drawn in a fixed-seed random order.
 
 Usage (from the repo root)
@@ -53,6 +57,12 @@ def main():
     ap.add_argument("--freq-col", default="a1_freq_controls")
     ap.add_argument("--min-spacing", type=int, default=1_000_000)
     ap.add_argument("--exclude", nargs="*", default=[])
+    ap.add_argument("--space-against", nargs="*", default=[],
+                    help="tables whose POSITIONS seed the spacing check. --exclude "
+                         "only drops variants by rsid, so without this a new draw "
+                         "can land right beside an already-scored one. Pass the "
+                         "sets a new draw must stay clear of, usually the ones "
+                         "it will be pooled with.")
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
 
@@ -106,7 +116,20 @@ def main():
     rnd = random.Random(args.seed)
     order = list(range(len(elig)))
     rnd.shuffle(order)
+    # Seed the spacing check with variants that are already scored, so the new
+    # draw keeps its distance from them and the pooled set is spaced throughout.
     taken, chosen, skipped = {}, [], 0
+    n_seed = 0
+    for p in args.space_against:
+        with open(p, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f, delimiter="\t"):
+                taken.setdefault(r["chr"], []).append(int(r["pos"]))
+                n_seed += 1
+    for c in taken:
+        taken[c].sort()
+    if args.space_against:
+        log(f"Spacing also against {n_seed:,} already-scored variants from "
+            f"{len(args.space_against)} file(s)")
     for k in order:
         r = elig[k]
         c, p = r[H["chr"]], int(r[H["pos"]])
