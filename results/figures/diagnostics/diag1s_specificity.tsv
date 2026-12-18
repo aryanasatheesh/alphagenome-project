@@ -1,0 +1,692 @@
+rsid	set	nearest_gene	status	mean_size	peak	tau	top_tissue	top_group
+rs1497386	null		null	0.7546	1.0000	0.2608	PNS_neural_crest	other neural
+rs500000	null		null	0.9734	1.0000	0.0283	CNS	brain (CNS)
+rs4779050	lead	AP3B2	other lead	0.8428	1.0000	0.1670	neural_stem_cell_derived	other neural
+rs1123507	null		null	0.8766	1.0000	0.1312	immune_blood	immune / blood
+rs144507646	null		null	0.9936	1.0000	0.0068	neural_stem_cell_derived	other neural
+rs11263861	lead	MAP7D1	other lead	0.8799	1.0000	0.1277	digestive	liver / digestive
+rs2710323	lead	ITIH1	other lead	0.9205	1.0000	0.0845	immune_blood	immune / blood
+rs2587029	null		null	0.9652	1.0000	0.0370	heart	other body
+rs1427633	lead	SPOCK3	other lead	0.8368	0.9981	0.1717	eye_retina	other neural
+rs17354064	null		null	0.9250	0.9961	0.0758	eye_retina	other neural
+rs638531	null		null	0.8779	0.9961	0.1261	heart	other body
+rs332605	null		null	0.6372	0.9961	0.3829	PNS_neural_crest	other neural
+rs11630977	null		null	0.7354	0.9961	0.2782	embryonic_extraembryonic	other body
+rs2600490	lead	DLGAP2	other lead	0.9541	0.9923	0.0409	CNS	brain (CNS)
+rs1384292	lead	ERBB4	other lead	0.9548	0.9923	0.0401	CNS	brain (CNS)
+rs117799466	lead	LPCAT4	other lead	0.9219	0.9923	0.0754	CNS	brain (CNS)
+rs3770754	lead	QPCT	other lead	0.7933	0.9923	0.2130	CNS	brain (CNS)
+rs970361	null		null	0.6160	0.9923	0.4029	liver	liver / digestive
+rs184578	null		null	0.9636	0.9923	0.0307	lung_airway	other body
+rs112188458	null		null	0.8379	0.9923	0.1653	skeletal_muscle	other body
+rs28547571	null		null	0.7351	0.9923	0.2753	immune_blood	immune / blood
+rs1198588	lead	ENSG00000297419	brain-leaning	0.1949	0.9884	0.8530	eye_retina	other neural
+rs71336994	null		null	0.9463	0.9884	0.0453	CNS	brain (CNS)
+rs76724279	null		null	0.8374	0.9884	0.1623	heart	other body
+rs16964597	null		null	0.7883	0.9884	0.2151	neural_stem_cell_derived	other neural
+rs10860779	null		null	0.8853	0.9884	0.1108	digestive	liver / digestive
+rs72986630	lead	ZNF823	other lead	0.7645	0.9846	0.2375	immune_blood	immune / blood
+rs4523881	null		null	0.7740	0.9845	0.2272	immune_blood	immune / blood
+rs17656952	null		null	0.7665	0.9845	0.2353	heart	other body
+rs2275290	null		null	0.5186	0.9845	0.5028	PNS_neural_crest	other neural
+rs10486816	null		null	0.7165	0.9845	0.2893	skeletal_muscle	other body
+rs61857878	lead	ENSG00000273124	other lead	0.9105	0.9807	0.0760	immune_blood	immune / blood
+rs10876446	lead	ENSG00000303057	other lead	0.8222	0.9807	0.1718	eye_retina	other neural
+rs73292401	lead	ARHGAP44	other lead	0.9164	0.9807	0.0696	CNS	brain (CNS)
+rs142663719	null		null	0.7654	0.9807	0.2332	skeletal_muscle	other body
+rs10511146	null		null	0.6109	0.9807	0.4006	stromal_connective_adipose	other body
+rs6465078	null		null	0.2635	0.9807	0.7770	kidney_urinary	other body
+rs2694538	null		null	0.8926	0.9807	0.0954	CNS	brain (CNS)
+rs3016386	lead	OPCML	other lead	0.4436	0.9768	0.5800	liver	liver / digestive
+rs34775587	null		null	0.9345	0.9768	0.0460	stem_cell_derived_other	stem-cell lines
+rs77309872	null		null	0.7299	0.9768	0.2686	PNS_neural_crest	other neural
+rs4576181	null		null	0.5890	0.9768	0.4218	liver	liver / digestive
+rs8084116	null		null	0.6579	0.9768	0.3469	kidney_urinary	other body
+rs8181396	null		null	0.8524	0.9768	0.1353	vascular	other body
+rs62232108	null		null	0.6882	0.9768	0.3139	eye_retina	other neural
+rs4779763	null		null	0.2904	0.9768	0.7467	immune_blood	immune / blood
+rs4129585	lead	TSNARE1	other lead	0.5792	0.9730	0.4301	stem_cell_derived_other	stem-cell lines
+rs67124984	null		null	0.5618	0.9729	0.4489	immune_blood	immune / blood
+rs6804060	null		null	0.7809	0.9729	0.2097	reproductive_breast	other body
+rs4282263	null		null	0.5016	0.9729	0.5147	eye_retina	other neural
+rs776501	null		null	0.7373	0.9729	0.2573	embryonic_extraembryonic	other body
+rs112692411	null		null	0.7729	0.9729	0.2184	neural_stem_cell_derived	other neural
+rs72786826	null		null	0.7800	0.9710	0.2090	PNS_neural_crest	other neural
+rs1608006	null		null	0.3652	0.9710	0.6628	PNS_neural_crest	other neural
+rs73229090	lead	GULOP	other lead	0.6134	0.9691	0.3899	neural_stem_cell_derived	other neural
+rs78986196	null		null	0.5303	0.9691	0.4810	eye_retina	other neural
+rs12243908	null		null	0.4448	0.9691	0.5749	immune_blood	immune / blood
+rs55888059	null		null	0.4134	0.9691	0.6093	skeletal_muscle	other body
+rs61338501	null		null	0.7264	0.9691	0.2661	kidney_urinary	other body
+rs12092007	null		null	0.7424	0.9691	0.2485	liver	liver / digestive
+rs11638554	lead	ZSCAN2	other lead	0.7309	0.9653	0.2580	embryonic_extraembryonic	other body
+rs7830315	lead	CYP7B1	other lead	0.8605	0.9653	0.1153	CNS	brain (CNS)
+rs11208138	null		null	0.7944	0.9652	0.1880	stem_cell_derived_other	stem-cell lines
+rs11029886	null		null	0.5044	0.9652	0.5073	skin	other body
+rs72927113	null		null	0.5984	0.9652	0.4038	skeletal_muscle	other body
+rs4072925	null		null	0.6722	0.9652	0.3225	lung_airway	other body
+rs145071536	lead	AKT3	other lead	0.7730	0.9614	0.2082	immune_blood	immune / blood
+rs75644554	null		null	0.6191	0.9613	0.3783	stromal_connective_adipose	other body
+rs1589048	null		null	0.3058	0.9613	0.7245	PNS_neural_crest	other neural
+rs10882885	null		null	0.6326	0.9613	0.3633	kidney_urinary	other body
+rs690600	null		null	0.8822	0.9613	0.0874	CNS	brain (CNS)
+rs2381411	lead	HMGB3P24	other lead	0.5819	0.9575	0.4168	liver	liver / digestive
+rs28564606	null		null	0.2522	0.9574	0.7826	lung_airway	other body
+rs6797824	null		null	0.7355	0.9574	0.2463	vascular	other body
+rs117536085	null		null	0.3898	0.9574	0.6299	skeletal_muscle	other body
+rs10006329	null		null	0.5338	0.9574	0.4701	liver	liver / digestive
+rs11976821	null		null	0.8192	0.9574	0.1534	CNS	brain (CNS)
+rs76081476	null		null	0.5070	0.9574	0.4999	heart	other body
+rs12537520	null		null	0.6428	0.9536	0.3462	immune_blood	immune / blood
+rs10517967	null		null	0.6914	0.9536	0.2921	neural_stem_cell_derived	other neural
+rs4284389	null		null	0.3412	0.9536	0.6823	lung_airway	other body
+rs4575535	lead	SPG7	other lead	0.6541	0.9498	0.3308	stem_cell_derived_other	stem-cell lines
+rs11807834	lead	GALNT2	brain-specific	0.5539	0.9498	0.4428	CNS	brain (CNS)
+rs6943762	lead	GRM3	other lead	0.5912	0.9498	0.4012	heart	other body
+rs5751191	lead	SEPTIN3	other lead	0.7100	0.9498	0.2683	reproductive_breast	other body
+6:138299226_G_T	null		null	0.7123	0.9497	0.2657	stromal_connective_adipose	other body
+rs1572964	null		null	0.5780	0.9497	0.4159	skin	other body
+rs10101195	null		null	0.3988	0.9497	0.6163	immune_blood	immune / blood
+rs17083928	null		null	0.7834	0.9497	0.1861	heart	other body
+rs10279253	null		null	0.6746	0.9497	0.3078	skeletal_muscle	other body
+rs79210963	lead	PALS2	other lead	0.2844	0.9459	0.7431	eye_retina	other neural
+rs9636107	lead	TCF4	other lead	0.7175	0.9459	0.2566	embryonic_extraembryonic	other body
+rs4700418	lead	ENSG00000288936	other lead	0.5782	0.9459	0.4130	PNS_neural_crest	other neural
+rs12604493	null		null	0.5861	0.9458	0.4041	neural_stem_cell_derived	other neural
+rs57649130	null		null	0.5506	0.9458	0.4440	digestive	liver / digestive
+rs10892781	null		null	0.5755	0.9458	0.4160	heart	other body
+rs113694907	null		null	0.5778	0.9458	0.4135	immune_blood	immune / blood
+rs11123000	null		null	0.4858	0.9458	0.5167	liver	liver / digestive
+rs73429377	null		null	0.5067	0.9458	0.4934	stromal_connective_adipose	other body
+rs290492	null		null	0.6009	0.9420	0.3848	neural_stem_cell_derived	other neural
+rs10926255	null		null	0.4256	0.9420	0.5824	lung_airway	other body
+rs17043859	null		null	0.5280	0.9420	0.4669	skin	other body
+rs11132355	null		null	0.5422	0.9420	0.4510	digestive	liver / digestive
+rs312373	null		null	0.6823	0.9420	0.2929	PNS_neural_crest	other neural
+rs9994557	null		null	0.5962	0.9420	0.3900	reproductive_breast	other body
+rs6104926	null		null	0.5329	0.9381	0.4589	neural_stem_cell_derived	other neural
+rs60381284	null		null	0.8084	0.9381	0.1469	immune_blood	immune / blood
+rs61914781	null		null	0.3033	0.9381	0.7189	PNS_neural_crest	other neural
+rs79445414	lead	ENSG00000253642	other lead	0.7345	0.9344	0.2273	immune_blood	immune / blood
+rs167924	lead	BBX	other lead	0.5303	0.9344	0.4595	PNS_neural_crest	other neural
+rs34664588	null		null	0.5931	0.9342	0.3879	skeletal_muscle	other body
+rs79585987	null		null	0.4859	0.9304	0.5075	eye_retina	other neural
+rs11660797	null		null	0.5952	0.9304	0.3828	lung_airway	other body
+rs2807780	null		null	0.6731	0.9304	0.2938	CNS	brain (CNS)
+rs582973	null		null	0.6271	0.9304	0.3463	embryonic_extraembryonic	other body
+rs993860	null		null	0.4920	0.9304	0.5006	neural_stem_cell_derived	other neural
+rs2940605	null		null	0.8141	0.9304	0.1328	stem_cell_derived_other	stem-cell lines
+rs12368504	null		null	0.6823	0.9304	0.2833	immune_blood	immune / blood
+rs744652	null		null	0.4184	0.9265	0.5827	stromal_connective_adipose	other body
+rs57456946	null		null	0.6355	0.9265	0.3338	eye_retina	other neural
+rs13007514	null		null	0.7954	0.9265	0.1503	stem_cell_derived_other	stem-cell lines
+rs17016552	lead	CTNNA2	brain-leaning	0.2235	0.9228	0.8052	eye_retina	other neural
+rs11191580	lead	NT5C2	other lead	0.6793	0.9228	0.2803	CNS	brain (CNS)
+rs56335113	lead	ENSG00000300797	brain-specific	0.2687	0.9228	0.7531	CNS	brain (CNS)
+rs79399082	null		null	0.1299	0.9226	0.9129	immune_blood	immune / blood
+rs12285419	lead	CREB3L1	other lead	0.7854	0.9189	0.1544	immune_blood	immune / blood
+rs72974238	lead	CUL3	other lead	0.4651	0.9189	0.5247	liver	liver / digestive
+rs246024	lead	PCDHA3	other lead	0.5642	0.9189	0.4102	liver	liver / digestive
+rs4921741	lead	ZDHHC2	other lead	0.7779	0.9189	0.1631	immune_blood	immune / blood
+rs11687313	lead	ENSG00000297701	other lead	0.5112	0.9189	0.4714	digestive	liver / digestive
+rs62174755	null		null	0.5683	0.9188	0.4053	CNS	brain (CNS)
+rs9599682	null		null	0.5639	0.9188	0.4104	reproductive_breast	other body
+rs11872324	null		null	0.4784	0.9188	0.5092	digestive	liver / digestive
+rs4324247	null		null	0.7961	0.9188	0.1418	vascular	other body
+rs7632834	lead	TBC1D5	other lead	0.4363	0.9112	0.5538	stromal_connective_adipose	other body
+rs12977757	null		null	0.5521	0.9110	0.4187	immune_blood	immune / blood
+rs4649417	null		null	0.5267	0.9110	0.4482	skin	other body
+rs9454727	lead	ADGRB3	other lead	0.1246	0.9073	0.9166	lung_airway	other body
+rs2077593	null		null	0.3612	0.9072	0.6394	immune_blood	immune / blood
+rs6475019	null		null	0.4561	0.9072	0.5283	lung_airway	other body
+rs13142551	null		null	0.5197	0.9072	0.4538	neural_stem_cell_derived	other neural
+rs7515363	lead	ENSG00000230623	other lead	0.7020	0.9035	0.2369	immune_blood	immune / blood
+rs17058736	null		null	0.6301	0.9033	0.3213	PNS_neural_crest	other neural
+rs10269859	null		null	0.5109	0.9033	0.4616	CNS	brain (CNS)
+rs1429837	null		null	0.6171	0.9033	0.3366	liver	liver / digestive
+rs16873751	null		null	0.6589	0.8994	0.2841	stem_cell_derived_other	stem-cell lines
+rs5767072	null		null	0.5143	0.8956	0.4523	CNS	brain (CNS)
+rs2519567	null		null	0.5667	0.8956	0.3901	liver	liver / digestive
+rs979006	null		null	0.4682	0.8956	0.5070	skin	other body
+rs2378455	null		null	0.6323	0.8956	0.3124	neural_stem_cell_derived	other neural
+rs16825349	lead	ENSG00000286225	other lead	0.4790	0.8919	0.4919	skin	other body
+rs6772302	null		null	0.3806	0.8917	0.6090	CNS	brain (CNS)
+rs1106439	null		null	0.4183	0.8917	0.5641	liver	liver / digestive
+rs1032247	null		null	0.5855	0.8878	0.3618	embryonic_extraembryonic	other body
+rs12585356	null		null	0.2959	0.8878	0.7083	stromal_connective_adipose	other body
+rs11632455	null		null	0.0680	0.8878	0.9811	immune_blood	immune / blood
+rs16851112	null		null	0.5170	0.8839	0.4411	CNS	brain (CNS)
+rs10094857	null		null	0.5577	0.8839	0.3921	immune_blood	immune / blood
+rs12779637	null		null	0.3366	0.8839	0.6580	PNS_neural_crest	other neural
+rs56139432	null		null	0.3723	0.8839	0.6150	stromal_connective_adipose	other body
+rs4852403	null		null	0.2467	0.8839	0.7660	eye_retina	other neural
+rs2238057	lead	CACNA1C	brain-leaning	0.2712	0.8803	0.7352	heart	other body
+rs3795310	lead	RERE	other lead	0.4951	0.8803	0.4649	neural_stem_cell_derived	other neural
+rs1636897	null		null	0.3830	0.8801	0.6001	eye_retina	other neural
+rs190949268	null		null	0.3397	0.8801	0.6523	neural_stem_cell_derived	other neural
+rs12205875	null		null	0.2685	0.8801	0.7383	liver	liver / digestive
+rs987091	null		null	0.4823	0.8762	0.4776	immune_blood	immune / blood
+rs3790014	null		null	0.5230	0.8762	0.4283	digestive	liver / digestive
+rs8181729	null		null	0.5689	0.8762	0.3727	heart	other body
+rs4307711	null		null	0.5698	0.8762	0.3716	skin	other body
+rs3111768	null		null	0.5477	0.8723	0.3954	embryonic_extraembryonic	other body
+rs11156382	null		null	0.6271	0.8723	0.2986	stem_cell_derived_other	stem-cell lines
+rs4636654	lead	LINC02758	other lead	0.4336	0.8687	0.5322	reproductive_breast	other body
+rs1881046	lead	ENSG00000301846	other lead	0.3445	0.8687	0.6411	kidney_urinary	other body
+rs1451488	lead	ENSG00000307577	other lead	0.6375	0.8687	0.2828	vascular	other body
+rs62392015	null		null	0.4797	0.8685	0.4756	skeletal_muscle	other body
+rs72642816	null		null	0.4517	0.8685	0.5099	immune_blood	immune / blood
+rs10842783	null		null	0.5262	0.8646	0.4158	vascular	other body
+rs4566573	null		null	0.1918	0.8646	0.8268	digestive	liver / digestive
+rs17194490	lead	CNTN4	other lead	0.5753	0.8610	0.3526	neural_stem_cell_derived	other neural
+rs2540353	null		null	0.2595	0.8607	0.7421	heart	other body
+rs17696561	null		null	0.5670	0.8607	0.3626	PNS_neural_crest	other neural
+rs2098364	null		null	0.2902	0.8607	0.7042	eye_retina	other neural
+rs12511894	null		null	0.4421	0.8569	0.5142	CNS	brain (CNS)
+rs72847319	null		null	0.2698	0.8569	0.7280	neural_stem_cell_derived	other neural
+rs35734242	lead	PCGF3	other lead	0.2398	0.8533	0.7639	stromal_connective_adipose	other body
+rs2053079	lead	ZNF536	other lead	0.2444	0.8533	0.7582	eye_retina	other neural
+rs2255663	lead	PPIP5K1	other lead	0.2837	0.8533	0.7093	PNS_neural_crest	other neural
+rs13159500	null		null	0.6953	0.8530	0.1964	vascular	other body
+rs4889373	null		null	0.4239	0.8530	0.5344	kidney_urinary	other body
+rs3761904	null		null	0.1946	0.8530	0.8202	stromal_connective_adipose	other body
+rs13107325	lead	SLC39A8	other lead	0.3900	0.8494	0.5747	liver	liver / digestive
+rs1915019	lead	MMP16	other lead	0.4304	0.8494	0.5241	stromal_connective_adipose	other body
+rs62542899	null		null	0.2463	0.8491	0.7543	eye_retina	other neural
+rs16877662	null		null	0.4039	0.8491	0.5571	digestive	liver / digestive
+rs187557	lead	EFNA5	other lead	0.6123	0.8456	0.2931	immune_blood	immune / blood
+rs11073175	null		null	0.4709	0.8453	0.4705	neural_stem_cell_derived	other neural
+rs1335621	null		null	0.4040	0.8453	0.5546	PNS_neural_crest	other neural
+rs17188711	null		null	0.4015	0.8453	0.5578	kidney_urinary	other body
+rs78854201	null		null	0.3543	0.8453	0.6171	stromal_connective_adipose	other body
+rs4948795	null		null	0.5036	0.8453	0.4295	vascular	other body
+rs7790633	null		null	0.4832	0.8453	0.4551	heart	other body
+rs10777956	lead	ANKS1B	other lead	0.4685	0.8417	0.4710	vascular	other body
+rs76220815	null		null	0.2471	0.8414	0.7504	kidney_urinary	other body
+rs4766428	lead	ATP2A2	other lead	0.3211	0.8378	0.6552	PNS_neural_crest	other neural
+rs2943790	null		null	0.4830	0.8375	0.4498	embryonic_extraembryonic	other body
+rs13016542	lead	ZEB2	other lead	0.4081	0.8340	0.5425	CNS	brain (CNS)
+rs12485802	null		null	0.1083	0.8337	0.9244	skeletal_muscle	other body
+rs10747571	null		null	0.3643	0.8337	0.5982	PNS_neural_crest	other neural
+rs6673880	lead	PLCH2	other lead	0.2423	0.8301	0.7523	skin	other body
+rs57521493	null		null	0.2852	0.8298	0.6973	stromal_connective_adipose	other body
+rs11634220	null		null	0.4556	0.8298	0.4792	CNS	brain (CNS)
+rs11878852	null		null	0.5218	0.8298	0.3944	vascular	other body
+rs11038813	null		null	0.2808	0.8298	0.7029	liver	liver / digestive
+rs79334112	null		null	0.2692	0.8298	0.7178	eye_retina	other neural
+rs13406262	null		null	0.5026	0.8298	0.4190	immune_blood	immune / blood
+rs76010947	null		null	0.4615	0.8259	0.4688	neural_stem_cell_derived	other neural
+rs11681716	null		null	0.2302	0.8259	0.7664	immune_blood	immune / blood
+rs149165	lead	CNOT1	other lead	0.6298	0.8224	0.2488	kidney_urinary	other body
+rs2252074	lead	KMT2E	other lead	0.3008	0.8224	0.6739	kidney_urinary	other body
+rs12771371	lead	PRKG1-AS1	other lead	0.3638	0.8224	0.5924	heart	other body
+rs4644304	null		null	0.2422	0.8221	0.7494	neural_stem_cell_derived	other neural
+rs12263504	null		null	0.2008	0.8221	0.8029	CNS	brain (CNS)
+rs851311	null		null	0.3962	0.8221	0.5504	embryonic_extraembryonic	other body
+rs13091931	null		null	0.6077	0.8221	0.2771	immune_blood	immune / blood
+rs10077337	null		null	0.4115	0.8221	0.5306	PNS_neural_crest	other neural
+rs6543137	null		null	0.6010	0.8182	0.2821	CNS	brain (CNS)
+rs16992880	null		null	0.1151	0.8143	0.9123	kidney_urinary	other body
+rs7695171	null		null	0.4831	0.8143	0.4322	lung_airway	other body
+rs13235634	null		null	0.3412	0.8143	0.6173	stromal_connective_adipose	other body
+rs12489270	lead	PLCL2	other lead	0.5930	0.8108	0.2854	heart	other body
+rs12423377	null		null	0.4956	0.8104	0.4127	stromal_connective_adipose	other body
+rs1681741	null		null	0.3100	0.8104	0.6560	immune_blood	immune / blood
+rs35629771	null		null	0.4408	0.8066	0.4819	PNS_neural_crest	other neural
+rs17752832	null		null	0.3349	0.8066	0.6214	reproductive_breast	other body
+rs12278224	null		null	0.3780	0.8066	0.5646	stem_cell_derived_other	stem-cell lines
+rs6032104	null		null	0.3176	0.8066	0.6442	CNS	brain (CNS)
+rs74432921	null		null	0.3319	0.8066	0.6253	neural_stem_cell_derived	other neural
+rs2399415	null		null	0.1425	0.8027	0.8739	stromal_connective_adipose	other body
+rs6798742	lead	ATXN7	other lead	0.3368	0.7992	0.6147	embryonic_extraembryonic	other body
+rs11664298	lead	KCNG2	brain-leaning	0.2030	0.7992	0.7926	CNS	brain (CNS)
+rs77105779	null		null	0.2438	0.7988	0.7382	PNS_neural_crest	other neural
+rs17502745	null		null	0.3226	0.7988	0.6335	heart	other body
+rs4362500	null		null	0.4162	0.7988	0.5089	immune_blood	immune / blood
+rs7972128	null		null	0.2164	0.7988	0.7747	stromal_connective_adipose	other body
+rs78197316	null		null	0.2224	0.7988	0.7666	skeletal_muscle	other body
+rs16867571	lead	MEF2C-AS1	brain-leaning	0.1458	0.7954	0.8677	CNS	brain (CNS)
+rs365869	null		null	0.2197	0.7950	0.7689	stromal_connective_adipose	other body
+rs6734116	null		null	0.2193	0.7950	0.7695	lung_airway	other body
+rs2532240	lead	KANSL1	other lead	0.0795	0.7876	0.9553	skeletal_muscle	other body
+rs12527946	null		null	0.2398	0.7872	0.7388	liver	liver / digestive
+rs7767146	null		null	0.1434	0.7834	0.8681	skin	other body
+rs449732	null		null	0.2596	0.7834	0.7103	stromal_connective_adipose	other body
+rs6838735	null		null	0.2955	0.7834	0.6617	embryonic_extraembryonic	other body
+rs821957	null		null	0.2287	0.7834	0.7523	heart	other body
+rs1338846	null		null	0.2381	0.7834	0.7395	kidney_urinary	other body
+rs9394782	null		null	0.2484	0.7834	0.7256	CNS	brain (CNS)
+rs61786047	lead	GMEB1	other lead	0.2959	0.7799	0.6593	embryonic_extraembryonic	other body
+rs8119939	null		null	0.3045	0.7795	0.6475	immune_blood	immune / blood
+rs10038315	null		null	0.0864	0.7795	0.9448	stromal_connective_adipose	other body
+rs113044969	null		null	0.4639	0.7795	0.4302	heart	other body
+rs2895314	null		null	0.4195	0.7795	0.4907	PNS_neural_crest	other neural
+rs10861176	lead	TXNRD1	other lead	0.5208	0.7761	0.3495	eye_retina	other neural
+rs4936215	lead	ENSG00000302493	other lead	0.2912	0.7761	0.6639	CNS	brain (CNS)
+rs7317021	null		null	0.0776	0.7756	0.9562	eye_retina	other neural
+rs250961	null		null	0.3384	0.7756	0.5990	lung_airway	other body
+rs1198018	null		null	0.3042	0.7756	0.6457	heart	other body
+rs113430069	null		null	0.3463	0.7756	0.5881	neural_stem_cell_derived	other neural
+rs35531336	lead	EXOC4	other lead	0.3643	0.7722	0.5612	embryonic_extraembryonic	other body
+rs2853255	null		null	0.1711	0.7718	0.8269	eye_retina	other neural
+rs60337799	null		null	0.3011	0.7718	0.6480	immune_blood	immune / blood
+rs770540	null		null	0.2625	0.7718	0.7011	PNS_neural_crest	other neural
+rs9876421	lead	ENSG00000292977	other lead	0.2625	0.7683	0.6994	heart	other body
+rs58120505	lead	ENSG00000286192	brain-leaning	0.1292	0.7683	0.8838	CNS	brain (CNS)
+rs4267859	null		null	0.2158	0.7679	0.7639	eye_retina	other neural
+rs17316158	null		null	0.4242	0.7679	0.4756	reproductive_breast	other body
+rs10860960	lead	C12orf42-AS1	other lead	0.2357	0.7645	0.7348	liver	liver / digestive
+rs2786921	null		null	0.3278	0.7640	0.6066	kidney_urinary	other body
+rs10196657	null		null	0.3164	0.7640	0.6225	stromal_connective_adipose	other body
+rs61877578	null		null	0.3288	0.7640	0.6052	digestive	liver / digestive
+rs4617691	null		null	0.1369	0.7602	0.8712	stromal_connective_adipose	other body
+rs13356025	null		null	0.2248	0.7602	0.7483	skeletal_muscle	other body
+rs61937595	lead	ENSG00000258830	other lead	0.3725	0.7568	0.5395	heart	other body
+rs4429265	null		null	0.3649	0.7563	0.5499	kidney_urinary	other body
+rs7038338	null		null	0.2080	0.7563	0.7703	PNS_neural_crest	other neural
+rs583729	null		null	0.3640	0.7563	0.5512	immune_blood	immune / blood
+rs2333321	lead	GPM6A	brain-leaning	0.1840	0.7529	0.8029	eye_retina	other neural
+rs10035564	lead	HCN1	other lead	0.3884	0.7529	0.5144	PNS_neural_crest	other neural
+rs426531	null		null	0.1091	0.7524	0.9084	heart	other body
+rs12639287	null		null	0.2123	0.7524	0.7627	neural_stem_cell_derived	other neural
+rs2462618	null		null	0.3198	0.7524	0.6109	CNS	brain (CNS)
+rs345783	null		null	0.1490	0.7524	0.8520	stromal_connective_adipose	other body
+rs1442500	null		null	0.2967	0.7524	0.6435	PNS_neural_crest	other neural
+rs3824451	lead	GABBR2	other lead	0.2578	0.7490	0.6968	stromal_connective_adipose	other body
+rs1827560	null		null	0.2233	0.7485	0.7455	PNS_neural_crest	other neural
+rs7122717	null		null	0.1795	0.7485	0.8077	stromal_connective_adipose	other body
+rs4718234	null		null	0.2181	0.7485	0.7529	immune_blood	immune / blood
+rs7023997	null		null	0.3061	0.7485	0.6281	kidney_urinary	other body
+rs6556316	null		null	0.3442	0.7447	0.5714	skin	other body
+rs440447	null		null	0.3562	0.7408	0.5516	neural_stem_cell_derived	other neural
+rs12462670	null		null	0.1303	0.7408	0.8757	eye_retina	other neural
+rs6104657	null		null	0.4192	0.7408	0.4613	digestive	liver / digestive
+rs150291	null		null	0.1081	0.7350	0.9062	neural_stem_cell_derived	other neural
+rs12129573	lead	ENSG00000295376	other lead	0.2339	0.7336	0.7237	liver	liver / digestive
+rs320397	null		null	0.1732	0.7331	0.8115	lung_airway	other body
+rs7900775	lead	SORCS3	other lead	0.3059	0.7297	0.6171	immune_blood	immune / blood
+rs2127688	null		null	0.2757	0.7292	0.6608	heart	other body
+rs10001853	null		null	0.1222	0.7292	0.8844	stromal_connective_adipose	other body
+rs13019030	null		null	0.2122	0.7292	0.7533	neural_stem_cell_derived	other neural
+rs10956308	null		null	0.0977	0.7273	0.9197	eye_retina	other neural
+rs4963286	null		null	0.3944	0.7253	0.4848	embryonic_extraembryonic	other body
+rs7647398	lead	SOX2-OT	other lead	0.3246	0.7220	0.5849	immune_blood	immune / blood
+rs12579910	null		null	0.0559	0.7215	0.9802	eye_retina	other neural
+rs11682403	null		null	0.1316	0.7215	0.8686	skeletal_muscle	other body
+rs72802868	lead	LINC01470	other lead	0.1760	0.7181	0.8021	skin	other body
+rs12971628	null		null	0.3387	0.7176	0.5610	CNS	brain (CNS)
+rs4455011	null		null	0.2435	0.7176	0.7020	liver	liver / digestive
+rs141267071	null		null	0.2953	0.7099	0.6206	immune_blood	immune / blood
+rs56207124	null		null	0.3465	0.7099	0.5439	heart	other body
+rs7306075	null		null	0.1982	0.7099	0.7658	eye_retina	other neural
+rs7801375	lead	ENSG00000297917	other lead	0.1288	0.7066	0.8689	skeletal_muscle	other body
+rs12236727	null		null	0.1845	0.7060	0.7848	lung_airway	other body
+rs17685222	null		null	0.1521	0.7060	0.8336	CNS	brain (CNS)
+rs1181148	null		null	0.3122	0.7060	0.5926	neural_stem_cell_derived	other neural
+rs825349	null		null	0.0963	0.7060	0.9176	stromal_connective_adipose	other body
+rs28530482	null		null	0.3459	0.7060	0.5420	embryonic_extraembryonic	other body
+rs500102	lead	TRPM6	other lead	0.3330	0.7027	0.5591	skin	other body
+rs13024954	null		null	0.1190	0.6983	0.8814	embryonic_extraembryonic	other body
+rs2489622	null		null	0.2548	0.6983	0.6749	reproductive_breast	other body
+rs7781858	null		null	0.2905	0.6983	0.6205	PNS_neural_crest	other neural
+rs741896	lead	FHIT	other lead	0.1370	0.6950	0.8531	stromal_connective_adipose	other body
+rs641035	null		null	0.0816	0.6944	0.9377	stromal_connective_adipose	other body
+rs75425700	null		null	0.1311	0.6944	0.8619	eye_retina	other neural
+rs3791710	lead	ERBB4	other lead	0.0949	0.6873	0.9157	kidney_urinary	other body
+rs766223	null		null	0.2657	0.6828	0.6491	stromal_connective_adipose	other body
+rs2457041	null		null	0.1153	0.6809	0.8826	eye_retina	other neural
+rs7122795	null		null	0.2037	0.6789	0.7438	skin	other body
+rs4702	lead	FURIN	other lead	0.2481	0.6757	0.6723	digestive	liver / digestive
+rs6482437	lead	CACNB2	brain-leaning	0.1270	0.6757	0.8629	CNS	brain (CNS)
+rs75570785	null		null	0.1469	0.6750	0.8313	eye_retina	other neural
+rs62148983	null		null	0.1254	0.6750	0.8652	skeletal_muscle	other body
+rs12138231	lead	VPS45	other lead	0.2008	0.6718	0.7450	eye_retina	other neural
+rs926288	lead	PTPRT	other lead	0.1313	0.6718	0.8549	stromal_connective_adipose	other body
+rs11210892	lead	PTPRF	other lead	0.0552	0.6718	0.9752	stromal_connective_adipose	other body
+rs1846518	null		null	0.0843	0.6712	0.9290	eye_retina	other neural
+rs4632195	lead	DCC	other lead	0.1304	0.6641	0.8539	stromal_connective_adipose	other body
+rs74355150	null		null	0.1624	0.6634	0.8025	immune_blood	immune / blood
+rs4381535	null		null	0.1607	0.6634	0.8052	skin	other body
+rs606283	null		null	0.1148	0.6634	0.8786	reproductive_breast	other body
+rs488277	null		null	0.0430	0.6596	0.9932	eye_retina	other neural
+rs12303743	lead	TBC1D15	other lead	0.1580	0.6564	0.8068	CNS	brain (CNS)
+rs1615350	lead	MPHOSPH9	other lead	0.1756	0.6564	0.7783	eye_retina	other neural
+rs4034999	null		null	0.0992	0.6557	0.9017	PNS_neural_crest	other neural
+rs11707571	null		null	0.1521	0.6557	0.8160	eye_retina	other neural
+rs1787998	null		null	0.3432	0.6518	0.5032	eye_retina	other neural
+rs57433322	lead	EPN2	other lead	0.0454	0.6486	0.9881	immune_blood	immune / blood
+rs371778	null		null	0.2545	0.6480	0.6451	stromal_connective_adipose	other body
+rs4707467	null		null	0.2693	0.6480	0.6209	immune_blood	immune / blood
+rs659181	null		null	0.0873	0.6480	0.9194	PNS_neural_crest	other neural
+rs10117	lead	HSPA9	other lead	0.1697	0.6448	0.7829	liver	liver / digestive
+rs2332700	lead	RGS6	brain-leaning	0.1969	0.6409	0.7361	stromal_connective_adipose	other body
+rs3991796	null		null	0.1278	0.6402	0.8505	CNS	brain (CNS)
+rs7228523	null		null	0.2361	0.6402	0.6707	reproductive_breast	other body
+rs7570992	null		null	0.2152	0.6364	0.7033	eye_retina	other neural
+rs929521	null		null	0.1106	0.6364	0.8778	kidney_urinary	other body
+rs9853223	null		null	0.2124	0.6286	0.7035	heart	other body
+rs9312713	null		null	0.2299	0.6248	0.6714	stromal_connective_adipose	other body
+rs76709904	null		null	0.1938	0.6248	0.7330	vascular	other body
+rs9670858	null		null	0.2768	0.6248	0.5917	liver	liver / digestive
+rs12641577	null		null	0.0898	0.6209	0.9089	CNS	brain (CNS)
+rs12538119	null		null	0.2058	0.6170	0.7081	heart	other body
+rs8016459	null		null	0.1208	0.6170	0.8544	skin	other body
+rs10266079	null		null	0.1014	0.6170	0.8879	eye_retina	other neural
+rs10812090	null		null	0.1490	0.6170	0.8058	PNS_neural_crest	other neural
+rs62052820	null		null	0.1783	0.6093	0.7516	kidney_urinary	other body
+rs6549963	lead	RBMS3	other lead	0.1208	0.6062	0.8507	kidney_urinary	other body
+rs12570864	null		null	0.1240	0.6015	0.8434	liver	liver / digestive
+rs10069043	null		null	0.2593	0.5977	0.6015	vascular	other body
+rs12432970	null		null	0.0520	0.5977	0.9701	digestive	liver / digestive
+rs10744433	null		null	0.2450	0.5899	0.6213	heart	other body
+rs344929	null		null	0.1476	0.5899	0.7967	PNS_neural_crest	other neural
+rs2878423	null		null	0.0978	0.5899	0.8863	skeletal_muscle	other body
+rs9687282	lead	ENSG00000249526	other lead	0.1335	0.5869	0.8207	eye_retina	other neural
+rs4689787	null		null	0.2266	0.5861	0.6516	liver	liver / digestive
+rs2815731	lead	ENSG00000295155	other lead	0.0893	0.5830	0.8998	neural_stem_cell_derived	other neural
+rs17731	lead	KLF6	other lead	0.1072	0.5830	0.8671	neural_stem_cell_derived	other neural
+rs2455415	lead	LINC00571	other lead	0.1517	0.5830	0.7860	PNS_neural_crest	other neural
+rs6538539	lead	ENSG00000303924	other lead	0.1576	0.5792	0.7733	heart	other body
+rs4812325	lead	PPP1R16B	other lead	0.1313	0.5792	0.8217	liver	liver / digestive
+rs9318627	lead	RBM26	other lead	0.0640	0.5753	0.9442	stromal_connective_adipose	other body
+rs1975870	null		null	0.0667	0.5745	0.9392	lung_airway	other body
+rs11686097	null		null	0.1267	0.5745	0.8281	stromal_connective_adipose	other body
+rs2485106	null		null	0.2030	0.5745	0.6871	reproductive_breast	other body
+rs145791129	null		null	0.1455	0.5745	0.7934	CNS	brain (CNS)
+rs6085938	null		null	0.0961	0.5706	0.8835	liver	liver / digestive
+rs11993663	lead	MSRA	other lead	0.2825	0.5676	0.5336	skin	other body
+rs2841601	null		null	0.1883	0.5667	0.7095	kidney_urinary	other body
+rs133047	lead	MRTFA	other lead	0.0556	0.5637	0.9576	stromal_connective_adipose	other body
+rs17616675	null		null	0.0619	0.5629	0.9457	skeletal_muscle	other body
+rs3845484	null		null	0.1340	0.5629	0.8095	heart	other body
+rs6723274	null		null	0.2361	0.5629	0.6168	reproductive_breast	other body
+rs6471466	null		null	0.1556	0.5629	0.7687	lung_airway	other body
+rs7625602	null		null	0.1652	0.5609	0.7496	eye_retina	other neural
+rs61902557	null		null	0.1107	0.5590	0.8521	neural_stem_cell_derived	other neural
+rs4936085	null		null	0.1100	0.5590	0.8534	liver	liver / digestive
+rs2561037	null		null	0.1258	0.5590	0.8233	skin	other body
+rs5995756	lead	CACNA1I	other lead	0.1395	0.5560	0.7960	CNS	brain (CNS)
+rs11055593	null		null	0.1293	0.5513	0.8134	CNS	brain (CNS)
+rs215412	lead	ENSG00000298732	other lead	0.1002	0.5444	0.8670	eye_retina	other neural
+rs77502336	lead	GRAMD1B	brain-leaning	0.0981	0.5444	0.8710	CNS	brain (CNS)
+rs62223383	null		null	0.1067	0.5435	0.8539	heart	other body
+rs16905885	null		null	0.1046	0.5435	0.8581	PNS_neural_crest	other neural
+rs77373580	null		null	0.1934	0.5435	0.6844	CNS	brain (CNS)
+rs7297791	null		null	0.0317	0.5397	1.0000	eye_retina	other neural
+rs35627745	null		null	0.1445	0.5358	0.7759	eye_retina	other neural
+rs77201553	null		null	0.1236	0.5319	0.8157	CNS	brain (CNS)
+rs634940	lead	ENSG00000302238	other lead	0.1027	0.5290	0.8563	kidney_urinary	other body
+rs77609259	null		null	0.2279	0.5280	0.6039	vascular	other body
+rs34829136	null		null	0.0851	0.5203	0.8887	liver	liver / digestive
+rs13356155	null		null	0.2898	0.5203	0.4707	skin	other body
+rs60776727	null		null	0.0670	0.5203	0.9257	skeletal_muscle	other body
+rs12883788	lead	AKAP6	other lead	0.0495	0.5174	0.9608	lung_airway	other body
+rs7445817	null		null	0.1570	0.5164	0.7395	stromal_connective_adipose	other body
+rs4754426	null		null	0.1147	0.5126	0.8248	neural_stem_cell_derived	other neural
+rs60135207	lead	ENSG00000285708	other lead	0.1488	0.5097	0.7524	PNS_neural_crest	other neural
+rs36779	null		null	0.2573	0.5087	0.5252	immune_blood	immune / blood
+rs7672203	null		null	0.0895	0.5048	0.8740	kidney_urinary	other body
+rs62120367	null		null	0.0530	0.5048	0.9509	lung_airway	other body
+rs1091166	null		null	0.0918	0.5029	0.8685	eye_retina	other neural
+rs6125656	lead	KCNB1	other lead	0.1197	0.5019	0.8091	PNS_neural_crest	other neural
+rs4737312	null		null	0.0520	0.5010	0.9522	skeletal_muscle	other body
+rs3814883	lead	TAOK2	other lead	0.1206	0.4981	0.8052	lung_airway	other body
+rs12490351	null		null	0.1370	0.4971	0.7697	neural_stem_cell_derived	other neural
+rs13151292	null		null	0.0578	0.4971	0.9390	liver	liver / digestive
+rs505061	lead	LINC03142	other lead	0.1642	0.4942	0.7095	neural_stem_cell_derived	other neural
+rs13140194	null		null	0.0613	0.4932	0.9304	liver	liver / digestive
+rs6984242	lead	ENSG00000253413	other lead	0.2076	0.4865	0.6091	PNS_neural_crest	other neural
+rs35381225	null		null	0.0481	0.4855	0.9572	skeletal_muscle	other body
+rs3852849	null		null	0.0880	0.4855	0.8700	liver	liver / digestive
+rs57703230	null		null	0.1368	0.4816	0.7608	skin	other body
+rs60380864	null		null	0.0977	0.4816	0.8469	eye_retina	other neural
+rs73228763	null		null	0.1219	0.4778	0.7915	skeletal_muscle	other body
+rs1684774	null		null	0.1625	0.4758	0.6997	PNS_neural_crest	other neural
+rs12293670	lead	NRGN	other lead	0.0341	0.4749	0.9863	kidney_urinary	other body
+rs66970003	null		null	0.0991	0.4739	0.8403	eye_retina	other neural
+rs34513760	null		null	0.0803	0.4739	0.8824	skin	other body
+rs894816	null		null	0.0749	0.4739	0.8946	liver	liver / digestive
+rs1862213	null		null	0.0521	0.4700	0.9447	CNS	brain (CNS)
+rs7926426	null		null	0.0826	0.4700	0.8758	skeletal_muscle	other body
+rs308697	lead	ENSG00000288087	other lead	0.0638	0.4672	0.9174	eye_retina	other neural
+rs355847	null		null	0.0833	0.4662	0.8727	neural_stem_cell_derived	other neural
+rs17504798	null		null	0.0274	0.4662	1.0000	PNS_neural_crest	other neural
+rs12492655	null		null	0.0584	0.4584	0.9272	eye_retina	other neural
+rs11666043	null		null	0.1840	0.4545	0.6324	immune_blood	immune / blood
+rs11898212	null		null	0.1380	0.4507	0.7371	CNS	brain (CNS)
+rs111999787	null		null	0.0996	0.4429	0.8237	digestive	liver / digestive
+rs17215477	null		null	0.1504	0.4391	0.6985	immune_blood	immune / blood
+rs163598	null		null	0.1277	0.4391	0.7536	stromal_connective_adipose	other body
+rs2159379	null		null	0.0918	0.4352	0.8383	liver	liver / digestive
+rs60169937	null		null	0.0357	0.4313	0.9745	kidney_urinary	other body
+rs10783669	null		null	0.0327	0.4275	0.9813	immune_blood	immune / blood
+rs2610997	null		null	0.0546	0.4236	0.9255	immune_blood	immune / blood
+rs13376768	null		null	0.0639	0.4197	0.9006	skeletal_muscle	other body
+rs450139	null		null	0.0469	0.4197	0.9438	lung_airway	other body
+rs2909457	lead	DPP4	other lead	0.0675	0.4170	0.8906	heart	other body
+rs11587347	lead	ENSG00000227854	other lead	0.0504	0.4170	0.9340	skeletal_muscle	other body
+rs2456020	lead	CHRNA5	other lead	0.0754	0.4170	0.8704	stromal_connective_adipose	other body
+rs74339319	null		null	0.1393	0.4159	0.7067	skeletal_muscle	other body
+rs9344141	null		null	0.0622	0.4120	0.9020	PNS_neural_crest	other neural
+rs498591	lead	ENSG00000309593	other lead	0.0852	0.4093	0.8414	stromal_connective_adipose	other body
+rs17726585	null		null	0.0587	0.4081	0.9097	liver	liver / digestive
+rs12769545	null		null	0.1479	0.4043	0.6737	vascular	other body
+rs72772120	null		null	0.0297	0.4043	0.9844	lung_airway	other body
+rs2292864	null		null	0.0736	0.4004	0.8671	heart	other body
+rs331395	lead	ENSG00000286121	other lead	0.0295	0.3977	0.9836	eye_retina	other neural
+rs11597846	null		null	0.0859	0.3965	0.8323	embryonic_extraembryonic	other body
+rs1980953	null		null	0.0294	0.3965	0.9838	immune_blood	immune / blood
+rs11136325	lead	IQANK1	other lead	0.1113	0.3938	0.7623	lung_airway	other body
+rs12680996	null		null	0.1485	0.3926	0.6607	heart	other body
+rs12302868	null		null	0.0487	0.3926	0.9307	PNS_neural_crest	other neural
+rs4672366	lead	ENSG00000301686	brain-leaning	0.0500	0.3861	0.9250	stromal_connective_adipose	other body
+rs1000237	lead	GATAD2A	other lead	0.0238	0.3822	0.9962	stromal_connective_adipose	other body
+rs2268858	null		null	0.0685	0.3810	0.8715	immune_blood	immune / blood
+rs7595721	null		null	0.0629	0.3772	0.8853	PNS_neural_crest	other neural
+rs13201973	null		null	0.0294	0.3772	0.9798	lung_airway	other body
+rs2852663	null		null	0.0536	0.3733	0.9100	skeletal_muscle	other body
+rs11662787	null		null	0.0489	0.3694	0.9218	stromal_connective_adipose	other body
+rs7666940	null		null	0.0564	0.3694	0.9002	heart	other body
+rs11164570	null		null	0.0540	0.3656	0.9054	CNS	brain (CNS)
+rs17481257	null		null	0.0446	0.3617	0.9315	stromal_connective_adipose	other body
+rs9526148	null		null	0.0281	0.3617	0.9799	liver	liver / digestive
+rs72715353	null		null	0.1172	0.3617	0.7182	reproductive_breast	other body
+rs778371	lead	SNORC	other lead	0.0397	0.3591	0.9449	immune_blood	immune / blood
+rs1032253	null		null	0.0642	0.3540	0.8699	immune_blood	immune / blood
+rs7803571	lead	IMMP2L	other lead	0.0359	0.3475	0.9528	skeletal_muscle	other body
+rs4635642	null		null	0.1001	0.3424	0.7518	neural_stem_cell_derived	other neural
+rs35330315	null		null	0.0461	0.3424	0.9195	stromal_connective_adipose	other body
+rs34061909	null		null	0.0606	0.3424	0.8743	kidney_urinary	other body
+rs4681783	null		null	0.0278	0.3424	0.9763	skeletal_muscle	other body
+rs6952150	null		null	0.1194	0.3424	0.6921	liver	liver / digestive
+rs61916677	null		null	0.0383	0.3308	0.9393	kidney_urinary	other body
+rs61771501	null		null	0.0274	0.3308	0.9744	eye_retina	other neural
+rs10811225	null		null	0.0542	0.3269	0.8865	CNS	brain (CNS)
+rs9520138	null		null	0.0504	0.3269	0.8987	skeletal_muscle	other body
+rs713692	lead	ENSG00000301328	other lead	0.0577	0.3243	0.8735	eye_retina	other neural
+rs4411792	null		null	0.0333	0.3230	0.9528	neural_stem_cell_derived	other neural
+rs7634476	lead	STAG1	other lead	0.0529	0.3205	0.8870	neural_stem_cell_derived	other neural
+rs7650481	null		null	0.0350	0.3114	0.9429	PNS_neural_crest	other neural
+rs2908515	null		null	0.0348	0.3017	0.9399	neural_stem_cell_derived	other neural
+rs76112879	null		null	0.0621	0.3017	0.8438	neural_stem_cell_derived	other neural
+rs2519523	null		null	0.0378	0.2998	0.9286	CNS	brain (CNS)
+rs708228	lead	ENSG00000288534	other lead	0.0477	0.2934	0.8898	liver	liver / digestive
+rs10888732	null		null	0.0177	0.2882	0.9971	eye_retina	other neural
+rs11027839	lead	Y_RNA	other lead	0.0275	0.2857	0.9603	lung_airway	other body
+rs11642516	null		null	0.0322	0.2805	0.9405	immune_blood	immune / blood
+rs8055219	lead	ENSG00000294970	other lead	0.0470	0.2780	0.8828	eye_retina	other neural
+rs2298472	null		null	0.0160	0.2727	1.0000	eye_retina	other neural
+rs60081675	null		null	0.0710	0.2727	0.7859	skin	other body
+rs859618	null		null	0.0156	0.2650	1.0000	neural_stem_cell_derived	other neural
+rs7191183	lead	GRIN2A	other lead	0.0241	0.2625	0.9651	PNS_neural_crest	other neural
+rs35572228	null		null	0.0340	0.2611	0.9241	stromal_connective_adipose	other body
+rs10105801	null		null	0.0513	0.2592	0.8521	neural_stem_cell_derived	other neural
+rs7429699	null		null	0.0242	0.2534	0.9609	skeletal_muscle	other body
+rs1877674	null		null	0.0144	0.2456	1.0000	lung_airway	other body
+rs3729986	lead	MYBPC3	other lead	0.0143	0.2432	1.0000	stromal_connective_adipose	other body
+rs56205728	lead	PAK6	other lead	0.0300	0.2432	0.9315	stromal_connective_adipose	other body
+rs62471568	null		null	0.0213	0.2418	0.9690	eye_retina	other neural
+rs74249782	null		null	0.0361	0.2379	0.9014	stromal_connective_adipose	other body
+rs2999392	lead	ENSG00000304191	other lead	0.0350	0.2355	0.9047	skeletal_muscle	other body
+rs74162113	null		null	0.0138	0.2340	1.0000	kidney_urinary	other body
+rs2514218	lead	ENSG00000300648	other lead	0.0134	0.2278	1.0000	eye_retina	other neural
+rs6490362	null		null	0.0131	0.2224	1.0000	stromal_connective_adipose	other body
+rs10086619	lead	ENSG00000253107	other lead	0.0500	0.2201	0.8213	vascular	other body
+rs4141252	null		null	0.0129	0.2186	1.0000	stromal_connective_adipose	other body
+rs12652777	lead	SGCD	other lead	0.0177	0.2162	0.9754	eye_retina	other neural
+rs10267997	null		null	0.0241	0.2147	0.9431	CNS	brain (CNS)
+rs10493566	null		null	0.0220	0.2147	0.9538	liver	liver / digestive
+rs17309105	null		null	0.0233	0.2147	0.9471	eye_retina	other neural
+rs7683921	null		null	0.0124	0.2108	1.0000	stromal_connective_adipose	other body
+rs6940742	null		null	0.0238	0.2108	0.9427	kidney_urinary	other body
+rs4950874	null		null	0.0317	0.2031	0.8964	immune_blood	immune / blood
+rs113113059	lead	CUL9	other lead	0.0241	0.2008	0.9351	lung_airway	other body
+rs314966	null		null	0.0164	0.1992	0.9751	PNS_neural_crest	other neural
+rs2837291	null		null	0.0232	0.1992	0.9387	CNS	brain (CNS)
+rs10735097	null		null	0.0115	0.1954	1.0000	kidney_urinary	other body
+rs61405217	lead	NEK1	other lead	0.0134	0.1892	0.9872	eye_retina	other neural
+rs2222369	null		null	0.0239	0.1876	0.9272	liver	liver / digestive
+rs1897405	null		null	0.0108	0.1838	1.0000	stromal_connective_adipose	other body
+rs13004485	null		null	0.0180	0.1838	0.9586	skeletal_muscle	other body
+rs7001340	lead	FGFR1	other lead	0.0109	0.1815	0.9987	lung_airway	other body
+rs2078266	lead	PPP1R26	other lead	0.0161	0.1776	0.9660	heart	other body
+rs11237271	null		null	0.0189	0.1721	0.9459	neural_stem_cell_derived	other neural
+rs181550	null		null	0.0270	0.1721	0.8961	heart	other body
+rs2675254	null		null	0.0101	0.1721	1.0000	PNS_neural_crest	other neural
+rs12621347	null		null	0.0208	0.1644	0.9279	lung_airway	other body
+rs699318	lead	SF3B1	other lead	0.0148	0.1583	0.9634	immune_blood	immune / blood
+rs868306	null		null	0.0091	0.1547	1.0000	skin	other body
+rs17051823	null		null	0.0090	0.1528	1.0000	PNS_neural_crest	other neural
+rs73203742	null		null	0.0118	0.1412	0.9735	kidney_urinary	other body
+rs11004491	null		null	0.0083	0.1412	1.0000	PNS_neural_crest	other neural
+rs13011472	lead	ENSG00000285755	other lead	0.0082	0.1390	1.0000	eye_retina	other neural
+rs9460018	null		null	0.0255	0.1373	0.8653	lung_airway	other body
+rs79529084	null		null	0.0076	0.1296	1.0000	vascular	other body
+rs28588542	null		null	0.0074	0.1257	1.0000	skeletal_muscle	other body
+rs2065022	null		null	0.0090	0.1180	0.9816	liver	liver / digestive
+rs7750603	null		null	0.0127	0.1180	0.9477	heart	other body
+rs6793397	null		null	0.0069	0.1180	1.0000	PNS_neural_crest	other neural
+rs10873538	lead	PPP1R13B	other lead	0.0127	0.1158	0.9458	embryonic_extraembryonic	other body
+2:30066870_C_T	null		null	0.0100	0.1141	0.9693	neural_stem_cell_derived	other neural
+rs39967	lead	ENSG00000308954	other lead	0.0061	0.1042	1.0000	PNS_neural_crest	other neural
+rs7072856	null		null	0.0056	0.0948	1.0000	liver	liver / digestive
+rs2115663	null		null	0.0051	0.0870	1.0000	eye_retina	other neural
+rs73143500	null		null	0.0049	0.0832	1.0000	kidney_urinary	other body
+rs9458447	null		null	0.0047	0.0793	1.0000	stem_cell_derived_other	stem-cell lines
+rs11014676	null		null	0.0047	0.0793	1.0000	eye_retina	other neural
+rs6045077	null		null	0.0074	0.0793	0.9634	lung_airway	other body
+rs1607633	null		null	0.0042	0.0716	1.0000	kidney_urinary	other body
+rs1433861	null		null	0.0041	0.0696	1.0000	PNS_neural_crest	other neural
+rs12877581	lead	KLF12	other lead	0.0041	0.0695	1.0000	skin	other body
+rs34042249	null		null	0.0040	0.0677	1.0000	eye_retina	other neural
+rs217336	lead	SNAP91	other lead	0.0059	0.0656	0.9669	stromal_connective_adipose	other body
+rs4821730	null		null	0.0071	0.0600	0.9375	heart	other body
+rs11938657	null		null	0.0031	0.0522	1.0000	stromal_connective_adipose	other body
+rs17605170	null		null	0.0028	0.0484	1.0000	skeletal_muscle	other body
+rs1013514	null		null	0.0027	0.0464	1.0000	eye_retina	other neural
+rs168503	null		null	0.0026	0.0445	1.0000	embryonic_extraembryonic	other body
+rs2735803	null		null	0.0024	0.0406	1.0000	neural_stem_cell_derived	other neural
+rs7019446	null		null	0.0039	0.0368	0.9507	skeletal_muscle	other body
+rs12359996	null		null	0.0010	0.0174	1.0000	eye_retina	other neural
+rs16851048	lead	ENSG00000305548	other lead	0.0009	0.0154	1.0000	liver	liver / digestive
+rs73653415	null		null	0.0006	0.0097	1.0000	neural_stem_cell_derived	other neural
+rs7486289	null		null	0.0001	0.0019	1.0000	stem_cell_derived_other	stem-cell lines
+rs2051294	null		null	0.0001	0.0019	1.0000	digestive	liver / digestive
+rs10134803	null		null	0.0000	0.0000			
+rs11725748	null		null	0.0000	0.0000			
+rs11670705	null		null	0.0000	0.0000			
+rs11193982	null		null	0.0000	0.0000			
+rs10196715	null		null	0.0000	0.0000			
+rs7575796	lead	FAHD2B	other lead	0.0000	0.0000			
+rs7795788	null		null	0.0000	0.0000			
+rs9304548	lead	ENSG00000304402	other lead	0.0000	0.0000			
+rs78620774	null		null	0.0000	0.0000			
+rs72943392	lead	ENSG00000287912	other lead	0.0000	0.0000			
+rs10067306	null		null	0.0000	0.0000			
+rs10828217	null		null	0.0000	0.0000			
+rs78732319	null		null	0.0000	0.0000			
+rs62177297	null		null	0.0000	0.0000			
+rs7251	lead	IRF3	other lead	0.0000	0.0000			
+rs9965575	null		null	0.0000	0.0000			
+rs9955770	null		null	0.0000	0.0000			
+rs9937386	null		null	0.0000	0.0000			
+rs10894308	lead	ENSG00000301370	other lead	0.0000	0.0000			
+rs113264400	lead	ENSG00000230226	other lead	0.0000	0.0000			
+rs9842571	null		null	0.0000	0.0000			
+rs11693094	lead	ZNF804A	other lead	0.0000	0.0000			
+rs11740474	lead	GALNT10	other lead	0.0000	0.0000			
+rs11941714	lead	LINC02497	other lead	0.0000	0.0000			
+rs961857	null		null	0.0000	0.0000			
+rs12712510	lead	LINC01830	other lead	0.0000	0.0000			
+rs728055	lead	DGKI	other lead	0.0000	0.0000			
+rs1540840	lead	BCL11B	other lead	0.0000	0.0000			
+rs1604060	lead	ENSG00000243276	other lead	0.0000	0.0000			
+rs17571951	lead	PRKD1	other lead	0.0000	0.0000			
+rs1892346	lead	PDE4B	other lead	0.0000	0.0000			
+rs1901512	lead	SLCO6A1	other lead	0.0000	0.0000			
+rs1914399	lead	CALN1	other lead	0.0000	0.0000			
+rs84035	null		null	0.0000	0.0000			
+rs35351411	lead	ENSG00000259675	other lead	0.0000	0.0000			
+rs62183855	lead	ENSG00000288958	other lead	0.0000	0.0000			
+rs6546857	lead	ALMS1	other lead	0.0000	0.0000			
+rs6715366	lead	MYT1L	brain-leaning	0.0000	0.0000			
+rs6925964	lead	FUT9	other lead	0.0000	0.0000			
+rs9365824	null		null	0.0000	0.0000			
+rs7726442	null		null	0.0000	0.0000			
+rs12675821	null		null	0.0000	0.0000			
+rs11839128	null		null	0.0000	0.0000			
+rs2608011	null		null	0.0000	0.0000			
+rs72743127	null		null	0.0000	0.0000			
+rs35253953	null		null	0.0000	0.0000			
+rs35367885	null		null	0.0000	0.0000			
+rs71418747	null		null	0.0000	0.0000			
+rs3761657	null		null	0.0000	0.0000			
+rs3763627	null		null	0.0000	0.0000			
+rs3798236	null		null	0.0000	0.0000			
+rs4454724	null		null	0.0000	0.0000			
+rs4796963	null		null	0.0000	0.0000			
+rs4807429	null		null	0.0000	0.0000			
+rs2568225	null		null	0.0000	0.0000			
+rs6933564	null		null	0.0000	0.0000			
+rs6851877	null		null	0.0000	0.0000			
+rs4871680	null		null	0.0000	0.0000			
+rs540257	null		null	0.0000	0.0000			
+rs555158	null		null	0.0000	0.0000			
+rs6784910	null		null	0.0000	0.0000			
+rs55769479	null		null	0.0000	0.0000			
+rs56906443	null		null	0.0000	0.0000			
+rs5992550	null		null	0.0000	0.0000			
+rs605582	null		null	0.0000	0.0000			
+rs6656114	null		null	0.0000	0.0000			
+rs61353069	null		null	0.0000	0.0000			
+rs4822933	null		null	0.0000	0.0000			
+rs2566927	null		null	0.0000	0.0000			
+rs2502029	null		null	0.0000	0.0000			
+rs2437384	null		null	0.0000	0.0000			
+rs12068615	null		null	0.0000	0.0000			
+rs7692670	null		null	0.0000	0.0000			
+rs12142220	null		null	0.0000	0.0000			
+rs7675699	null		null	0.0000	0.0000			
+rs1263463	null		null	0.0000	0.0000			
+rs12655629	null		null	0.0000	0.0000			
+rs6446202	null		null	0.0000	0.0000			
+rs12726057	null		null	0.0000	0.0000			
+rs12890321	null		null	0.0000	0.0000			
+rs12920056	null		null	0.0000	0.0000			
+rs13162716	null		null	0.0000	0.0000			
+rs13269202	null		null	0.0000	0.0000			
+rs1354480	null		null	0.0000	0.0000			
+rs1474084	null		null	0.0000	0.0000			
+rs1563255	null		null	0.0000	0.0000			
+rs1570414	null		null	0.0000	0.0000			
+rs75518537	null		null	0.0000	0.0000			
+rs75061578	null		null	0.0000	0.0000			
+rs9982595	null		null	0.0000	0.0000			
+rs1833546	null		null	0.0000	0.0000			
+rs1853582	null		null	0.0000	0.0000			
+rs1916813	null		null	0.0000	0.0000			
+rs2033329	null		null	0.0000	0.0000			
+rs73516322	null		null	0.0000	0.0000			
+rs2087602	null		null	0.0000	0.0000			
+rs11819622	null		null	0.0000	0.0000			
+8:4180090_T_A	lead	CSMD1	other lead	0.0000	0.0000			

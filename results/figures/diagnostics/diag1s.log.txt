@@ -1,0 +1,21 @@
+plot_specificity_scatter.py  2026-12-09T11:01:49  (exploratory)
+Run: results/profiles/matched_quantile_shared_global; 17 tissues; tau = Yanai index on tissue-level null percentiles
+Left out (no effect above a typical variant in any tissue): leads 23, null 75
+Comparisons use variants with peak > 0.9 (above the null's 95th percentile in >= 1 tissue), where tau is not noise: leads 40, null 105
+Median tau: leads 0.26, null 0.36 (difference -0.10, two-sided permutation p 0.101)
+Selective = tau above the null's median (0.36) among those variants. Share by top tissue group, leads vs null:
+   brain (CNS)        leads  2/17 (  12%)   null   2/52 (   4%)
+   other neural       leads  6/17 (  35%)   null  13/52 (  25%)
+   immune / blood     leads  0/17 (   0%)   null   8/52 (  15%)
+   liver / digestive  leads  5/17 (  29%)   null   7/52 (  13%)
+   other body         leads  3/17 (  18%)   null  22/52 (  42%)
+   stem-cell lines    leads  1/17 (   6%)   null   0/52 (   0%)
+All leads by top tissue group (any size), leads vs null share:
+   brain (CNS)        leads   12%   null    7%
+   other neural       leads   26%   null   27%
+   immune / blood     leads    9%   null    9%
+   liver / digestive  leads    9%   null    9%
+   other body         leads   42%   null   45%
+   stem-cell lines    leads    1%   null    2%
+
+Written to results/figures/diagnostics/: diag1s_specificity_scatter.png, diag1s_specificity.tsv

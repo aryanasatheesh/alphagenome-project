@@ -1,0 +1,314 @@
+figure	order	rsid	set	nearest_gene	status	cluster	mean_abs_v	mean_signed_v
+tracks	1	rs4575535	lead	SPG7	other lead	1	0.5957	-0.0215
+tracks	2	rs5995756	lead	CACNA1I	other lead	1	0.2438	0.1228
+tracks	3	rs4672366	lead	ENSG00000301686	brain-leaning	1	0.1666	0.1524
+tracks	4	rs9318627	lead	RBM26	other lead	1	0.1642	0.1642
+tracks	5	rs17481257	null		null SNP	1	0.1156	0.0840
+tracks	6	rs3729986	lead	MYBPC3	other lead	1	0.0770	0.0648
+tracks	7	rs4632195	lead	DCC	other lead	1	0.2135	0.1212
+tracks	8	rs11993663	lead	MSRA	other lead	1	0.2564	0.0925
+tracks	9	rs11587347	lead	ENSG00000227854	other lead	1	0.1111	0.0931
+tracks	10	rs58120505	lead	ENSG00000286192	brain-leaning	1	0.1636	0.1583
+tracks	11	rs16867571	lead	MEF2C-AS1	brain-leaning	1	0.1792	0.1409
+tracks	12	rs77201553	null		null SNP	1	0.1789	0.0131
+tracks	13	rs308697	lead	ENSG00000288087	other lead	1	0.1524	0.1497
+tracks	14	rs61405217	lead	NEK1	other lead	1	0.1078	0.1078
+tracks	15	rs2456020	lead	CHRNA5	other lead	1	0.2139	0.2139
+tracks	16	rs34061909	null		null SNP	1	0.1662	0.1662
+tracks	17	rs11136325	lead	IQANK1	other lead	1	0.2058	0.1598
+tracks	18	rs2252074	lead	KMT2E	other lead	1	0.3651	0.2208
+tracks	19	rs79210963	lead	PALS2	other lead	1	0.2965	0.2965
+tracks	20	rs1881046	lead	ENSG00000301846	other lead	1	0.4479	0.4479
+tracks	21	rs10861176	lead	TXNRD1	other lead	1	0.4181	0.4169
+tracks	22	rs11878852	null		null SNP	1	0.4093	0.4093
+tracks	23	rs72974238	lead	CUL3	other lead	1	0.4164	0.3967
+tracks	24	rs2381411	lead	HMGB3P24	other lead	1	0.4919	0.4533
+tracks	25	rs117536085	null		null SNP	1	0.4344	0.3386
+tracks	26	rs55888059	null		null SNP	1	0.3894	0.3534
+tracks	27	rs73229090	lead	GULOP	other lead	1	0.5093	0.4258
+tracks	28	rs9636107	lead	TCF4	other lead	1	0.6062	0.6062
+tracks	29	rs10876446	lead	ENSG00000303057	other lead	1	0.6944	0.6933
+tracks	30	rs72986630	lead	ZNF823	other lead	1	0.7251	0.7251
+tracks	31	rs117799466	lead	LPCAT4	other lead	1	0.8185	0.8185
+tracks	32	rs73292401	lead	ARHGAP44	other lead	1	0.8005	0.8005
+tracks	33	rs7830315	lead	CYP7B1	other lead	1	0.7499	0.7312
+tracks	34	rs7515363	lead	ENSG00000230623	other lead	1	0.5518	0.5518
+tracks	35	rs4921741	lead	ZDHHC2	other lead	1	0.6137	0.6137
+tracks	36	rs79445414	lead	ENSG00000253642	other lead	1	0.5672	0.5672
+tracks	37	rs187557	lead	EFNA5	other lead	1	0.4523	0.4523
+tracks	38	rs5751191	lead	SEPTIN3	other lead	1	0.5750	0.5154
+tracks	39	rs1451488	lead	ENSG00000307577	other lead	1	0.4963	0.2962
+tracks	40	rs4948795	null		null SNP	1	0.4722	0.4061
+tracks	41	rs6798742	lead	ATXN7	other lead	1	0.3509	0.2175
+tracks	42	rs4689787	null		null SNP	1	0.2504	0.1387
+tracks	43	rs60135207	lead	ENSG00000285708	other lead	1	0.1897	0.1513
+tracks	44	rs10117	lead	HSPA9	other lead	1	0.2617	0.2617
+tracks	45	rs10860960	lead	C12orf42-AS1	other lead	1	0.2708	0.2689
+tracks	46	rs7647398	lead	SOX2-OT	other lead	1	0.2651	0.2621
+tracks	47	rs2255663	lead	PPIP5K1	other lead	1	0.3024	0.2845
+tracks	48	rs1442500	null		null SNP	1	0.2962	0.1267
+tracks	49	rs167924	lead	BBX	other lead	1	0.4853	0.2665
+tracks	50	rs4700418	lead	ENSG00000288936	other lead	1	0.4478	0.3693
+tracks	51	rs3016386	lead	OPCML	other lead	1	0.4396	0.4392
+tracks	52	rs246024	lead	PCDHA3	other lead	1	0.4748	0.4748
+tracks	53	rs17058736	null		null SNP	1	0.5193	0.4957
+tracks	54	rs145071536	lead	AKT3	other lead	1	0.6226	0.6226
+tracks	55	rs12489270	lead	PLCL2	other lead	1	0.4309	0.4309
+tracks	56	rs10777956	lead	ANKS1B	other lead	1	0.4046	0.3941
+tracks	57	rs17083928	null		null SNP	1	0.6069	0.5724
+tracks	58	rs2238057	lead	CACNA1C	brain-leaning	1	0.3075	0.1270
+tracks	59	rs3795310	lead	RERE	other lead	1	0.3602	0.1596
+tracks	60	rs113430069	null		null SNP	1	0.3114	0.1863
+tracks	61	rs12303743	lead	TBC1D15	other lead	1	0.1812	0.0627
+tracks	62	rs6984242	lead	ENSG00000253413	other lead	1	0.1727	0.1727
+tracks	63	rs10035564	lead	HCN1	other lead	1	0.3029	0.3029
+tracks	64	rs6673880	lead	PLCH2	other lead	1	0.2233	0.1453
+tracks	65	rs250961	null		null SNP	1	0.2729	0.2630
+tracks	66	rs11132355	null		null SNP	1	0.4274	0.4022
+tracks	67	rs2053079	lead	ZNF536	other lead	1	0.2396	0.0968
+tracks	68	rs1615350	lead	MPHOSPH9	other lead	1	0.1996	0.0933
+tracks	69	rs6538539	lead	ENSG00000303924	other lead	1	0.2104	0.2094
+tracks	70	rs17215477	null		null SNP	1	0.1894	0.1662
+tracks	71	rs2909457	lead	DPP4	other lead	1	0.1148	0.0885
+tracks	72	rs8016459	null		null SNP	1	0.1837	0.0482
+tracks	73	rs61937595	lead	ENSG00000258830	other lead	1	0.3883	0.2077
+tracks	74	rs12771371	lead	PRKG1-AS1	other lead	1	0.3671	0.0750
+tracks	75	rs4636654	lead	LINC02758	other lead	1	0.4285	0.0971
+tracks	76	rs1427633	lead	SPOCK3	other lead	2	0.7544	-0.6817
+tracks	77	rs3770754	lead	QPCT	other lead	2	0.7570	-0.7501
+tracks	78	rs12285419	lead	CREB3L1	other lead	2	0.6186	-0.6186
+tracks	79	rs1384292	lead	ERBB4	other lead	2	0.8665	-0.8665
+tracks	80	rs2600490	lead	DLGAP2	other lead	2	0.8745	-0.8745
+tracks	81	rs61857878	lead	ENSG00000273124	other lead	2	0.8050	-0.8050
+tracks	82	rs11263861	lead	MAP7D1	other lead	2	0.8903	-0.8781
+tracks	83	rs2710323	lead	ITIH1	other lead	2	0.8978	-0.8770
+tracks	84	rs56335113	lead	ENSG00000300797	brain-specific	2	0.2988	-0.2975
+tracks	85	rs6465078	null		null SNP	2	0.2724	-0.2562
+tracks	86	rs4852403	null		null SNP	2	0.2708	-0.2708
+tracks	87	rs2333321	lead	GPM6A	brain-leaning	2	0.2495	-0.2495
+tracks	88	rs3791710	lead	ERBB4	other lead	2	0.1621	-0.1520
+tracks	89	rs215412	lead	ENSG00000298732	other lead	2	0.1510	-0.1509
+tracks	90	rs498591	lead	ENSG00000309593	other lead	2	0.1964	-0.1691
+tracks	91	rs2332700	lead	RGS6	brain-leaning	2	0.2654	-0.2654
+tracks	92	rs12138231	lead	VPS45	other lead	2	0.2631	-0.2631
+tracks	93	rs61786047	lead	GMEB1	other lead	2	0.3598	-0.3260
+tracks	94	rs16825349	lead	ENSG00000286225	other lead	2	0.4784	-0.3418
+tracks	95	rs35734242	lead	PCGF3	other lead	2	0.3422	-0.3422
+tracks	96	rs13016542	lead	ZEB2	other lead	2	0.4148	-0.4148
+tracks	97	rs149165	lead	CNOT1	other lead	2	0.5019	-0.5019
+tracks	98	rs11191580	lead	NT5C2	other lead	2	0.5089	-0.5089
+tracks	99	rs1915019	lead	MMP16	other lead	2	0.3782	-0.3782
+tracks	100	rs11638554	lead	ZSCAN2	other lead	2	0.6613	-0.5547
+tracks	101	rs4129585	lead	TSNARE1	other lead	2	0.5291	-0.4920
+tracks	102	rs4779050	lead	AP3B2	other lead	2	0.7477	-0.6455
+tracks	103	rs11807834	lead	GALNT2	brain-specific	2	0.4651	0.0202
+tracks	104	rs4936215	lead	ENSG00000302493	other lead	2	0.2708	-0.2533
+tracks	105	rs4812325	lead	PPP1R16B	other lead	2	0.2229	-0.1971
+tracks	106	rs6125656	lead	KCNB1	other lead	2	0.1948	-0.1866
+tracks	107	rs505061	lead	LINC03142	other lead	2	0.1673	-0.1673
+tracks	108	rs9454727	lead	ADGRB3	other lead	2	0.1772	-0.1495
+tracks	109	rs73228763	null		null SNP	2	0.1343	-0.1343
+tracks	110	rs1000237	lead	GATAD2A	other lead	2	0.0915	-0.0915
+tracks	111	rs2078266	lead	PPP1R26	other lead	2	0.0575	-0.0460
+tracks	112	rs56205728	lead	PAK6	other lead	2	0.0757	-0.0757
+tracks	113	rs12883788	lead	AKAP6	other lead	2	0.0801	-0.0609
+tracks	114	rs708228	lead	ENSG00000288534	other lead	2	0.0949	-0.0864
+tracks	115	rs17731	lead	KLF6	other lead	2	0.1664	-0.1414
+tracks	116	rs500102	lead	TRPM6	other lead	2	0.2832	-0.2813
+tracks	117	rs2540353	null		null SNP	2	0.2996	-0.2808
+tracks	118	rs76081476	null		null SNP	2	0.4679	-0.3790
+tracks	119	rs17194490	lead	CNTN4	other lead	2	0.4291	-0.2689
+tracks	120	rs4766428	lead	ATP2A2	other lead	2	0.3188	-0.3102
+tracks	121	rs583729	null		null SNP	2	0.3215	-0.2573
+tracks	122	rs13406262	null		null SNP	2	0.3537	-0.3537
+tracks	123	rs7900775	lead	SORCS3	other lead	2	0.2657	-0.2635
+tracks	124	rs2455415	lead	LINC00571	other lead	2	0.1641	-0.1588
+tracks	125	rs35531336	lead	EXOC4	other lead	2	0.2918	-0.0929
+tracks	126	rs6943762	lead	GRM3	other lead	2	0.4951	-0.4396
+tracks	127	rs13107325	lead	SLC39A8	other lead	2	0.3687	-0.3434
+tracks	128	rs9876421	lead	ENSG00000292977	other lead	2	0.3116	-0.2925
+tracks	129	rs12129573	lead	ENSG00000295376	other lead	2	0.3131	-0.3131
+tracks	130	rs11687313	lead	ENSG00000297701	other lead	2	0.5177	-0.1859
+tracks	131	rs133047	lead	MRTFA	other lead	2	0.1902	0.0530
+tracks	132	rs12877581	lead	KLF12	other lead	2	0.0880	0.0309
+tracks	133	rs2815731	lead	ENSG00000295155	other lead	2	0.1254	0.1249
+tracks	134	rs217336	lead	SNAP91	other lead	2	0.0596	-0.0112
+tracks	135	rs10086619	lead	ENSG00000253107	other lead	2	0.0715	0.0715
+tracks	136	rs7191183	lead	GRIN2A	other lead	2	0.0589	0.0409
+tracks	137	rs2675254	null		null SNP	2	0.0546	0.0421
+tracks	138	rs9304548	lead	ENSG00000304402	other lead	2	0.0477	0.0005
+tracks	139	rs12068615	null		null SNP	2	0.0364	0.0364
+tracks	140	rs1604060	lead	ENSG00000243276	other lead	2	0.0756	0.0729
+tracks	141	rs72943392	lead	ENSG00000287912	other lead	2	0.0480	0.0480
+tracks	142	rs11938657	null		null SNP	2	0.0614	0.0614
+tracks	143	rs12652777	lead	SGCD	other lead	2	0.0473	-0.0112
+tracks	144	rs1540840	lead	BCL11B	other lead	2	0.0270	0.0203
+tracks	145	rs62183855	lead	ENSG00000288958	other lead	2	0.0188	0.0188
+tracks	146	rs6546857	lead	ALMS1	other lead	2	0.0099	0.0099
+tracks	147	rs12726057	null		null SNP	2	0.0104	-0.0104
+tracks	148	rs4807429	null		null SNP	2	0.0083	-0.0083
+tracks	149	rs11941714	lead	LINC02497	other lead	2	0.0069	0.0069
+tracks	150	rs6925964	lead	FUT9	other lead	2	0.0037	-0.0025
+tracks	151	rs6656114	null		null SNP	2	0.0014	-0.0014
+tracks	152	rs1901512	lead	SLCO6A1	other lead	2	0.0010	-0.0010
+tracks	153	rs7251	lead	IRF3	other lead	2	0.0000	0.0000
+tracks	154	rs11740474	lead	GALNT10	other lead	2	0.0000	0.0000
+tracks	155	rs12142220	null		null SNP	2	0.0000	0.0000
+tracks	156	rs1354480	null		null SNP	2	0.0000	-0.0000
+tracks	157	rs728055	lead	DGKI	other lead	2	0.0007	0.0007
+tracks	158	rs1892346	lead	PDE4B	other lead	2	0.0010	0.0010
+tracks	159	8:4180090_T_A	lead	CSMD1	other lead	2	0.0020	0.0020
+tracks	160	rs16851048	lead	ENSG00000305548	other lead	2	0.0106	0.0060
+tracks	161	rs13011472	lead	ENSG00000285755	other lead	2	0.0097	0.0097
+tracks	162	rs39967	lead	ENSG00000308954	other lead	2	0.0156	0.0125
+tracks	163	rs73143500	null		null SNP	2	0.0223	-0.0223
+tracks	164	rs35351411	lead	ENSG00000259675	other lead	2	0.0218	0.0218
+tracks	165	rs11693094	lead	ZNF804A	other lead	2	0.0127	0.0061
+tracks	166	rs1914399	lead	CALN1	other lead	2	0.0078	0.0078
+tracks	167	rs10894308	lead	ENSG00000301370	other lead	2	0.0204	-0.0021
+tracks	168	rs17571951	lead	PRKD1	other lead	2	0.0150	0.0031
+tracks	169	rs10873538	lead	PPP1R13B	other lead	2	0.0304	0.0304
+tracks	170	rs7072856	null		null SNP	2	0.0418	0.0263
+tracks	171	rs113264400	lead	ENSG00000230226	other lead	2	0.0561	-0.0319
+tracks	172	rs2514218	lead	ENSG00000300648	other lead	2	0.0328	-0.0280
+tracks	173	rs7575796	lead	FAHD2B	other lead	2	0.0375	-0.0337
+tracks	174	rs699318	lead	SF3B1	other lead	2	0.0457	-0.0457
+tracks	175	rs6715366	lead	MYT1L	brain-leaning	2	0.0177	-0.0177
+tracks	176	rs12712510	lead	LINC01830	other lead	2	0.0443	-0.0443
+tracks	177	rs8055219	lead	ENSG00000294970	other lead	2	0.0873	-0.0340
+tracks	178	rs1013514	null		null SNP	2	0.0453	0.0208
+tracks	179	rs12293670	lead	NRGN	other lead	2	0.0674	0.0194
+tracks	180	rs2999392	lead	ENSG00000304191	other lead	2	0.0708	0.0128
+tracks	181	rs7803571	lead	IMMP2L	other lead	2	0.0664	0.0664
+tracks	182	rs606283	null		null SNP	2	0.2086	0.0182
+tracks	183	rs9687282	lead	ENSG00000249526	other lead	2	0.1881	0.0057
+tracks	184	rs4702	lead	FURIN	other lead	2	0.2561	0.0683
+tracks	185	rs72802868	lead	LINC01470	other lead	2	0.2178	-0.0477
+tracks	186	rs17016552	lead	CTNNA2	brain-leaning	2	0.1797	-0.1368
+tracks	187	rs61902557	null		null SNP	2	0.1140	-0.1120
+tracks	188	rs331395	lead	ENSG00000286121	other lead	2	0.0716	-0.0467
+tracks	189	rs7801375	lead	ENSG00000297917	other lead	2	0.1391	-0.1060
+tracks	190	rs77502336	lead	GRAMD1B	brain-leaning	2	0.1175	-0.0925
+tracks	191	rs113113059	lead	CUL9	other lead	2	0.0865	-0.0163
+tracks	192	rs7634476	lead	STAG1	other lead	2	0.1078	-0.1078
+tracks	193	rs713692	lead	ENSG00000301328	other lead	2	0.0855	-0.0855
+tracks	194	rs7001340	lead	FGFR1	other lead	2	0.0810	-0.0581
+tracks	195	rs57433322	lead	EPN2	other lead	2	0.1097	-0.1027
+tracks	196	rs6549963	lead	RBMS3	other lead	2	0.2197	-0.1886
+tracks	197	rs634940	lead	ENSG00000302238	other lead	2	0.1889	-0.1802
+tracks	198	rs1198588	lead	ENSG00000297419	brain-leaning	2	0.2104	-0.1186
+tracks	199	rs10926255	null		null SNP	2	0.4292	-0.0533
+tracks	200	rs11664298	lead	KCNG2	brain-leaning	2	0.2347	-0.2240
+tracks	201	rs7122795	null		null SNP	2	0.2116	-0.1114
+tracks	202	rs11210892	lead	PTPRF	other lead	2	0.1682	-0.1422
+tracks	203	rs4617691	null		null SNP	2	0.2493	-0.2361
+tracks	204	rs3824451	lead	GABBR2	other lead	2	0.3064	-0.1283
+tracks	205	rs2532240	lead	KANSL1	other lead	2	0.1715	-0.0298
+tracks	206	rs6482437	lead	CACNB2	brain-leaning	2	0.1850	0.0315
+tracks	207	rs11027839	lead	Y_RNA	other lead	2	0.1082	-0.0036
+tracks	208	rs778371	lead	SNORC	other lead	2	0.1053	0.0432
+tracks	209	rs3814883	lead	TAOK2	other lead	2	0.1773	0.0463
+tracks	210	rs741896	lead	FHIT	other lead	2	0.1883	-0.0609
+tracks	211	rs926288	lead	PTPRT	other lead	2	0.2456	-0.1378
+tracks	212	rs7632834	lead	TBC1D5	other lead	2	0.4245	-0.1252
+tracks	213	rs4523881	null		null SNP	2	0.7451	-0.0396
+patterns	1	rs72974238	lead	CUL3	other lead	1	0.4164	0.3967
+patterns	2	rs2381411	lead	HMGB3P24	other lead	1	0.4919	0.4533
+patterns	3	rs4575535	lead	SPG7	other lead	1	0.5957	-0.0215
+patterns	4	rs7632834	lead	TBC1D5	other lead	1	0.4245	-0.1252
+patterns	5	rs2332700	lead	RGS6	brain-leaning	1	0.2654	-0.2654
+patterns	6	rs16867571	lead	MEF2C-AS1	brain-leaning	1	0.1792	0.1409
+patterns	7	rs58120505	lead	ENSG00000286192	brain-leaning	1	0.1636	0.1583
+patterns	8	rs11664298	lead	KCNG2	brain-leaning	1	0.2347	-0.2240
+patterns	9	rs2238057	lead	CACNA1C	brain-leaning	1	0.3075	0.1270
+patterns	10	rs4672366	lead	ENSG00000301686	brain-leaning	1	0.1666	0.1524
+patterns	11	rs77502336	lead	GRAMD1B	brain-leaning	1	0.1175	-0.0925
+patterns	12	rs11191580	lead	NT5C2	other lead	1	0.5089	-0.5089
+patterns	13	rs56335113	lead	ENSG00000300797	brain-specific	1	0.2988	-0.2975
+patterns	14	rs3770754	lead	QPCT	other lead	1	0.7570	-0.7501
+patterns	15	rs1427633	lead	SPOCK3	other lead	1	0.7544	-0.6817
+patterns	16	rs2333321	lead	GPM6A	brain-leaning	1	0.2495	-0.2495
+patterns	17	rs79210963	lead	PALS2	other lead	1	0.2965	0.2965
+patterns	18	rs1198588	lead	ENSG00000297419	brain-leaning	1	0.2104	-0.1186
+patterns	19	rs17016552	lead	CTNNA2	brain-leaning	1	0.1797	-0.1368
+patterns	20	rs11807834	lead	GALNT2	brain-specific	1	0.4651	0.0202
+patterns	21	rs73229090	lead	GULOP	other lead	1	0.5093	0.4258
+patterns	22	rs1384292	lead	ERBB4	other lead	1	0.8665	-0.8665
+patterns	23	rs10876446	lead	ENSG00000303057	other lead	1	0.6944	0.6933
+patterns	24	rs73292401	lead	ARHGAP44	other lead	1	0.8005	0.8005
+patterns	25	rs9636107	lead	TCF4	other lead	1	0.6062	0.6062
+patterns	26	rs4779050	lead	AP3B2	other lead	1	0.7477	-0.6455
+patterns	27	rs4129585	lead	TSNARE1	other lead	1	0.5291	-0.4920
+patterns	28	rs11638554	lead	ZSCAN2	other lead	1	0.6613	-0.5547
+patterns	29	rs6715366	lead	MYT1L	brain-leaning	1	0.0177	-0.0177
+patterns	30	rs6482437	lead	CACNB2	brain-leaning	1	0.1850	0.0315
+patterns	31	rs2600490	lead	DLGAP2	other lead	1	0.8745	-0.8745
+patterns	32	rs4921741	lead	ZDHHC2	other lead	1	0.6137	0.6137
+patterns	33	rs7830315	lead	CYP7B1	other lead	1	0.7499	0.7312
+patterns	34	rs117799466	lead	LPCAT4	other lead	1	0.8185	0.8185
+patterns	35	rs9454727	lead	ADGRB3	other lead	2	0.1772	-0.1495
+patterns	36	rs12285419	lead	CREB3L1	other lead	2	0.6186	-0.6186
+patterns	37	rs6943762	lead	GRM3	other lead	2	0.4951	-0.4396
+patterns	38	rs145071536	lead	AKT3	other lead	2	0.6226	0.6226
+patterns	39	rs3016386	lead	OPCML	other lead	2	0.4396	0.4392
+patterns	40	rs4700418	lead	ENSG00000288936	other lead	2	0.4478	0.3693
+patterns	41	rs167924	lead	BBX	other lead	2	0.4853	0.2665
+patterns	42	rs79445414	lead	ENSG00000253642	other lead	2	0.5672	0.5672
+patterns	43	rs61857878	lead	ENSG00000273124	other lead	2	0.8050	-0.8050
+patterns	44	rs7515363	lead	ENSG00000230623	other lead	2	0.5518	0.5518
+patterns	45	rs246024	lead	PCDHA3	other lead	2	0.4748	0.4748
+patterns	46	rs11687313	lead	ENSG00000297701	other lead	2	0.5177	-0.1859
+patterns	47	rs72986630	lead	ZNF823	other lead	2	0.7251	0.7251
+patterns	48	rs2710323	lead	ITIH1	other lead	2	0.8978	-0.8770
+patterns	49	rs11263861	lead	MAP7D1	other lead	2	0.8903	-0.8781
+patterns	50	rs5751191	lead	SEPTIN3	other lead	2	0.5750	0.5154
+tracks_selected	1	rs167924	lead	BBX	other lead	1	0.4853	0.2665
+tracks_selected	2	rs4700418	lead	ENSG00000288936	other lead	1	0.4478	0.3693
+tracks_selected	3	rs3016386	lead	OPCML	other lead	1	0.4396	0.4392
+tracks_selected	4	rs246024	lead	PCDHA3	other lead	1	0.4748	0.4748
+tracks_selected	5	rs5751191	lead	SEPTIN3	other lead	1	0.5750	0.5154
+tracks_selected	6	rs7515363	lead	ENSG00000230623	other lead	1	0.5518	0.5518
+tracks_selected	7	rs4921741	lead	ZDHHC2	other lead	1	0.6137	0.6137
+tracks_selected	8	rs79445414	lead	ENSG00000253642	other lead	1	0.5672	0.5672
+tracks_selected	9	rs145071536	lead	AKT3	other lead	1	0.6226	0.6226
+tracks_selected	10	rs7830315	lead	CYP7B1	other lead	1	0.7499	0.7312
+tracks_selected	11	rs73292401	lead	ARHGAP44	other lead	1	0.8005	0.8005
+tracks_selected	12	rs117799466	lead	LPCAT4	other lead	1	0.8185	0.8185
+tracks_selected	13	rs72986630	lead	ZNF823	other lead	1	0.7251	0.7251
+tracks_selected	14	rs10876446	lead	ENSG00000303057	other lead	1	0.6944	0.6933
+tracks_selected	15	rs9636107	lead	TCF4	other lead	1	0.6062	0.6062
+tracks_selected	16	rs2381411	lead	HMGB3P24	other lead	1	0.4919	0.4533
+tracks_selected	17	rs72974238	lead	CUL3	other lead	1	0.4164	0.3967
+tracks_selected	18	rs73229090	lead	GULOP	other lead	1	0.5093	0.4258
+tracks_selected	19	rs4575535	lead	SPG7	other lead	2	0.5957	-0.0215
+tracks_selected	20	rs11687313	lead	ENSG00000297701	other lead	2	0.5177	-0.1859
+tracks_selected	21	rs6943762	lead	GRM3	other lead	2	0.4951	-0.4396
+tracks_selected	22	rs11807834	lead	GALNT2	brain-specific	2	0.4651	0.0202
+tracks_selected	23	rs79210963	lead	PALS2	other lead	2	0.2965	0.2965
+tracks_selected	24	rs58120505	lead	ENSG00000286192	brain-leaning	2	0.1636	0.1583
+tracks_selected	25	rs16867571	lead	MEF2C-AS1	brain-leaning	2	0.1792	0.1409
+tracks_selected	26	rs4672366	lead	ENSG00000301686	brain-leaning	2	0.1666	0.1524
+tracks_selected	27	rs2238057	lead	CACNA1C	brain-leaning	2	0.3075	0.1270
+tracks_selected	28	rs11191580	lead	NT5C2	other lead	2	0.5089	-0.5089
+tracks_selected	29	rs2332700	lead	RGS6	brain-leaning	2	0.2654	-0.2654
+tracks_selected	30	rs2333321	lead	GPM6A	brain-leaning	2	0.2495	-0.2495
+tracks_selected	31	rs56335113	lead	ENSG00000300797	brain-specific	2	0.2988	-0.2975
+tracks_selected	32	rs11664298	lead	KCNG2	brain-leaning	2	0.2347	-0.2240
+tracks_selected	33	rs9454727	lead	ADGRB3	other lead	2	0.1772	-0.1495
+tracks_selected	34	rs6482437	lead	CACNB2	brain-leaning	2	0.1850	0.0315
+tracks_selected	35	rs6715366	lead	MYT1L	brain-leaning	2	0.0177	-0.0177
+tracks_selected	36	rs77502336	lead	GRAMD1B	brain-leaning	2	0.1175	-0.0925
+tracks_selected	37	rs17016552	lead	CTNNA2	brain-leaning	2	0.1797	-0.1368
+tracks_selected	38	rs1198588	lead	ENSG00000297419	brain-leaning	2	0.2104	-0.1186
+tracks_selected	39	rs7632834	lead	TBC1D5	other lead	2	0.4245	-0.1252
+tracks_selected	40	rs11638554	lead	ZSCAN2	other lead	2	0.6613	-0.5547
+tracks_selected	41	rs4129585	lead	TSNARE1	other lead	2	0.5291	-0.4920
+tracks_selected	42	rs4779050	lead	AP3B2	other lead	2	0.7477	-0.6455
+tracks_selected	43	rs2710323	lead	ITIH1	other lead	2	0.8978	-0.8770
+tracks_selected	44	rs11263861	lead	MAP7D1	other lead	2	0.8903	-0.8781
+tracks_selected	45	rs61857878	lead	ENSG00000273124	other lead	2	0.8050	-0.8050
+tracks_selected	46	rs2600490	lead	DLGAP2	other lead	2	0.8745	-0.8745
+tracks_selected	47	rs1384292	lead	ERBB4	other lead	2	0.8665	-0.8665
+tracks_selected	48	rs12285419	lead	CREB3L1	other lead	2	0.6186	-0.6186
+tracks_selected	49	rs3770754	lead	QPCT	other lead	2	0.7570	-0.7501
+tracks_selected	50	rs1427633	lead	SPOCK3	other lead	2	0.7544	-0.6817

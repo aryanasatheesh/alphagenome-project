@@ -1,0 +1,30 @@
+plot_clustered_heatmaps.py  2026-12-09T00:08:12  (exploratory)
+Run: results/profiles/matched_quantile_shared_global
+
+Figure 1: 173 leads + 40 null SNPs x 198 tracks, Ward clustering on v
+   silhouette by number of clusters: 2 0.24, 3 0.21, 4 0.21, 5 0.20, 6 0.17, 7 0.17, 8 0.16
+   -> 2 clusters (best silhouette; weak structure if < 0.25)
+   track group 1 (top split of the track tree, 89 tracks): immune_blood 19/31, heart 10/12, digestive 9/13, stem_cell_derived_other 7/14, vascular 7/15, reproductive_breast 5/7, embryonic_extraembryonic 5/9, lung_airway 5/8, PNS_neural_crest 3/3, stromal_connective_adipose 3/24, liver 3/3, CNS 3/16, neural_stem_cell_derived 2/4, kidney_urinary 2/15, endocrine 2/2, skin 2/6, skeletal_muscle 2/10
+   track group 2 (top split of the track tree, 109 tracks): stromal_connective_adipose 21/24, CNS 13/16, kidney_urinary 13/15, immune_blood 12/31, skeletal_muscle 8/10, vascular 8/15, stem_cell_derived_other 7/14, skin 4/6, embryonic_extraembryonic 4/9, digestive 4/13, lung_airway 3/8, eye_retina 3/3, neural_stem_cell_derived 2/4, heart 2/12, reproductive_breast 2/7, eye_anterior 2/2, CNS_non_neural 1/1
+   cluster 1: 59 leads + 16 null SNPs (21% null; 19% overall); mean |v| 0.36, mean signed v +0.30; largest in CNS_non_neural, eye_anterior, liver; brain-specific 0, brain-leaning 4
+   cluster 2: 114 leads + 24 null SNPs (17% null; 19% overall); mean |v| 0.21, mean signed v -0.15; largest in eye_anterior, stromal_connective_adipose, CNS_non_neural; brain-specific 2, brain-leaning 8
+
+Figure 2: 50 leads (unusually large in >= 1 tissue: 40; plus brain-leaning leads not already included) x 17 tissues; shape clustering (correlation distance on category |v|, average linkage)
+   silhouette by number of clusters: 2 0.23, 3 0.19, 4 0.16, 5 0.16, 6 0.15, 7 0.14, 8 0.13
+   -> 2 clusters
+   column order (from the tissue tree; see the figure for which tissues join first): neural_stem_cell_derived, eye_retina, CNS, stromal_connective_adipose, skeletal_muscle, kidney_urinary, lung_airway, heart, stem_cell_derived_other, embryonic_extraembryonic, vascular, skin, digestive, reproductive_breast, PNS_neural_crest, immune_blood, liver
+   pattern 1 (34 leads): highest relative to own average: eye_retina 1.4x; CNS 1.4x; stromal_connective_adipose 1.2x
+      rs10876446, rs11191580 NT5C2, rs11638554 ZSCAN2, rs11664298 KCNG2+, rs117799466 LPCAT4, rs11807834 GALNT2*, rs1198588+, rs1384292 ERBB4, rs1427633 SPOCK3, rs16867571 MEF2C-AS1+, rs17016552 CTNNA2+, rs2238057 CACNA1C+, rs2332700 RGS6+, rs2333321 GPM6A+, rs2381411 HMGB3P24, rs2600490 DLGAP2, rs3770754 QPCT, rs4129585 TSNARE1, rs4575535 SPG7, rs4672366+, rs4779050 AP3B2, rs4921741 ZDHHC2, rs56335113*, rs58120505+, rs6482437 CACNB2+, rs6715366 MYT1L+, rs72974238 CUL3, rs73229090 GULOP, rs73292401 ARHGAP44, rs7632834 TBC1D5, rs77502336 GRAMD1B+, rs7830315 CYP7B1, rs79210963 PALS2, rs9636107 TCF4
+   pattern 2 (16 leads): highest relative to own average: liver 1.3x; immune_blood 1.2x; digestive 1.2x
+      rs11263861 MAP7D1, rs11687313, rs12285419 CREB3L1, rs145071536 AKT3, rs167924 BBX, rs246024 PCDHA3, rs2710323 ITIH1, rs3016386 OPCML, rs4700418, rs5751191 SEPTIN3, rs61857878, rs6943762 GRM3, rs72986630 ZNF823, rs7515363, rs79445414, rs9454727 ADGRB3
+   (* brain-specific, + brain-leaning)
+
+Figure 3: the same 50 leads x 198 tracks, Ward clustering on v (as Figure 1)
+   silhouette by number of clusters: 2 0.36, 3 0.30, 4 0.27, 5 0.25, 6 0.24, 7 0.24, 8 0.24
+   -> 2 clusters
+   cluster 1 (18 leads): mean |v| 0.59, mean signed v +0.56; largest in liver, endocrine, neural_stem_cell_derived; tissue patterns (Figure 2) 1: 9, 2: 9
+      rs10876446, rs117799466 LPCAT4, rs145071536 AKT3, rs167924 BBX, rs2381411 HMGB3P24, rs246024 PCDHA3, rs3016386 OPCML, rs4700418, rs4921741 ZDHHC2, rs5751191 SEPTIN3, rs72974238 CUL3, rs72986630 ZNF823, rs73229090 GULOP, rs73292401 ARHGAP44, rs7515363, rs7830315 CYP7B1, rs79445414, rs9636107 TCF4
+   cluster 2 (32 leads): mean |v| 0.45, mean signed v -0.31; largest in eye_retina, CNS, eye_anterior; tissue patterns (Figure 2) 1: 25, 2: 7
+      rs11191580 NT5C2, rs11263861 MAP7D1, rs11638554 ZSCAN2, rs11664298 KCNG2+, rs11687313, rs11807834 GALNT2*, rs1198588+, rs12285419 CREB3L1, rs1384292 ERBB4, rs1427633 SPOCK3, rs16867571 MEF2C-AS1+, rs17016552 CTNNA2+, rs2238057 CACNA1C+, rs2332700 RGS6+, rs2333321 GPM6A+, rs2600490 DLGAP2, rs2710323 ITIH1, rs3770754 QPCT, rs4129585 TSNARE1, rs4575535 SPG7, rs4672366+, rs4779050 AP3B2, rs56335113*, rs58120505+, rs61857878, rs6482437 CACNB2+, rs6715366 MYT1L+, rs6943762 GRM3, rs7632834 TBC1D5, rs77502336 GRAMD1B+, rs79210963 PALS2, rs9454727 ADGRB3
+
+Written to results/figures/diagnostics/: diag1c_clustered_tracks.png, diag1c_clustered_patterns.png, diag1c_clustered_selected_tracks.png, diag1c_clusters.tsv

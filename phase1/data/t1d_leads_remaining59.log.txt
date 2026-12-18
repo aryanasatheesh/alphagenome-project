@@ -1,0 +1,6 @@
+select_unscored.py  2026-12-16T19:28:50
+Table: phase1/data/t1d_chiou2021_lead_snps_hg38.features.tsv (79 rows)
+Done: phase1/data/t1d_chiou2021_control20_hg38.tsv (20 rows, 20 rsids)
+Already scored and dropped: 20
+Remaining to score: 59
+Written: phase1/data/t1d_leads_remaining59.tsv

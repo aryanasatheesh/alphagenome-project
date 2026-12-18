@@ -1,0 +1,11 @@
+draw_scoring_sample.py  2026-12-16T19:28:50
+Candidates: phase1/data/pool_candidates_scz_20k_hg38.features.tsv (19,982)
+MAF window: >= 0.01, < 0.05
+  removed, no 1000G match: 65
+  removed, MAF below min: 293
+  removed, MAF at or above max: 15,396
+  removed, frequency disagrees: 0
+  removed, excluded: 37
+Eligible: 4,191
+Drawn 150 (seed 3002); skipped 14 within 1,000,000 bp of one already drawn
+Written: phase1/data/rare_scz_maf1to5_n150.tsv
